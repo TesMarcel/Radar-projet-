@@ -1,0 +1,64 @@
+# Le radar : tourne tout seul chaque jour, puis enregistre les nouvelles données dans le dépôt.
+name: Radar quotidien
+
+on:
+  schedule:
+    # Tous les jours à 05:17 UTC (06:17 à Yaoundé et Douala).
+    # Minute « bizarre » exprès : à l'heure pile, GitHub est surchargé et retarde les tâches.
+    - cron: "17 5 * * *"
+  workflow_dispatch: # bouton « Run workflow » pour le lancer à la main
+
+# Jamais deux radars en même temps : ils se disputeraient le fichier de données.
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+permissions:
+  contents: read # par défaut lecture seule ; seul le job ci-dessous peut écrire
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write # nécessaire pour commiter data/opportunites.json
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Installer uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Installer les dépendances (versions exactes du uv.lock)
+        run: uv sync --locked --no-dev
+
+      - name: Lancer le radar
+        id: radar
+        # On continue même si une source est en panne : les données des autres
+        # sources doivent quand même être enregistrées. L'échec est signalé à la fin.
+        run: |
+          set +e
+          uv run python -m radar
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Enregistrer les données si elles ont changé
+        run: |
+          git add data/opportunites.json
+          if git diff --cached --quiet; then
+            echo "Aucun changement dans les données."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Radar : mise à jour des données ($(date -u +%Y-%m-%d))"
+          # Si du code a été envoyé pendant l'exécution, on se replace par-dessus avant d'envoyer.
+          git pull --rebase --quiet
+          git push
+
+      - name: Signaler une source en erreur
+        if: always() && steps.radar.outputs.code != '0'
+        run: |
+          echo "::error::Le radar a signalé une erreur (code ${{ steps.radar.outputs.code }}). Voir l'étape « Lancer le radar »."
+          exit 1

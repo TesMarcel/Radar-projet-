@@ -13,7 +13,7 @@ tableau de bord sur GitHub Pages (voir `../PLAN.md` pour le plan complet).
 | M1 — Fondations (format des données, stockage, tests) | ✅ Terminé |
 | M2 — Premier collecteur (CTFtime) + client web sécurisé | ✅ Terminé |
 | M3 — Nettoyage (doublons, expirés, changements) | ✅ Terminé |
-| M4 — Automatisation GitHub Actions | ⏳ |
+| M4 — Automatisation GitHub Actions | ✅ Prêt (actif une fois poussé) |
 | M5 — Alertes email (+ Telegram optionnel) | ⏳ |
 
 ## Installation
@@ -25,6 +25,18 @@ uv sync                  # crée l'environnement et installe les dépendances
 uv run pytest            # lance les tests
 uv run python -m radar   # lance le radar
 ```
+
+## Automatisation (GitHub Actions)
+
+| Workflow | Quand | Ce qu'il fait |
+|---|---|---|
+| `tests.yml` | À chaque envoi de code | Lance tous les tests |
+| `radar.yml` | Chaque jour à 05:17 UTC (06:17 au Cameroun), ou à la main | Collecte, nettoie, et commite `data/opportunites.json` s'il a changé |
+
+Lancer le radar à la main : onglet **Actions** du dépôt → **Radar quotidien** → **Run workflow**.
+
+Sécurité : permissions minimales (lecture seule, écriture seulement pour le job du radar),
+actions épinglées sur un commit précis, dépendances figées par `uv.lock`.
 
 ## Organisation
 
