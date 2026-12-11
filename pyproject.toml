@@ -1,0 +1,19 @@
+[project]
+name = "hackathon-radar"
+version = "0.1.0"
+description = "Radar personnel d'opportunités technologiques (hackathons, CTF, concours IA...)"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    # Validation et typage des données collectées.
+    "pydantic>=2.10",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

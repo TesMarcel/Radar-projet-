@@ -1,0 +1,46 @@
+# Hackathon Radar
+
+Radar personnel qui repère les hackathons, CTF, concours d'IA, de data science
+et appels à projets, vérifie leur fiabilité et m'alerte des nouveautés.
+
+Gratuit et open source : il tourne chaque jour sur GitHub Actions et publie un
+tableau de bord sur GitHub Pages (voir `../PLAN.md` pour le plan complet).
+
+## État d'avancement
+
+| Module | État |
+|---|---|
+| M1 — Fondations (format des données, stockage, tests) | ✅ Terminé |
+| M2 — Premier collecteur (CTFtime) | ⏳ À venir |
+| M3 — Nettoyage (doublons, expirés, changements) | ⏳ |
+| M4 — Automatisation GitHub Actions | ⏳ |
+| M5 — Alertes email (+ Telegram optionnel) | ⏳ |
+
+## Installation
+
+Prérequis : [uv](https://docs.astral.sh/uv/) (il installe Python et les dépendances).
+
+```bash
+uv sync                  # crée l'environnement et installe les dépendances
+uv run pytest            # lance les tests
+uv run python -m radar   # lance le radar
+```
+
+## Organisation
+
+```
+radar/
+  modeles.py     # format commun Opportunite (validé par Pydantic)
+  stockage.py    # lecture/écriture de data/opportunites.json
+  __main__.py    # point d'entrée en ligne de commande
+data/            # données produites par le radar (commitées)
+tests/           # tests Pytest
+config/          # configuration des sources (à venir)
+```
+
+## Choix importants
+
+- **Dates toujours avec fuseau horaire** : une date ambiguë fait rater une échéance.
+- **Données dans un JSON trié et déterministe** : l'historique se lit avec `git log`.
+- **Écriture atomique** : un arrêt brutal ne corrompt jamais le fichier.
+- **Aucune donnée personnelle ni secret dans ce dépôt** : il est public.
