@@ -14,7 +14,7 @@ tableau de bord sur GitHub Pages (voir `../PLAN.md` pour le plan complet).
 | M2 — Premier collecteur (CTFtime) + client web sécurisé | ✅ Terminé |
 | M3 — Nettoyage (doublons, expirés, changements) | ✅ Terminé |
 | M4 — Automatisation GitHub Actions | ✅ Prêt (actif une fois poussé) |
-| M5 — Alertes email (+ Telegram optionnel) | ⏳ |
+| M5 — Alertes email, Telegram, ntfy (+ WhatsApp optionnel) | ✅ Prêt (à configurer) |
 
 ## Installation
 
@@ -38,6 +38,33 @@ Lancer le radar à la main : onglet **Actions** du dépôt → **Radar quotidien
 Sécurité : permissions minimales (lecture seule, écriture seulement pour le job du radar),
 actions épinglées sur un commit précis, dépendances figées par `uv.lock`.
 
+## Alertes
+
+Un seul récapitulatif par exécution, et **rien du tout s'il n'y a rien de nouveau** :
+nouvelles opportunités, modifications importantes (dates, lieu, format, conditions),
+échéances qui tombent dans 3 jours.
+
+Voir les messages sans rien envoyer :
+
+```bash
+uv run python -m radar --apercu
+```
+
+Chaque canal s'active en ajoutant ses secrets dans GitHub
+(**Settings → Secrets and variables → Actions**) :
+
+| Canal | Secrets | Remarques |
+|---|---|---|
+| Email | `RADAR_EMAIL_ADRESSE`, `RADAR_EMAIL_MOT_DE_PASSE` (+ `RADAR_EMAIL_DESTINATAIRE` optionnel) | Gmail avec un **mot de passe d'application**, jamais le vrai mot de passe |
+| Telegram | `RADAR_TELEGRAM_JETON`, `RADAR_TELEGRAM_CHAT_ID` | Bot créé avec @BotFather |
+| Push (ntfy) | `RADAR_NTFY_SUJET` | Nom long et aléatoire : il fait office de mot de passe |
+| WhatsApp | `RADAR_WHATSAPP_TELEPHONE`, `RADAR_WHATSAPP_CLE` + variable `RADAR_WHATSAPP_ACTIF=1` | Optionnel. CallMeBot est un service tiers non open source |
+
+Variable optionnelle : `RADAR_URL_TABLEAU` (lien vers le tableau de bord dans les messages).
+
+Les textes venant des sites sont envoyés en texte brut, et aucune URL contenant
+un secret n'est écrite dans les journaux.
+
 ## Organisation
 
 ```
@@ -47,6 +74,7 @@ radar/
   reseau.py      # client web sécurisé (HTTPS, liste blanche, délais)
   collecte.py    # lance les collecteurs et fusionne les résultats
   nettoyage.py   # expiration, purge, doublons (règles déterministes)
+  alertes/       # résumé des nouveautés + canaux (email, Telegram, ntfy, WhatsApp)
   collecteurs/   # une source = un fichier (ctftime.py)
   __main__.py    # point d'entrée en ligne de commande
 data/            # données produites par le radar (commitées)

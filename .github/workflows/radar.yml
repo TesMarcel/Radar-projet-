@@ -36,6 +36,19 @@ jobs:
 
       - name: Lancer le radar
         id: radar
+        # Identifiants des alertes, rangés dans Settings → Secrets and variables → Actions.
+        # Un canal sans ses secrets est simplement ignoré. Ils n'apparaissent jamais dans les journaux.
+        env:
+          RADAR_EMAIL_ADRESSE: ${{ secrets.RADAR_EMAIL_ADRESSE }}
+          RADAR_EMAIL_MOT_DE_PASSE: ${{ secrets.RADAR_EMAIL_MOT_DE_PASSE }}
+          RADAR_EMAIL_DESTINATAIRE: ${{ secrets.RADAR_EMAIL_DESTINATAIRE }}
+          RADAR_TELEGRAM_JETON: ${{ secrets.RADAR_TELEGRAM_JETON }}
+          RADAR_TELEGRAM_CHAT_ID: ${{ secrets.RADAR_TELEGRAM_CHAT_ID }}
+          RADAR_NTFY_SUJET: ${{ secrets.RADAR_NTFY_SUJET }}
+          RADAR_WHATSAPP_ACTIF: ${{ vars.RADAR_WHATSAPP_ACTIF }}
+          RADAR_WHATSAPP_TELEPHONE: ${{ secrets.RADAR_WHATSAPP_TELEPHONE }}
+          RADAR_WHATSAPP_CLE: ${{ secrets.RADAR_WHATSAPP_CLE }}
+          RADAR_URL_TABLEAU: ${{ vars.RADAR_URL_TABLEAU }}
         # On continue même si une source est en panne : les données des autres
         # sources doivent quand même être enregistrées. L'échec est signalé à la fin.
         run: |

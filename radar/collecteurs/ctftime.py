@@ -32,6 +32,7 @@ RESTRICTIONS = {
     "Prequalified": "Sur qualification préalable",
     "Invited": "Sur invitation",
     "High-school": "Réservé aux lycéens",
+    "Individual": "Individuel (pas d'équipe)",
 }
 
 _ADAPTATEUR_URL = TypeAdapter(HttpUrl)

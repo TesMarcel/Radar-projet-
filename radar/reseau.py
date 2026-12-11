@@ -18,6 +18,12 @@ import httpx
 
 journal = logging.getLogger(__name__)
 
+# httpx et httpcore écrivent l'URL complète dans leurs journaux, or elle peut
+# contenir un secret (jeton Telegram dans le chemin, clé CallMeBot dans les
+# paramètres). On les fait taire ici, quel que soit le programme qui nous utilise.
+for _bibliotheque in ("httpx", "httpcore"):
+    logging.getLogger(_bibliotheque).setLevel(logging.WARNING)
+
 USER_AGENT = "HackathonRadar/0.1 (veille personnelle, 1 requete/jour)"
 
 
@@ -59,12 +65,14 @@ class ClientWeb:
         self._client.close()
 
     def _verifier(self, url: str) -> httpx.URL:
+        # Les messages d'erreur ne citent jamais l'URL complète : elle peut
+        # contenir un secret (jeton Telegram, clé d'API...).
         try:
             adresse = httpx.URL(url)
-        except (httpx.InvalidURL, TypeError) as erreur:
-            raise ErreurReseau(f"URL invalide : {url!r}") from erreur
+        except (httpx.InvalidURL, TypeError):
+            raise ErreurReseau("URL invalide") from None
         if adresse.scheme != "https":
-            raise ErreurReseau(f"seul HTTPS est autorisé : {url!r}")
+            raise ErreurReseau(f"seul HTTPS est autorisé (reçu {adresse.scheme!r})")
         hote = adresse.host.lower()
         if not any(hote == d or hote.endswith("." + d) for d in self._domaines):
             raise ErreurReseau(f"domaine non autorisé : {hote!r}")
@@ -79,16 +87,25 @@ class ClientWeb:
                 self._dormir(reste)
         self._derniere_requete[hote] = self._horloge()
 
-    def get_json(self, url: str, params: dict[str, Any] | None = None) -> Any:
+    def requete(
+        self,
+        methode: str,
+        url: str,
+        *,
+        params: dict[str, Any] | None = None,
+        json_corps: Any = None,
+    ) -> bytes:
+        """Envoie une requête et renvoie le contenu de la réponse (2xx uniquement)."""
         adresse = self._verifier(url)
-        self._patienter(adresse.host.lower())
-        journal.info("GET %s", adresse)
+        hote = adresse.host.lower()
+        self._patienter(hote)
+        journal.info("%s https://%s/…", methode, hote)  # jamais le chemin ni les paramètres
         try:
-            with self._client.stream("GET", adresse, params=params) as reponse:
+            with self._client.stream(methode, adresse, params=params, json=json_corps) as reponse:
                 if reponse.is_redirect:
                     raise ErreurReseau(f"redirection non suivie ({reponse.status_code})")
-                if reponse.status_code != 200:
-                    raise ErreurReseau(f"réponse HTTP {reponse.status_code} pour {adresse}")
+                if not reponse.is_success:
+                    raise ErreurReseau(f"réponse HTTP {reponse.status_code} de {hote}")
                 morceaux, taille = [], 0
                 for morceau in reponse.iter_bytes():
                     taille += len(morceau)
@@ -96,9 +113,13 @@ class ClientWeb:
                         raise ErreurReseau(f"réponse trop volumineuse (> {self._taille_max} octets)")
                     morceaux.append(morceau)
         except httpx.HTTPError as erreur:
-            raise ErreurReseau(f"échec de la requête vers {adresse} : {erreur}") from erreur
+            # `from None` : l'exception d'origine pourrait contenir l'URL complète.
+            raise ErreurReseau(f"échec de la requête vers {hote} ({type(erreur).__name__})") from None
+        return b"".join(morceaux)
 
+    def get_json(self, url: str, params: dict[str, Any] | None = None) -> Any:
+        contenu = self.requete("GET", url, params=params)
         try:
-            return json.loads(b"".join(morceaux))
-        except (json.JSONDecodeError, UnicodeDecodeError) as erreur:
-            raise ErreurReseau(f"réponse non JSON de {adresse}") from erreur
+            return json.loads(contenu)
+        except (json.JSONDecodeError, UnicodeDecodeError):
+            raise ErreurReseau("réponse non JSON") from None
