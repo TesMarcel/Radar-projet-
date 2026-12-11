@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Radar personnel d'opportunités technologiques (hackathons, CTF, concours IA...)"
 readme = "README.md"
 requires-python = ">=3.13"
+license = "MIT"
 dependencies = [
     # Validation et typage des données collectées.
     "pydantic>=2.10",

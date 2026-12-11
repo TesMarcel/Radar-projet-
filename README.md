@@ -44,3 +44,7 @@ config/          # configuration des sources (à venir)
 - **Données dans un JSON trié et déterministe** : l'historique se lit avec `git log`.
 - **Écriture atomique** : un arrêt brutal ne corrompt jamais le fichier.
 - **Aucune donnée personnelle ni secret dans ce dépôt** : il est public.
+
+## Licence
+
+MIT — voir [LICENSE](LICENSE).
