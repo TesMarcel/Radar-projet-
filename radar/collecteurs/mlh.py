@@ -19,7 +19,7 @@ import re
 from datetime import datetime
 from typing import Any
 
-from radar.collecteurs.base import ErreurCollecte, texte_ou_none, url_ou_none
+from radar.collecteurs.base import ErreurCollecte, texte_ou_none, themes_propres, url_ou_none
 from radar.modeles import Format, Lieu, Opportunite, TypeOpportunite
 from radar.reseau import ClientWeb
 
@@ -62,6 +62,7 @@ def convertir(e: dict[str, Any], maintenant: datetime) -> Opportunite:
         raise ValueError("identifiant MLH inattendu")
     adresse = e.get("venueAddress") if isinstance(e.get("venueAddress"), dict) else {}
     format_ = FORMATS.get(str(e.get("formatType")), Format.INCONNU)
+    champs = e.get("customFields") if isinstance(e.get("customFields"), dict) else {}
 
     return Opportunite(
         source="mlh",
@@ -71,6 +72,7 @@ def convertir(e: dict[str, Any], maintenant: datetime) -> Opportunite:
         url_officielle=url_ou_none(e.get("websiteUrl")),
         type=TypeOpportunite.HACKATHON,
         organisateur=texte_ou_none(e.get("organizationName"), 200),
+        themes=themes_propres(champs.get("hackathon_focus")),
         format=format_,
         lieu=Lieu(
             ville=texte_ou_none(adresse.get("city"), 100),

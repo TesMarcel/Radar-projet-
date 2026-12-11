@@ -20,7 +20,7 @@ import re
 from datetime import UTC, datetime, time
 from typing import Any
 
-from radar.collecteurs.base import ErreurCollecte, sans_html, texte_ou_none, url_ou_none
+from radar.collecteurs.base import ErreurCollecte, sans_html, texte_ou_none, themes_propres, url_ou_none
 from radar.modeles import Format, Lieu, Opportunite, TypeOpportunite
 from radar.reseau import ClientWeb
 
@@ -97,6 +97,7 @@ def convertir(h: dict[str, Any], maintenant: datetime) -> Opportunite:
         url=url,
         type=TypeOpportunite.HACKATHON,
         organisateur=texte_ou_none(h.get("organization_name"), 200),
+        themes=themes_propres([t.get("name") for t in h.get("themes") or [] if isinstance(t, dict)]),
         format=Format.EN_LIGNE if en_ligne else Format.PRESENTIEL,
         lieu=Lieu(texte=None if en_ligne else lieu_texte),
         date_debut=debut,

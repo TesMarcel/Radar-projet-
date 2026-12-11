@@ -53,6 +53,18 @@ def url_ou_none(valeur: object) -> HttpUrl | None:
         return None
 
 
+def themes_propres(valeurs: object, maximum: int = 15) -> list[str]:
+    """Liste de thèmes nettoyée : textes courts, sans doublon, dans l'ordre d'origine."""
+    if not isinstance(valeurs, list):
+        return []
+    resultat: list[str] = []
+    for v in valeurs:
+        t = texte_ou_none(v, 60)
+        if t and t not in resultat:
+            resultat.append(t)
+    return resultat[:maximum]
+
+
 def sans_html(valeur: object) -> object:
     """Retire les balises HTML et décode les entités (« &amp; » -> « & »)."""
     if not isinstance(valeur, str):

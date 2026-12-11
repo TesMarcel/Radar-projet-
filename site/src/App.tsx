@@ -3,13 +3,22 @@ import { BarreFiltres } from "./composants/BarreFiltres";
 import { Calendrier } from "./composants/Calendrier";
 import { Carte } from "./composants/Carte";
 import { Fiche } from "./composants/Fiche";
+import { PageProfil } from "./composants/PageProfil";
+import { classer, type Classement } from "./lib/classement";
 import { chargerDonnees } from "./lib/donnees";
 import { basculer, ecrireFavoris, lireFavoris } from "./lib/favoris";
 import { doublonsDe, FILTRES_PAR_DEFAUT, filtrer, statistiques, type Filtres } from "./lib/filtres";
 import { formaterDate } from "./lib/format";
+import { ecrireProfil, lireProfil, profilRempli, type Profil } from "./lib/profil";
 import { cle, type Opportunite } from "./lib/types";
 
-type Vue = "liste" | "calendrier";
+type Vue = "liste" | "calendrier" | "profil";
+
+const ONGLETS: Array<[Vue, string]> = [
+  ["liste", "Liste"],
+  ["calendrier", "Calendrier"],
+  ["profil", "Mon profil"],
+];
 type Etat = { type: "chargement" } | { type: "erreur"; message: string } | { type: "pret"; liste: Opportunite[] };
 
 function Tuile({ valeur, libelle }: { valeur: number; libelle: string }) {
@@ -27,6 +36,7 @@ export default function App() {
   const [vue, setVue] = useState<Vue>("liste");
   const [favoris, setFavoris] = useState<Set<string>>(() => lireFavoris());
   const [ouverte, setOuverte] = useState<Opportunite | null>(null);
+  const [profil, setProfil] = useState<Profil>(() => lireProfil());
   const maintenant = useMemo(() => new Date(), []);
 
   useEffect(() => {
@@ -40,11 +50,34 @@ export default function App() {
   }, []);
 
   useEffect(() => ecrireFavoris(favoris), [favoris]);
+  useEffect(() => ecrireProfil(profil), [profil]);
 
   const liste = etat.type === "pret" ? etat.liste : [];
-  const resultats = useMemo(
-    () => filtrer(liste, filtres, favoris, maintenant),
-    [liste, filtres, favoris, maintenant],
+  const personnalise = profilRempli(profil);
+  // Classement personnalisé (M11), calculé dans le navigateur à partir du profil local.
+  const classements = useMemo(() => {
+    const m = new Map<string, Classement>();
+    if (personnalise) for (const c of classer(profil, liste, maintenant)) m.set(cle(c.opportunite), c);
+    return m;
+  }, [personnalise, profil, liste, maintenant]);
+  const resultats = useMemo(() => {
+    let r = filtrer(liste, filtres, favoris, maintenant);
+    if (personnalise && filtres.compatibles) r = r.filter((o) => classements.get(cle(o))?.compat.accessible);
+    if (personnalise && filtres.tri === "pour_moi")
+    {
+      // Même ordre que le classement (et donc que le bandeau « Les meilleures pour toi »).
+      const rang = new Map([...classements.keys()].map((k, i) => [k, i]));
+      r = [...r].sort((a, b) => (rang.get(cle(a)) ?? 0) - (rang.get(cle(b)) ?? 0));
+    }
+    return r;
+  }, [liste, filtres, favoris, maintenant, personnalise, classements]);
+  const meilleures = useMemo(
+    () =>
+      [...classements.values()]
+        .filter((c) => c.compat.accessible && c.opportunite.doublon_de === null &&
+          !["expire", "annule", "suspect"].includes(c.opportunite.statut))
+        .slice(0, 3),
+    [classements],
   );
   const stats = useMemo(() => statistiques(liste, maintenant), [liste, maintenant]);
   const derniereMaj = useMemo(
@@ -67,17 +100,17 @@ export default function App() {
           </div>
         </div>
         <nav aria-label="Vues" className="flex rounded-lg border border-slate-800 bg-slate-900 p-1">
-          {(["liste", "calendrier"] as const).map((v) => (
+          {ONGLETS.map(([v, libelle]) => (
             <button
               key={v}
               type="button"
               onClick={() => setVue(v)}
               aria-current={vue === v ? "page" : undefined}
-              className={`rounded-md px-4 py-1.5 text-sm font-medium capitalize transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 ${
+              className={`rounded-md px-4 py-1.5 text-sm font-medium transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 ${
                 vue === v ? "bg-emerald-500/15 text-emerald-300" : "text-slate-400 hover:text-slate-100"
               }`}
             >
-              {v === "liste" ? "Liste" : "Calendrier"}
+              {libelle}
             </button>
           ))}
         </nav>
@@ -102,7 +135,36 @@ export default function App() {
 
           {vue === "liste" ? (
             <>
-              <BarreFiltres filtres={filtres} setFiltres={setFiltres} nombre={resultats.length} />
+              {meilleures.length > 0 && (
+                <section aria-labelledby="pour-toi" className="space-y-2">
+                  <h2 id="pour-toi" className="text-sm font-semibold text-emerald-300">
+                    ⭐ Les meilleures pour toi
+                  </h2>
+                  <ol className="grid gap-3 md:grid-cols-3">
+                    {meilleures.map((c, i) => (
+                      <li key={cle(c.opportunite)}>
+                        <button
+                          type="button"
+                          onClick={() => setOuverte(c.opportunite)}
+                          className="flex h-full w-full flex-col gap-1 rounded-xl border border-emerald-500/30 bg-emerald-500/5 p-4 text-left transition hover:border-emerald-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
+                        >
+                          <span className="text-xs text-emerald-300">
+                            n°{i + 1} · {c.note}/100
+                          </span>
+                          <span className="font-medium text-slate-50">{c.opportunite.titre}</span>
+                          <span className="text-xs text-slate-400">{c.compat.recommandation}</span>
+                        </button>
+                      </li>
+                    ))}
+                  </ol>
+                </section>
+              )}
+              <BarreFiltres
+                filtres={filtres}
+                setFiltres={setFiltres}
+                nombre={resultats.length}
+                personnalise={personnalise}
+              />
               {resultats.length === 0 ? (
                 <p className="py-12 text-center text-slate-400">Aucune opportunité ne correspond à ces filtres.</p>
               ) : (
@@ -114,6 +176,7 @@ export default function App() {
                           opportunite={o}
                           favori={favoris.has(cle(o))}
                           maintenant={maintenant}
+                          classement={classements.get(cle(o)) ?? null}
                           onOuvrir={() => setOuverte(o)}
                           onFavori={() => basculerFavori(o)}
                         />
@@ -123,8 +186,10 @@ export default function App() {
                 </ul>
               )}
             </>
-          ) : (
+          ) : vue === "calendrier" ? (
             <Calendrier opportunites={liste} maintenant={maintenant} favoris={favoris} onOuvrir={setOuverte} />
+          ) : (
+            <PageProfil profil={profil} onChange={setProfil} />
           )}
         </main>
       )}
@@ -139,6 +204,11 @@ export default function App() {
           opportunite={ouverte}
           doublons={doublonsDe(liste, ouverte)}
           favori={favoris.has(cle(ouverte))}
+          classement={classements.get(cle(ouverte)) ?? null}
+          onOuvrirProfil={() => {
+            setOuverte(null);
+            setVue("profil");
+          }}
           onFavori={() => basculerFavori(ouverte)}
           onFermer={fermer}
         />

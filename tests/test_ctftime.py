@@ -46,6 +46,7 @@ def test_conversion_complete():
     assert opp.eligibilite == "Ouvert à tous"
     assert opp.lieu.texte is None
     assert opp.description is None  # conditions de CTFtime : pas de copie
+    assert opp.themes == ["Jeopardy"]
 
 
 def test_presentiel_avec_lieu():

@@ -4,11 +4,15 @@ import { cle, type Opportunite } from "../lib/types";
 import { BadgeFormat, BadgeStatut, BadgeType } from "./Badges";
 import { BoutonFavori } from "./BoutonFavori";
 import { Rapport } from "./Rapport";
+import { SectionCompatibilite } from "./SectionCompatibilite";
+import type { Classement } from "../lib/classement";
 
 interface Props {
   opportunite: Opportunite;
   doublons: Opportunite[];
   favori: boolean;
+  classement: Classement | null;
+  onOuvrirProfil: () => void;
   onFavori: () => void;
   onFermer: () => void;
 }
@@ -38,7 +42,7 @@ function Lien({ href, children }: { href: string | null; children: ReactNode }) 
   );
 }
 
-export function Fiche({ opportunite: o, doublons, favori, onFavori, onFermer }: Props) {
+export function Fiche({ opportunite: o, doublons, favori, classement, onOuvrirProfil, onFavori, onFermer }: Props) {
   const fermer = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
@@ -110,6 +114,8 @@ export function Fiche({ opportunite: o, doublons, favori, onFavori, onFermer }: 
             <Ligne libelle="Détectée le" valeur={formaterDate(o.premiere_detection)} />
             <Ligne libelle="Mise à jour le" valeur={formaterDate(o.derniere_mise_a_jour)} />
           </dl>
+
+          <SectionCompatibilite classement={classement} onOuvrirProfil={onOuvrirProfil} />
 
           <Rapport verification={o.verification} />
 

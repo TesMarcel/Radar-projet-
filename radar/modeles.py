@@ -104,6 +104,8 @@ class Opportunite(_Base):
     url_officielle: HttpUrl | None = None  # site de l'organisateur, s'il est connu
     type: TypeOpportunite = TypeOpportunite.AUTRE
     organisateur: str | None = Field(default=None, max_length=200)
+    # Thèmes annoncés par la source (« Machine Learning/AI », « Web », « Jeopardy »…).
+    themes: list[str] = Field(default_factory=list, max_length=15)
     description: str | None = Field(default=None, max_length=5000)
 
     # Où et quand

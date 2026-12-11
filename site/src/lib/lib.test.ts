@@ -25,6 +25,7 @@ function creer(id: string, changements: Partial<Opportunite> = {}): Opportunite 
     url_officielle: null,
     type: "ctf",
     organisateur: null,
+    themes: [],
     description: null,
     format: "en_ligne",
     lieu: { pays: null, ville: null, texte: null },

@@ -36,6 +36,7 @@ function completer(o: Opportunite): Opportunite {
     format: o.format ?? "inconnu",
     statut: o.statut ?? "a_verifier",
     dates_approximatives: o.dates_approximatives === true,
+    themes: Array.isArray(o.themes) ? o.themes.filter((t): t is string => typeof t === "string").slice(0, 15) : [],
     verification: estVerification(o.verification) ? o.verification : null,
     derniere_mise_a_jour: o.derniere_mise_a_jour ?? o.premiere_detection,
     lieu: { pays: o.lieu.pays ?? null, ville: o.lieu.ville ?? null, texte: o.lieu.texte ?? null },

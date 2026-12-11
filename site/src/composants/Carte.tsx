@@ -4,16 +4,18 @@ import type { Opportunite } from "../lib/types";
 import { BadgeFormat, BadgeStatut, BadgeType } from "./Badges";
 import { BoutonFavori } from "./BoutonFavori";
 import { couleurScore } from "./Rapport";
+import type { Classement } from "../lib/classement";
 
 interface Props {
   opportunite: Opportunite;
   favori: boolean;
   maintenant: Date;
+  classement: Classement | null;
   onOuvrir: () => void;
   onFavori: () => void;
 }
 
-export function Carte({ opportunite: o, favori, maintenant, onOuvrir, onFavori }: Props) {
+export function Carte({ opportunite: o, favori, maintenant, classement, onOuvrir, onFavori }: Props) {
   const echeance = prochaineEcheance(o, maintenant);
   const bientot = echeance && delai(echeance.iso, maintenant, o.dates_approximatives ? "UTC" : undefined);
   const lieu = lieuLisible(o);
@@ -24,6 +26,18 @@ export function Carte({ opportunite: o, favori, maintenant, onOuvrir, onFavori }
           <BadgeType type={o.type} />
           <BadgeFormat format={o.format} />
           {o.statut !== "a_verifier" && <BadgeStatut statut={o.statut} />}
+          {classement && (
+            <span
+              title={classement.compat.recommandation}
+              className={`inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium ring-1 ring-inset ${
+                classement.compat.accessible
+                  ? "bg-emerald-500/10 text-emerald-300 ring-emerald-500/30"
+                  : "bg-slate-700/30 text-slate-400 ring-slate-600/40"
+              }`}
+            >
+              {classement.compat.accessible ? `Pour toi : ${classement.note}/100` : "Pas accessible pour toi"}
+            </span>
+          )}
         </div>
         <BoutonFavori actif={favori} onClick={onFavori} titre={o.titre} />
       </div>

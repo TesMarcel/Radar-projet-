@@ -55,6 +55,7 @@ export interface Opportunite {
   url_officielle: string | null;
   type: TypeOpportunite;
   organisateur: string | null;
+  themes: string[];
   description: string | null;
   format: FormatOpportunite;
   lieu: Lieu;

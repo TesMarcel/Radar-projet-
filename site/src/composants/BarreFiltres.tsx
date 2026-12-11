@@ -6,12 +6,13 @@ interface Props {
   filtres: Filtres;
   setFiltres: Dispatch<SetStateAction<Filtres>>;
   nombre: number;
+  personnalise: boolean; // profil rempli : options « Pour moi » disponibles
 }
 
 const champ =
   "rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-sm text-slate-100 focus:border-emerald-500 focus:outline-none focus:ring-1 focus:ring-emerald-500";
 
-export function BarreFiltres({ filtres, setFiltres, nombre }: Props) {
+export function BarreFiltres({ filtres, setFiltres, nombre, personnalise }: Props) {
   const maj = <K extends keyof Filtres>(cle: K, valeur: Filtres[K]) => setFiltres((f) => ({ ...f, [cle]: valeur }));
   const modifies = JSON.stringify(filtres) !== JSON.stringify(FILTRES_PAR_DEFAUT);
 
@@ -33,6 +34,7 @@ export function BarreFiltres({ filtres, setFiltres, nombre }: Props) {
           <select value={filtres.tri} onChange={(e) => maj("tri", e.target.value as Filtres["tri"])} className={champ}>
             <option value="date">Prochaine échéance</option>
             <option value="recentes">Plus récemment détectées</option>
+            {personnalise && <option value="pour_moi">Pour moi (classement personnalisé)</option>}
           </select>
         </label>
       </div>
@@ -86,6 +88,16 @@ export function BarreFiltres({ filtres, setFiltres, nombre }: Props) {
         >
           ★ Sauvegardées
         </button>
+        {personnalise && (
+          <button
+            type="button"
+            aria-pressed={filtres.compatibles}
+            onClick={() => maj("compatibles", !filtres.compatibles)}
+            className={`${champ} ${filtres.compatibles ? "border-emerald-400/60 text-emerald-300" : ""}`}
+          >
+            ✓ Accessibles pour moi
+          </button>
+        )}
         {modifies && (
           <button
             type="button"

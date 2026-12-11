@@ -13,7 +13,7 @@ import logging
 from datetime import datetime, timedelta
 from typing import Any
 
-from radar.collecteurs.base import ErreurCollecte, texte_ou_none, url_ou_none
+from radar.collecteurs.base import ErreurCollecte, texte_ou_none, themes_propres, url_ou_none
 from radar.modeles import Format, Lieu, Opportunite, TypeOpportunite
 from radar.reseau import ClientWeb
 
@@ -62,6 +62,7 @@ def convertir(evenement: dict[str, Any], maintenant: datetime) -> Opportunite:
         url_officielle=url_ou_none(evenement.get("url")),
         type=TypeOpportunite.CTF,
         organisateur=texte_ou_none(organisateurs, 200),
+        themes=themes_propres([evenement.get("format")]),  # Jeopardy, Attack-Defense…
         format=format_,
         lieu=Lieu(texte=texte_ou_none(evenement.get("location"), 300)),
         date_debut=evenement.get("start"),

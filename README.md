@@ -19,6 +19,8 @@ tableau de bord sur GitHub Pages (voir `../PLAN.md` pour le plan complet).
 | M7 — Sources Devpost, MLH, Zindi | ✅ Terminé (Kaggle : plus tard, demande un compte) |
 | M8 — IA locale (Ollama) | ⏸️ Mise de côté pour l'instant |
 | M9 — Anti-fraude (score explicable) | ✅ Terminé |
+| M10 — Compatibilité avec mon profil | ✅ Terminé |
+| M11 — Classement personnalisé « Pour moi » | ✅ Terminé |
 
 ## Installation
 
@@ -83,6 +85,20 @@ calculés par des règles simples et explicables, sans IA :
 Statuts : **Vérifié**, **À vérifier**, **Informations insuffisantes**, **Suspect** (plus *Expiré* et *Annulé*,
 gérés par le nettoyage). Les sites des organisateurs ne sont pas visités : le rapport l'indique.
 Un score élevé est une aide à la décision, **pas une garantie**.
+
+## Profil, compatibilité et classement
+
+Dans l'onglet **Mon profil** du tableau de bord, tu indiques tes compétences, tes domaines préférés,
+ton niveau, si tu es étudiant et où tu peux te rendre. **Ce profil reste dans ton navigateur**
+(`localStorage`) : il n'est jamais envoyé ni publié dans le dépôt, et il faut le remplir sur chaque appareil.
+
+- **Compatibilité** (`site/src/lib/compatibilite.ts`) : les compétences attendues sont déduites du type et
+  des thèmes annoncés par la source. La fiche montre ce que tu maîtrises, ce qui manque, les conditions non
+  remplies (présentiel inaccessible, réservé aux étudiants, sur invitation…) et une recommandation.
+  C'est une adéquation technique, **pas une probabilité de victoire**.
+- **Classement « Pour moi »** (`site/src/lib/classement.ts`) : moyenne pondérée de six critères (fiabilité,
+  compétences, domaines, accessibilité, récompenses, échéance) selon **tes** priorités, réglables dans le
+  profil. Une opportunité inaccessible ou suspecte n'est jamais en tête, et chaque rang est expliqué.
 
 ## Alertes
 

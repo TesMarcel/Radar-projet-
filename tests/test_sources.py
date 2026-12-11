@@ -86,6 +86,7 @@ def test_conversion_devpost():
     assert o.organisateur == "Exemple Org" and o.eligibilite is None
     assert o.date_fin == datetime(2026, 12, 15, 23, 59, tzinfo=UTC)
     assert o.dates_approximatives is True  # Devpost ne donne pas d'heure
+    assert o.themes == ["Machine Learning/AI"]
 
 
 def test_devpost_presentiel_sur_invitation_sans_argent():
@@ -178,6 +179,9 @@ def test_conversion_mlh():
     assert o.format is Format.PRESENTIEL
     assert (o.lieu.ville, o.lieu.pays, o.lieu.texte) == ("Toronto", "CA", "Toronto, Ontario")
     assert o.date_debut == datetime(2027, 1, 8, 22, tzinfo=UTC)
+    assert mlh(evenement_mlh(customFields={"hackathon_focus": ["Hardware", "Hardware", ""]}), MAINTENANT).themes == [
+        "Hardware"
+    ]
 
 
 def test_mlh_en_ligne_et_slug_piege():

@@ -1,7 +1,7 @@
 import { cle, type FormatOpportunite, type Opportunite, type TypeOpportunite } from "./types";
 
 export type FiltreStatut = "actives" | "verifiees" | "suspectes" | "toutes" | "expirees";
-export type Tri = "date" | "recentes";
+export type Tri = "date" | "recentes" | "pour_moi";
 
 export interface Filtres {
   texte: string;
@@ -9,6 +9,7 @@ export interface Filtres {
   format: FormatOpportunite | "tous";
   statut: FiltreStatut;
   sauvegardees: boolean;
+  compatibles: boolean; // masquer celles qui ne te sont probablement pas accessibles
   tri: Tri;
 }
 
@@ -18,6 +19,7 @@ export const FILTRES_PAR_DEFAUT: Filtres = {
   format: "tous",
   statut: "actives",
   sauvegardees: false,
+  compatibles: false,
   tri: "date",
 };
 
