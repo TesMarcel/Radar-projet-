@@ -11,7 +11,7 @@ tableau de bord sur GitHub Pages (voir `../PLAN.md` pour le plan complet).
 | Module | État |
 |---|---|
 | M1 — Fondations (format des données, stockage, tests) | ✅ Terminé |
-| M2 — Premier collecteur (CTFtime) | ⏳ À venir |
+| M2 — Premier collecteur (CTFtime) + client web sécurisé | ✅ Terminé |
 | M3 — Nettoyage (doublons, expirés, changements) | ⏳ |
 | M4 — Automatisation GitHub Actions | ⏳ |
 | M5 — Alertes email (+ Telegram optionnel) | ⏳ |
@@ -32,6 +32,9 @@ uv run python -m radar   # lance le radar
 radar/
   modeles.py     # format commun Opportunite (validé par Pydantic)
   stockage.py    # lecture/écriture de data/opportunites.json
+  reseau.py      # client web sécurisé (HTTPS, liste blanche, délais)
+  collecte.py    # lance les collecteurs et fusionne les résultats
+  collecteurs/   # une source = un fichier (ctftime.py)
   __main__.py    # point d'entrée en ligne de commande
 data/            # données produites par le radar (commitées)
 tests/           # tests Pytest

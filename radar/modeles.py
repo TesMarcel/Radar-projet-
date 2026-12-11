@@ -66,6 +66,7 @@ class _Base(BaseModel):
 class Lieu(_Base):
     pays: str | None = Field(default=None, max_length=100)
     ville: str | None = Field(default=None, max_length=100)
+    texte: str | None = Field(default=None, max_length=300)  # lieu tel qu'annoncé
 
 
 class Opportunite(_Base):
@@ -75,7 +76,8 @@ class Opportunite(_Base):
 
     # Informations principales
     titre: str = Field(min_length=1, max_length=300)
-    url: HttpUrl  # lien original, http ou https uniquement
+    url: HttpUrl  # page de l'annonce sur la source, http ou https uniquement
+    url_officielle: HttpUrl | None = None  # site de l'organisateur, s'il est connu
     type: TypeOpportunite = TypeOpportunite.AUTRE
     organisateur: str | None = Field(default=None, max_length=200)
     description: str | None = Field(default=None, max_length=5000)
@@ -90,6 +92,7 @@ class Opportunite(_Base):
     # Conditions
     recompenses: str | None = Field(default=None, max_length=1000)
     frais_participation: str | None = Field(default=None, max_length=500)
+    eligibilite: str | None = Field(default=None, max_length=500)
 
     # Suivi par le radar
     statut: Statut = Statut.A_VERIFIER

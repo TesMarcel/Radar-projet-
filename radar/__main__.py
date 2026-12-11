@@ -1,7 +1,7 @@
 """Point d'entrée : `uv run python -m radar`.
 
-Pour l'instant (M1), le radar ne fait que lire les données existantes.
-La collecte arrive avec M2.
+Lance tous les collecteurs actifs et met à jour data/opportunites.json.
+Code de sortie : 0 si tout va bien, 1 si une source ou le fichier est en erreur.
 """
 
 import argparse
@@ -9,7 +9,10 @@ import logging
 import sys
 from pathlib import Path
 
-from radar.stockage import FICHIER_PAR_DEFAUT, ErreurStockage, charger
+from radar.collecte import lancer
+from radar.collecteurs import TOUS
+from radar.modeles import maintenant
+from radar.stockage import FICHIER_PAR_DEFAUT, ErreurStockage
 
 journal = logging.getLogger("radar")
 
@@ -29,16 +32,15 @@ def main(argv: list[str] | None = None) -> int:
         level=logging.DEBUG if args.verbeux else logging.INFO,
         format="%(asctime)s %(levelname)s %(name)s : %(message)s",
     )
+    logging.getLogger("httpx").setLevel(logging.WARNING)  # évite les doublons de journal
 
     try:
-        opportunites = charger(args.donnees)
+        bilan = lancer(TOUS, args.donnees, maintenant())
     except ErreurStockage as erreur:
         journal.error("%s", erreur)
         return 1
 
-    journal.info("%d opportunité(s) dans %s", len(opportunites), args.donnees)
-    journal.info("Aucun collecteur actif pour l'instant (arrive avec M2).")
-    return 0
+    return 1 if bilan.sources_en_erreur else 0
 
 
 if __name__ == "__main__":

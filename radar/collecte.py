@@ -1,0 +1,94 @@
+"""Orchestration : lance les collecteurs et met à jour le fichier de données.
+
+Règles :
+- une source en panne n'empêche pas les autres de tourner ;
+- une source en panne n'efface jamais les données déjà connues ;
+- une fiche inchangée n'est pas réécrite (historique git propre).
+"""
+
+import logging
+from collections.abc import Iterable
+from dataclasses import dataclass, field
+from datetime import datetime
+from pathlib import Path
+
+import httpx
+
+from radar.collecteurs.base import Collecteur
+from radar.modeles import Opportunite
+from radar.reseau import ClientWeb
+from radar.stockage import charger, sauvegarder
+
+journal = logging.getLogger(__name__)
+
+# Champs gérés par le radar lui-même, ignorés pour savoir si une annonce a changé.
+_CHAMPS_DE_SUIVI = {"premiere_detection", "derniere_mise_a_jour", "statut"}
+
+
+@dataclass
+class Bilan:
+    nouvelles: list[str] = field(default_factory=list)
+    modifiees: list[str] = field(default_factory=list)
+    sources_en_erreur: list[str] = field(default_factory=list)
+
+
+def _contenu(opp: Opportunite) -> dict:
+    return opp.model_dump(mode="json", exclude=_CHAMPS_DE_SUIVI)
+
+
+def fusionner(
+    existantes: dict[str, Opportunite],
+    collectees: Iterable[Opportunite],
+    maintenant: datetime,
+    bilan: Bilan,
+) -> dict[str, Opportunite]:
+    resultat = dict(existantes)
+    for opp in collectees:
+        ancienne = existantes.get(opp.cle)
+        if ancienne is None:
+            bilan.nouvelles.append(opp.cle)
+            resultat[opp.cle] = opp
+        elif _contenu(ancienne) != _contenu(opp):
+            bilan.modifiees.append(opp.cle)
+            resultat[opp.cle] = opp.model_copy(
+                update={
+                    "premiere_detection": ancienne.premiere_detection,
+                    "statut": ancienne.statut,
+                    "derniere_mise_a_jour": maintenant,
+                }
+            )
+        # sinon : inchangée, on garde l'ancienne telle quelle
+    return resultat
+
+
+def lancer(
+    collecteurs: Iterable[Collecteur],
+    chemin: Path,
+    maintenant: datetime,
+    transport: httpx.BaseTransport | None = None,
+) -> Bilan:
+    bilan = Bilan()
+    donnees = charger(chemin)
+
+    for collecteur in collecteurs:
+        try:
+            with ClientWeb(
+                collecteur.domaines, delai_min=collecteur.delai_min, transport=transport
+            ) as client:
+                collectees = collecteur.collecter(client, maintenant)
+        except Exception:
+            journal.exception("source %s en erreur, données existantes conservées", collecteur.nom)
+            bilan.sources_en_erreur.append(collecteur.nom)
+            continue
+        journal.info("%s : %d opportunité(s) reçue(s)", collecteur.nom, len(collectees))
+        donnees = fusionner(donnees, collectees, maintenant, bilan)
+
+    sauvegarder(donnees.values(), chemin)
+    journal.info(
+        "bilan : %d nouvelle(s), %d modifiée(s), %d au total, %d source(s) en erreur",
+        len(bilan.nouvelles),
+        len(bilan.modifiees),
+        len(donnees),
+        len(bilan.sources_en_erreur),
+    )
+    return bilan
