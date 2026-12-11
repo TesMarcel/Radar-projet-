@@ -55,6 +55,12 @@ class Statut(StrEnum):
     ANNULE = "annule"
 
 
+class TypeSignal(StrEnum):
+    CONFIRME = "confirme"  # fait établi par la source
+    MANQUE = "manque"  # information absente (ce n'est pas un risque en soi)
+    RISQUE = "risque"  # signal qui demande une vérification
+
+
 class _Base(BaseModel):
     model_config = ConfigDict(
         str_strip_whitespace=True,  # "  titre  " devient "titre"
@@ -67,6 +73,24 @@ class Lieu(_Base):
     pays: str | None = Field(default=None, max_length=100)
     ville: str | None = Field(default=None, max_length=100)
     texte: str | None = Field(default=None, max_length=300)  # lieu tel qu'annoncé
+
+
+class Signal(_Base):
+    code: str = Field(min_length=1, max_length=50)
+    type: TypeSignal
+    points: int = Field(ge=-100, le=100)
+    message: str = Field(min_length=1, max_length=300)
+
+
+class Verification(_Base):
+    """Rapport anti-fraude d'une opportunité (cahier des charges, section 5)."""
+
+    score: int = Field(ge=0, le=100)
+    signaux: list[Signal]
+    conclusion: str = Field(max_length=300)
+    sources_consultees: list[str]
+    date: AwareDatetime
+    version_regles: int = Field(ge=1)
 
 
 class Opportunite(_Base):
@@ -100,6 +124,7 @@ class Opportunite(_Base):
     # Suivi par le radar
     statut: Statut = Statut.A_VERIFIER
     doublon_de: str | None = Field(default=None, max_length=260)  # clé de la fiche principale
+    verification: Verification | None = None
     premiere_detection: AwareDatetime = Field(default_factory=maintenant)
     derniere_mise_a_jour: AwareDatetime = Field(default_factory=maintenant)
 

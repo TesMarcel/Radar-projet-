@@ -3,6 +3,7 @@ import { delai, formaterPeriode, lieuLisible } from "../lib/format";
 import type { Opportunite } from "../lib/types";
 import { BadgeFormat, BadgeStatut, BadgeType } from "./Badges";
 import { BoutonFavori } from "./BoutonFavori";
+import { couleurScore } from "./Rapport";
 
 interface Props {
   opportunite: Opportunite;
@@ -57,6 +58,20 @@ export function Carte({ opportunite: o, favori, maintenant, onOuvrir, onFavori }
           <div>
             <dt className="sr-only">Conditions</dt>
             <dd>👥 {o.eligibilite}</dd>
+          </div>
+        )}
+        {o.verification && (
+          <div className="flex items-center gap-2 pt-1">
+            <dt className="text-xs text-slate-500">Confiance</dt>
+            <dd className="flex flex-1 items-center gap-2">
+              <span className="h-1.5 flex-1 overflow-hidden rounded-full bg-slate-800">
+                <span
+                  className={`block h-full ${couleurScore(o.verification.score)}`}
+                  style={{ width: `${o.verification.score}%` }}
+                />
+              </span>
+              <span className="text-xs tabular-nums text-slate-400">{o.verification.score}/100</span>
+            </dd>
           </div>
         )}
       </dl>

@@ -17,6 +17,8 @@ tableau de bord sur GitHub Pages (voir `../PLAN.md` pour le plan complet).
 | M5 — Alertes email, Telegram, ntfy (+ WhatsApp optionnel) | ✅ Prêt (à configurer) |
 | M6 — Tableau de bord (GitHub Pages, installable) | ✅ Prêt (actif une fois poussé) |
 | M7 — Sources Devpost, MLH, Zindi | ✅ Terminé (Kaggle : plus tard, demande un compte) |
+| M8 — IA locale (Ollama) | ⏸️ Mise de côté pour l'instant |
+| M9 — Anti-fraude (score explicable) | ✅ Terminé |
 
 ## Installation
 
@@ -67,6 +69,20 @@ actions épinglées sur un commit précis, dépendances figées par `uv.lock`.
 Pour chaque source : `robots.txt` et conditions vérifiés, données réduites à l'essentiel
 (pas de copie des descriptions), lien vers l'annonce d'origine, pause entre deux requêtes.
 Devpost ne donne que des jours : ces dates sont marquées « approximatives » et affichées sans heure.
+
+## Anti-fraude
+
+Chaque opportunité active reçoit un **score de confiance sur 100** et un rapport (`radar/antifraude.py`),
+calculés par des règles simples et explicables, sans IA :
+
+- ✅ **éléments confirmés** : source modérée (CTFtime, MLH, Zindi), organisateur, site officiel, dates, autre source ;
+- ❔ **informations manquantes** : jamais un motif de suspicion à elles seules ;
+- ⚠️ **signaux de risque** : frais demandés, lien vers une adresse IP ou raccourci, site non sécurisé,
+  dates incohérentes, titre peu informatif…
+
+Statuts : **Vérifié**, **À vérifier**, **Informations insuffisantes**, **Suspect** (plus *Expiré* et *Annulé*,
+gérés par le nettoyage). Les sites des organisateurs ne sont pas visités : le rapport l'indique.
+Un score élevé est une aide à la décision, **pas une garantie**.
 
 ## Alertes
 

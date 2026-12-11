@@ -1,6 +1,6 @@
 import { cle, type FormatOpportunite, type Opportunite, type TypeOpportunite } from "./types";
 
-export type FiltreStatut = "actives" | "toutes" | "expirees";
+export type FiltreStatut = "actives" | "verifiees" | "suspectes" | "toutes" | "expirees";
 export type Tri = "date" | "recentes";
 
 export interface Filtres {
@@ -76,6 +76,8 @@ export function filtrer(
     if (o.doublon_de !== null) return false; // les doublons sont affichés dans la fiche principale
     if (f.statut === "actives" && !estActive(o)) return false;
     if (f.statut === "expirees" && o.statut !== "expire") return false;
+    if (f.statut === "verifiees" && o.statut !== "verifie") return false;
+    if (f.statut === "suspectes" && o.statut !== "suspect") return false;
     if (f.type !== "tous" && o.type !== f.type) return false;
     if (f.format !== "tous" && o.format !== f.format) return false;
     if (f.sauvegardees && !favoris.has(cle(o))) return false;

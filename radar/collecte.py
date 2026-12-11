@@ -15,6 +15,7 @@ from pathlib import Path
 import httpx
 
 from radar.collecteurs.base import Collecteur
+from radar.antifraude import verifier_tout
 from radar.modeles import Opportunite
 from radar.nettoyage import nettoyer
 from radar.reseau import ClientWeb
@@ -23,7 +24,13 @@ from radar.stockage import charger, sauvegarder
 journal = logging.getLogger(__name__)
 
 # Champs gérés par le radar lui-même, ignorés pour savoir si une annonce a changé.
-_CHAMPS_DE_SUIVI = {"premiere_detection", "derniere_mise_a_jour", "statut", "doublon_de"}
+_CHAMPS_DE_SUIVI = {
+    "premiere_detection",
+    "derniere_mise_a_jour",
+    "statut",
+    "doublon_de",
+    "verification",
+}
 
 
 @dataclass
@@ -35,6 +42,7 @@ class Bilan:
     reactivees: list[str] = field(default_factory=list)
     supprimees: list[str] = field(default_factory=list)
     doublons: list[str] = field(default_factory=list)
+    suspectes: list[str] = field(default_factory=list)
     sources_en_erreur: list[str] = field(default_factory=list)
 
 
@@ -64,6 +72,7 @@ def fusionner(
                     "premiere_detection": ancienne.premiere_detection,
                     "statut": ancienne.statut,
                     "doublon_de": ancienne.doublon_de,
+                    "verification": ancienne.verification,
                     "derniere_mise_a_jour": maintenant,
                 }
             )
@@ -94,16 +103,18 @@ def lancer(
         donnees = fusionner(donnees, collectees, maintenant, bilan)
 
     donnees = nettoyer(donnees, maintenant, bilan)
+    donnees = verifier_tout(donnees, maintenant, bilan)
     sauvegarder(donnees.values(), chemin)
     journal.info(
         "bilan : %d nouvelle(s), %d modifiée(s), %d expirée(s), %d réactivée(s), "
-        "%d supprimée(s), %d doublon(s), %d au total, %d source(s) en erreur",
+        "%d supprimée(s), %d doublon(s), %d suspecte(s), %d au total, %d source(s) en erreur",
         len(bilan.nouvelles),
         len(bilan.modifiees),
         len(bilan.expirees),
         len(bilan.reactivees),
         len(bilan.supprimees),
         len(bilan.doublons),
+        len(bilan.suspectes),
         len(donnees),
         len(bilan.sources_en_erreur),
     )

@@ -22,6 +22,25 @@ export type Statut =
   | "expire"
   | "annule";
 
+export type TypeSignal = "confirme" | "manque" | "risque";
+
+export interface Signal {
+  code: string;
+  type: TypeSignal;
+  points: number;
+  message: string;
+}
+
+/** Rapport anti-fraude (radar/antifraude.py). */
+export interface Verification {
+  score: number;
+  signaux: Signal[];
+  conclusion: string;
+  sources_consultees: string[];
+  date: string;
+  version_regles: number;
+}
+
 export interface Lieu {
   pays: string | null;
   ville: string | null;
@@ -49,6 +68,7 @@ export interface Opportunite {
   eligibilite: string | null;
   statut: Statut;
   doublon_de: string | null;
+  verification: Verification | null;
   premiere_detection: string;
   derniere_mise_a_jour: string;
 }

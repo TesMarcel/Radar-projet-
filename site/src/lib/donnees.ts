@@ -1,4 +1,4 @@
-import type { Opportunite } from "./types";
+import type { Opportunite, Signal, Verification } from "./types";
 
 export class ErreurDonnees extends Error {}
 
@@ -36,11 +36,27 @@ function completer(o: Opportunite): Opportunite {
     format: o.format ?? "inconnu",
     statut: o.statut ?? "a_verifier",
     dates_approximatives: o.dates_approximatives === true,
+    verification: estVerification(o.verification) ? o.verification : null,
     derniere_mise_a_jour: o.derniere_mise_a_jour ?? o.premiere_detection,
     lieu: { pays: o.lieu.pays ?? null, ville: o.lieu.ville ?? null, texte: o.lieu.texte ?? null },
   };
   for (const champ of FACULTATIFS) copie[champ] = o[champ] ?? null;
   return copie;
+}
+
+function estVerification(v: unknown): v is Verification {
+  if (typeof v !== "object" || v === null) return false;
+  const x = v as Record<string, unknown>;
+  return (
+    typeof x.score === "number" &&
+    x.score >= 0 &&
+    x.score <= 100 &&
+    Array.isArray(x.signaux) &&
+    x.signaux.every((s) => typeof s === "object" && s !== null && typeof (s as Signal).message === "string") &&
+    Array.isArray(x.sources_consultees) &&
+    typeof x.conclusion === "string" &&
+    typeof x.date === "string"
+  );
 }
 
 function estValide(o: unknown): o is Opportunite {

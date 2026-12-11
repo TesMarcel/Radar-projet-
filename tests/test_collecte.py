@@ -60,7 +60,7 @@ def test_modification_detectee_et_historique_conserve(tmp_path):
     chemin = tmp_path / "opps.json"
     lancer([FauxCollecteur("a", {"1": "Un"})], chemin, T0)
     donnees = charger(chemin)
-    donnees["a:1"].statut = Statut.VERIFIE  # comme le fera l'anti-fraude plus tard
+    donnees["a:1"].statut = Statut.ANNULE  # statut que ni le nettoyage ni l'anti-fraude ne modifient
     from radar.stockage import sauvegarder
 
     sauvegarder(donnees.values(), chemin)
@@ -71,7 +71,7 @@ def test_modification_detectee_et_historique_conserve(tmp_path):
     assert opp.titre == "Un (dates changées)"
     assert opp.premiere_detection == T0
     assert opp.derniere_mise_a_jour == T1
-    assert opp.statut is Statut.VERIFIE
+    assert opp.statut is Statut.ANNULE
 
 
 def test_source_en_panne_n_efface_rien(tmp_path):

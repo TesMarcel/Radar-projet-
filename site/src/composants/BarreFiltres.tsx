@@ -72,6 +72,8 @@ export function BarreFiltres({ filtres, setFiltres, nombre }: Props) {
             className={champ}
           >
             <option value="actives">À venir et en cours</option>
+            <option value="verifiees">Vérifiées seulement</option>
+            <option value="suspectes">Suspectes</option>
             <option value="expirees">Expirées</option>
             <option value="toutes">Toutes</option>
           </select>

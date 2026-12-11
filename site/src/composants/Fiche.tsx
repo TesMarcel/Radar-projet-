@@ -3,6 +3,7 @@ import { dateDe, formaterDate, LIBELLES_STATUT, lieuLisible, lienSur } from "../
 import { cle, type Opportunite } from "../lib/types";
 import { BadgeFormat, BadgeStatut, BadgeType } from "./Badges";
 import { BoutonFavori } from "./BoutonFavori";
+import { Rapport } from "./Rapport";
 
 interface Props {
   opportunite: Opportunite;
@@ -109,6 +110,8 @@ export function Fiche({ opportunite: o, doublons, favori, onFavori, onFermer }: 
             <Ligne libelle="Détectée le" valeur={formaterDate(o.premiere_detection)} />
             <Ligne libelle="Mise à jour le" valeur={formaterDate(o.derniere_mise_a_jour)} />
           </dl>
+
+          <Rapport verification={o.verification} />
 
           {doublons.length > 0 && (
             <section>

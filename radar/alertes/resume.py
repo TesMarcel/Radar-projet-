@@ -117,7 +117,8 @@ def _ligne(opp: Opportunite) -> str:
     morceaux = [opp.titre, _format(opp), f"{_date(opp.date_debut, approx)} → {_date(opp.date_fin, approx)}"]
     if opp.eligibilite:
         morceaux.append(opp.eligibilite)
-    return "• " + " | ".join(morceaux) + f"\n  {opp.url}"
+    alerte = "⚠️ [Suspect] " if opp.statut is Statut.SUSPECT else ""
+    return f"• {alerte}" + " | ".join(morceaux) + f"\n  {opp.url}"
 
 
 def _section(titre: str, lignes: list[str]) -> list[str]:

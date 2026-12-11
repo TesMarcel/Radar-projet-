@@ -37,6 +37,7 @@ function creer(id: string, changements: Partial<Opportunite> = {}): Opportunite 
     eligibilite: null,
     statut: "a_verifier",
     doublon_de: null,
+    verification: null,
     premiere_detection: jours(-30),
     derniere_mise_a_jour: jours(-30),
     ...changements,
@@ -57,6 +58,31 @@ describe("lecture des données", () => {
     expect(o!.doublon_de).toBeNull();
     expect(o!.url_officielle).toBeNull();
     expect(filtrer([o!], FILTRES_PAR_DEFAUT, new Set())).toHaveLength(1);
+  });
+
+  it("ignore un rapport de vérification mal formé", () => {
+    const [ok] = lireDonnees({
+      version: 1,
+      opportunites: [
+        creer("1", {
+          verification: {
+            score: 80, signaux: [{ code: "x", type: "confirme", points: 5, message: "ok" }],
+            conclusion: "c", sources_consultees: [], date: "2026-12-11T00:00:00Z", version_regles: 1,
+          },
+        }),
+      ],
+    });
+    expect(ok!.verification?.score).toBe(80);
+    const [ko] = lireDonnees({ version: 1, opportunites: [{ ...creer("2"), verification: { score: 900 } }] });
+    expect(ko!.verification).toBeNull();
+  });
+
+  it("filtre vérifiées et suspectes", () => {
+    const l = [creer("1", { statut: "verifie" }), creer("2", { statut: "suspect" }), creer("3")];
+    const ids = (statut: "verifiees" | "suspectes") =>
+      filtrer(l, { ...FILTRES_PAR_DEFAUT, statut }, new Set(), MAINTENANT).map((o) => o.id_source);
+    expect(ids("verifiees")).toEqual(["1"]);
+    expect(ids("suspectes")).toEqual(["2"]);
   });
 
   it("refuse un fichier inattendu", () => {
