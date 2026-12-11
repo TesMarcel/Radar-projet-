@@ -1,0 +1,4 @@
+node_modules/
+dist/
+# Copie générée à partir de ../data/opportunites.json
+public/data/

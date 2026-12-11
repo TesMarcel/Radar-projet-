@@ -74,6 +74,8 @@ def sauvegarder(
     try:
         with os.fdopen(descripteur, "w", encoding="utf-8") as fichier:
             fichier.write(texte)
+        # mkstemp crée le fichier en lecture privée (600) ; ce fichier est public par nature.
+        os.chmod(temporaire, 0o644)
         os.replace(temporaire, chemin)
     except BaseException:
         Path(temporaire).unlink(missing_ok=True)

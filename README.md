@@ -15,6 +15,7 @@ tableau de bord sur GitHub Pages (voir `../PLAN.md` pour le plan complet).
 | M3 — Nettoyage (doublons, expirés, changements) | ✅ Terminé |
 | M4 — Automatisation GitHub Actions | ✅ Prêt (actif une fois poussé) |
 | M5 — Alertes email, Telegram, ntfy (+ WhatsApp optionnel) | ✅ Prêt (à configurer) |
+| M6 — Tableau de bord (GitHub Pages, installable) | ✅ Prêt (actif une fois poussé) |
 
 ## Installation
 
@@ -26,11 +27,26 @@ uv run pytest            # lance les tests
 uv run python -m radar   # lance le radar
 ```
 
+## Tableau de bord
+
+Site statique (React + TypeScript + Tailwind) dans `site/`, publié sur GitHub Pages :
+liste avec recherche et filtres, fiches détaillées, calendrier, opportunités sauvegardées ★
+(gardées dans le navigateur uniquement), thème sombre, installable comme application.
+
+```bash
+cd site
+npm ci            # installe les dépendances (versions exactes)
+npm run dev       # site de développement sur http://localhost:5173
+npm run verifier  # types + tests
+npm run build     # version publiable dans site/dist
+```
+
 ## Automatisation (GitHub Actions)
 
 | Workflow | Quand | Ce qu'il fait |
 |---|---|---|
-| `tests.yml` | À chaque envoi de code | Lance tous les tests |
+| `tests.yml` | À chaque envoi de code | Lance tous les tests (moteur Python + site) |
+| `pages.yml` | Après chaque radar, ou si le site change | Compile et publie le tableau de bord sur GitHub Pages |
 | `radar.yml` | Chaque jour à 05:17 UTC (06:17 au Cameroun), ou à la main | Collecte, nettoie, et commite `data/opportunites.json` s'il a changé |
 
 Lancer le radar à la main : onglet **Actions** du dépôt → **Radar quotidien** → **Run workflow**.

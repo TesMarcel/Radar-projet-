@@ -1,0 +1,15 @@
+{
+  "name": "Hackathon Radar",
+  "short_name": "Radar",
+  "description": "Radar personnel d'opportunités tech : hackathons, CTF, concours IA.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "icons": [
+    { "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

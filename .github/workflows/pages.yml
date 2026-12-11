@@ -1,0 +1,67 @@
+# Publie le tableau de bord sur GitHub Pages.
+# Prérequis (une seule fois) : Settings → Pages → Source : « GitHub Actions ».
+name: Tableau de bord
+
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", ".github/workflows/pages.yml"]
+  # Après chaque radar quotidien, pour afficher les nouvelles données.
+  # (Les commits faits par le radar ne déclenchent pas `push` : c'est voulu par GitHub.)
+  workflow_run:
+    workflows: ["Radar quotidien"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  construire:
+    # Si le radar a été annulé, il n'y a rien de nouveau à publier.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion != 'cancelled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Récupérer le code (et les dernières données)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Installer Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "26"
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Installer, tester et compiler le site
+        working-directory: site
+        run: |
+          npm ci
+          npm run verifier
+          npm run build
+
+      - name: Préparer la publication
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: site/dist
+
+  publier:
+    needs: construire
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write # publier sur GitHub Pages
+      id-token: write # prouver à GitHub Pages que la publication vient bien de ce dépôt
+    environment:
+      name: github-pages
+      url: ${{ steps.publication.outputs.page_url }}
+    steps:
+      - name: Publier
+        id: publication
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

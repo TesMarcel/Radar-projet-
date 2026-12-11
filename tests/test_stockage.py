@@ -73,3 +73,9 @@ def test_json_corrompu_refuse(tmp_path):
     chemin.write_text("{pas du json")
     with pytest.raises(ErreurStockage):
         charger(chemin)
+
+
+def test_fichier_lisible_par_tous(tmp_path):
+    chemin = tmp_path / "opps.json"
+    sauvegarder([creer("1")], chemin)
+    assert chemin.stat().st_mode & 0o777 == 0o644

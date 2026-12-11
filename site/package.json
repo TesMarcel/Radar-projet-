@@ -1,0 +1,28 @@
+{
+  "name": "hackathon-radar-site",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "donnees": "node scripts/copier-donnees.mjs",
+    "dev": "npm run donnees && vite",
+    "build": "npm run donnees && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "verifier": "tsc --noEmit && vitest run"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.0.2",
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
+  }
+}
