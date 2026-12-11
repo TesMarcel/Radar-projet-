@@ -1,3 +1,4 @@
+import { LIBELLES_ECHEANCE, prochaineEcheance } from "../lib/filtres";
 import { delai, formaterPeriode, lieuLisible } from "../lib/format";
 import type { Opportunite } from "../lib/types";
 import { BadgeFormat, BadgeStatut, BadgeType } from "./Badges";
@@ -12,7 +13,8 @@ interface Props {
 }
 
 export function Carte({ opportunite: o, favori, maintenant, onOuvrir, onFavori }: Props) {
-  const bientot = delai(o.date_debut, maintenant);
+  const echeance = prochaineEcheance(o, maintenant);
+  const bientot = echeance && delai(echeance.iso, maintenant, o.dates_approximatives ? "UTC" : undefined);
   const lieu = lieuLisible(o);
   return (
     <article className="group relative flex h-full min-w-0 flex-col gap-3 rounded-xl border border-slate-800 bg-slate-900/60 p-4 transition hover:border-emerald-500/50 hover:bg-slate-900">
@@ -37,10 +39,12 @@ export function Carte({ opportunite: o, favori, maintenant, onOuvrir, onFavori }
           <dt className="sr-only">Dates</dt>
           <dd>📅 {formaterPeriode(o)}</dd>
         </div>
-        {bientot && (
+        {echeance && bientot && (
           <div>
-            <dt className="sr-only">Début</dt>
-            <dd className="text-emerald-300">Commence {bientot}</dd>
+            <dt className="sr-only">Prochaine échéance</dt>
+            <dd className={echeance.quoi === "debut" ? "text-emerald-300" : "text-amber-300"}>
+              {LIBELLES_ECHEANCE[echeance.quoi]} {bientot}
+            </dd>
           </div>
         )}
         {lieu && (

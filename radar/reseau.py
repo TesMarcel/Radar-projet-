@@ -94,6 +94,7 @@ class ClientWeb:
         *,
         params: dict[str, Any] | None = None,
         json_corps: Any = None,
+        entetes: dict[str, str] | None = None,
     ) -> bytes:
         """Envoie une requête et renvoie le contenu de la réponse (2xx uniquement)."""
         adresse = self._verifier(url)
@@ -101,7 +102,9 @@ class ClientWeb:
         self._patienter(hote)
         journal.info("%s https://%s/…", methode, hote)  # jamais le chemin ni les paramètres
         try:
-            with self._client.stream(methode, adresse, params=params, json=json_corps) as reponse:
+            with self._client.stream(
+                methode, adresse, params=params, json=json_corps, headers=entetes
+            ) as reponse:
                 if reponse.is_redirect:
                     raise ErreurReseau(f"redirection non suivie ({reponse.status_code})")
                 if not reponse.is_success:
@@ -116,6 +119,11 @@ class ClientWeb:
             # `from None` : l'exception d'origine pourrait contenir l'URL complète.
             raise ErreurReseau(f"échec de la requête vers {hote} ({type(erreur).__name__})") from None
         return b"".join(morceaux)
+
+    def get_texte(self, url: str, params: dict[str, Any] | None = None) -> str:
+        """Récupère une page HTML ou texte (décodée en UTF-8)."""
+        contenu = self.requete("GET", url, params=params, entetes={"Accept": "text/html"})
+        return contenu.decode("utf-8", errors="replace")
 
     def get_json(self, url: str, params: dict[str, Any] | None = None) -> Any:
         contenu = self.requete("GET", url, params=params)

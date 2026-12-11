@@ -42,7 +42,10 @@ export default function App() {
   useEffect(() => ecrireFavoris(favoris), [favoris]);
 
   const liste = etat.type === "pret" ? etat.liste : [];
-  const resultats = useMemo(() => filtrer(liste, filtres, favoris), [liste, filtres, favoris]);
+  const resultats = useMemo(
+    () => filtrer(liste, filtres, favoris, maintenant),
+    [liste, filtres, favoris, maintenant],
+  );
   const stats = useMemo(() => statistiques(liste, maintenant), [liste, maintenant]);
   const derniereMaj = useMemo(
     () => liste.reduce<string | null>((max, o) => (!max || o.derniere_mise_a_jour > max ? o.derniere_mise_a_jour : max), null),
@@ -127,7 +130,7 @@ export default function App() {
       )}
 
       <footer className="mt-12 border-t border-slate-800 pt-6 text-center text-xs text-slate-500">
-        Données collectées automatiquement depuis des sources publiques (dont CTFtime). Vérifie toujours le site
+        Données collectées automatiquement depuis des sources publiques (CTFtime, Devpost, MLH, Zindi). Vérifie toujours le site
         officiel. Les sauvegardes ★ restent dans ce navigateur.
       </footer>
 

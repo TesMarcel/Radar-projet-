@@ -1,4 +1,4 @@
-import { agenda } from "../lib/filtres";
+import { agenda, LIBELLES_ECHEANCE } from "../lib/filtres";
 import { formaterPeriode, LIBELLES_FORMAT } from "../lib/format";
 import { cle, type Opportunite } from "../lib/types";
 
@@ -31,13 +31,16 @@ export function Calendrier({ opportunites, maintenant, favoris, onOuvrir }: Prop
         <li key={jour} className="grid gap-3 sm:grid-cols-[12rem_1fr]">
           <h3 className="pt-2 text-sm font-semibold text-emerald-300">{titreJour(jour)}</h3>
           <ul className="space-y-2">
-            {liste.map((o) => (
+            {liste.map(({ opportunite: o, echeance }) => (
               <li key={cle(o)}>
                 <button
                   type="button"
                   onClick={() => onOuvrir(o)}
                   className="flex w-full flex-col gap-0.5 rounded-lg border border-slate-800 bg-slate-900/60 px-4 py-3 text-left transition hover:border-emerald-500/50 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
                 >
+                  <span className={`text-xs font-medium ${echeance.quoi === "debut" ? "text-emerald-300" : "text-amber-300"}`}>
+                    {LIBELLES_ECHEANCE[echeance.quoi]}
+                  </span>
                   <span className="font-medium text-slate-50">
                     {favoris.has(cle(o)) && <span className="mr-1 text-amber-300">★</span>}
                     {o.titre}

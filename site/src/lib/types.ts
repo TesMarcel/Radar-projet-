@@ -42,6 +42,8 @@ export interface Opportunite {
   date_debut: string | null;
   date_fin: string | null;
   date_limite_inscription: string | null;
+  /** La source ne donne que des jours, sans heure : afficher la date seule. */
+  dates_approximatives: boolean;
   recompenses: string | null;
   frais_participation: string | null;
   eligibilite: string | null;

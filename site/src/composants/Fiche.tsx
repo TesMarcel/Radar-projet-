@@ -1,5 +1,5 @@
 import { type ReactNode, useEffect, useRef } from "react";
-import { formaterDate, LIBELLES_STATUT, lieuLisible, lienSur } from "../lib/format";
+import { dateDe, formaterDate, LIBELLES_STATUT, lieuLisible, lienSur } from "../lib/format";
 import { cle, type Opportunite } from "../lib/types";
 import { BadgeFormat, BadgeStatut, BadgeType } from "./Badges";
 import { BoutonFavori } from "./BoutonFavori";
@@ -87,12 +87,17 @@ export function Fiche({ opportunite: o, doublons, favori, onFavori, onFermer }: 
           </div>
 
           <dl className="divide-y divide-slate-800">
-            <Ligne libelle="Début" valeur={o.date_debut ? formaterDate(o.date_debut) : null} />
-            <Ligne libelle="Fin" valeur={o.date_fin ? formaterDate(o.date_fin) : null} />
+            <Ligne libelle="Début" valeur={o.date_debut ? dateDe(o, o.date_debut) : null} />
+            <Ligne libelle="Fin" valeur={o.date_fin ? dateDe(o, o.date_fin) : null} />
             <Ligne
               libelle="Fin des inscriptions"
-              valeur={o.date_limite_inscription ? formaterDate(o.date_limite_inscription) : null}
+              valeur={o.date_limite_inscription ? dateDe(o, o.date_limite_inscription) : null}
             />
+            {o.dates_approximatives && (
+              <p className="py-2 text-xs text-slate-500">
+                La source ne précise pas les heures : vérifie l'heure limite exacte sur l'annonce.
+              </p>
+            )}
             <Ligne libelle="Lieu" valeur={lieuLisible(o)} />
             <Ligne libelle="Organisateur" valeur={o.organisateur} />
             <Ligne libelle="Conditions" valeur={o.eligibilite} />

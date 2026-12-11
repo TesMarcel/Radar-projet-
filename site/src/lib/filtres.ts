@@ -34,7 +34,43 @@ export function estActive(o: Opportunite): boolean {
 
 const temps = (iso: string | null): number => (iso ? new Date(iso).getTime() : Number.POSITIVE_INFINITY);
 
-export function filtrer(liste: Opportunite[], f: Filtres, favoris: ReadonlySet<string>): Opportunite[] {
+export type TypeEcheance = "inscription" | "debut" | "fin";
+
+export interface Echeance {
+  iso: string;
+  quoi: TypeEcheance;
+}
+
+export const LIBELLES_ECHEANCE: Record<TypeEcheance, string> = {
+  inscription: "Fin des inscriptions",
+  debut: "Commence",
+  fin: "Se termine",
+};
+
+/**
+ * Prochaine date importante encore à venir : fin des inscriptions, début, ou fin
+ * pour un événement déjà en cours. C'est elle qui compte pour l'utilisateur.
+ */
+export function prochaineEcheance(o: Opportunite, maintenant: Date): Echeance | null {
+  const t = maintenant.getTime();
+  const candidates: Array<[string | null, TypeEcheance]> = [
+    [o.date_limite_inscription, "inscription"],
+    [o.date_debut, "debut"],
+    [o.date_fin, "fin"],
+  ];
+  let meilleure: Echeance | null = null;
+  for (const [iso, quoi] of candidates) {
+    if (iso && temps(iso) >= t && (!meilleure || temps(iso) < temps(meilleure.iso))) meilleure = { iso, quoi };
+  }
+  return meilleure;
+}
+
+export function filtrer(
+  liste: Opportunite[],
+  f: Filtres,
+  favoris: ReadonlySet<string>,
+  maintenant: Date = new Date(),
+): Opportunite[] {
   const recherche = normaliser(f.texte);
   const resultat = liste.filter((o) => {
     if (o.doublon_de !== null) return false; // les doublons sont affichés dans la fiche principale
@@ -54,10 +90,11 @@ export function filtrer(liste: Opportunite[], f: Filtres, favoris: ReadonlySet<s
     return true;
   });
 
+  const echeance = (o: Opportunite) => temps(prochaineEcheance(o, maintenant)?.iso ?? null);
   return resultat.sort((a, b) =>
     f.tri === "recentes"
       ? temps(b.premiere_detection) - temps(a.premiere_detection) || cle(a).localeCompare(cle(b))
-      : temps(a.date_debut) - temps(b.date_debut) || cle(a).localeCompare(cle(b)),
+      : echeance(a) - echeance(b) || temps(a.date_debut) - temps(b.date_debut) || cle(a).localeCompare(cle(b)),
   );
 }
 
@@ -95,20 +132,26 @@ export function jourDe(iso: string, fuseau?: string): string {
   return new Intl.DateTimeFormat("en-CA", { timeZone: fuseau }).format(new Date(iso));
 }
 
-/** Agenda : opportunités actives à venir ou en cours, regroupées par jour de début. */
-export function agenda(
-  liste: Opportunite[],
-  maintenant: Date,
-  fuseau?: string,
-): Array<[string, Opportunite[]]> {
-  const t = maintenant.getTime();
-  const groupes = new Map<string, Opportunite[]>();
+export interface EntreeAgenda {
+  opportunite: Opportunite;
+  echeance: Echeance;
+}
+
+/** Agenda : opportunités actives regroupées par jour de leur prochaine échéance. */
+export function agenda(liste: Opportunite[], maintenant: Date, fuseau?: string): Array<[string, EntreeAgenda[]]> {
+  const groupes = new Map<string, EntreeAgenda[]>();
   liste
-    .filter((o) => estActive(o) && o.date_debut && temps(o.date_fin ?? o.date_debut) >= t)
-    .sort((a, b) => temps(a.date_debut) - temps(b.date_debut) || cle(a).localeCompare(cle(b)))
-    .forEach((o) => {
-      const jour = jourDe(o.date_debut as string, fuseau);
-      groupes.set(jour, [...(groupes.get(jour) ?? []), o]);
+    .filter(estActive)
+    .map((o) => ({ opportunite: o, echeance: prochaineEcheance(o, maintenant) }))
+    .filter((e): e is EntreeAgenda => e.echeance !== null)
+    .sort(
+      (a, b) =>
+        temps(a.echeance.iso) - temps(b.echeance.iso) || cle(a.opportunite).localeCompare(cle(b.opportunite)),
+    )
+    .forEach((e) => {
+      // Dates approximatives : le jour est celui de la source (UTC).
+      const jour = jourDe(e.echeance.iso, e.opportunite.dates_approximatives ? "UTC" : fuseau);
+      groupes.set(jour, [...(groupes.get(jour) ?? []), e]);
     });
   return [...groupes.entries()];
 }

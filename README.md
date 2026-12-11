@@ -16,6 +16,7 @@ tableau de bord sur GitHub Pages (voir `../PLAN.md` pour le plan complet).
 | M4 — Automatisation GitHub Actions | ✅ Prêt (actif une fois poussé) |
 | M5 — Alertes email, Telegram, ntfy (+ WhatsApp optionnel) | ✅ Prêt (à configurer) |
 | M6 — Tableau de bord (GitHub Pages, installable) | ✅ Prêt (actif une fois poussé) |
+| M7 — Sources Devpost, MLH, Zindi | ✅ Terminé (Kaggle : plus tard, demande un compte) |
 
 ## Installation
 
@@ -53,6 +54,19 @@ Lancer le radar à la main : onglet **Actions** du dépôt → **Radar quotidien
 
 Sécurité : permissions minimales (lecture seule, écriture seulement pour le job du radar),
 actions épinglées sur un commit précis, dépendances figées par `uv.lock`.
+
+## Sources
+
+| Source | Contenu | Accès | Requêtes / jour |
+|---|---|---|---|
+| CTFtime | CTF / cybersécurité | API publique documentée | 1 |
+| Devpost | Hackathons (surtout en ligne) | JSON public de leur site | ≤ 10 (40 annonces/page) |
+| MLH | Hackathons étudiants | JSON intégré à la page publique | 1 |
+| Zindi | Data science / IA (Afrique) | API publique de leur site | 1 |
+
+Pour chaque source : `robots.txt` et conditions vérifiés, données réduites à l'essentiel
+(pas de copie des descriptions), lien vers l'annonce d'origine, pause entre deux requêtes.
+Devpost ne donne que des jours : ces dates sont marquées « approximatives » et affichées sans heure.
 
 ## Alertes
 

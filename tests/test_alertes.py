@@ -107,6 +107,13 @@ def test_texte_long_heure_du_cameroun_et_liens(monkeypatch):
     assert "Tableau de bord : https://tableau.exemple" in texte
 
 
+def test_dates_approximatives_sans_heure():
+    opp = creer("1", date_debut=datetime(2026, 12, 20, tzinfo=UTC),
+                date_fin=datetime(2026, 12, 31, 23, 59, tzinfo=UTC), dates_approximatives=True)
+    texte = r.texte_long(r.Resume(nouvelles=[opp]))
+    assert "20/12 → 31/12" in texte and ":00" not in texte.split("\n")[3]
+
+
 def test_liste_trop_longue_resumee():
     texte = r.texte_long(r.Resume(nouvelles=[creer(str(i)) for i in range(20)]))
     assert "… et 5 autre(s)" in texte

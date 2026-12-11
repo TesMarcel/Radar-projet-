@@ -13,9 +13,7 @@ import logging
 from datetime import datetime, timedelta
 from typing import Any
 
-from pydantic import HttpUrl, TypeAdapter, ValidationError
-
-from radar.collecteurs.base import ErreurCollecte, texte_ou_none
+from radar.collecteurs.base import ErreurCollecte, texte_ou_none, url_ou_none
 from radar.modeles import Format, Lieu, Opportunite, TypeOpportunite
 from radar.reseau import ClientWeb
 
@@ -34,19 +32,6 @@ RESTRICTIONS = {
     "High-school": "Réservé aux lycéens",
     "Individual": "Individuel (pas d'équipe)",
 }
-
-_ADAPTATEUR_URL = TypeAdapter(HttpUrl)
-
-
-def _url_ou_none(valeur: object) -> HttpUrl | None:
-    texte = texte_ou_none(valeur, 2000)
-    if texte is None:
-        return None
-    try:
-        return _ADAPTATEUR_URL.validate_python(texte)
-    except ValidationError:
-        return None
-
 
 def convertir(evenement: dict[str, Any], maintenant: datetime) -> Opportunite:
     """Transforme un événement de l'API CTFtime en Opportunite."""
@@ -74,7 +59,7 @@ def convertir(evenement: dict[str, Any], maintenant: datetime) -> Opportunite:
         titre=texte_ou_none(evenement.get("title"), 300) or "",
         # Lien construit nous-mêmes : on ne fait pas confiance au champ fourni.
         url=f"https://ctftime.org/event/{identifiant}/",
-        url_officielle=_url_ou_none(evenement.get("url")),
+        url_officielle=url_ou_none(evenement.get("url")),
         type=TypeOpportunite.CTF,
         organisateur=texte_ou_none(organisateurs, 200),
         format=format_,

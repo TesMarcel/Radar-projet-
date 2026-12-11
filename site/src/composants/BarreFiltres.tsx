@@ -31,7 +31,7 @@ export function BarreFiltres({ filtres, setFiltres, nombre }: Props) {
         <label className="flex items-center gap-2 text-sm text-slate-400">
           Trier par
           <select value={filtres.tri} onChange={(e) => maj("tri", e.target.value as Filtres["tri"])} className={champ}>
-            <option value="date">Date de début</option>
+            <option value="date">Prochaine échéance</option>
             <option value="recentes">Plus récemment détectées</option>
           </select>
         </label>

@@ -1,8 +1,16 @@
 import { describe, expect, it } from "vitest";
 import { ErreurDonnees, lireDonnees } from "./donnees";
 import { basculer, ecrireFavoris, lireFavoris } from "./favoris";
-import { agenda, doublonsDe, FILTRES_PAR_DEFAUT, filtrer, normaliser, statistiques } from "./filtres";
-import { delai, formaterDate, lienSur } from "./format";
+import {
+  agenda,
+  doublonsDe,
+  FILTRES_PAR_DEFAUT,
+  filtrer,
+  normaliser,
+  prochaineEcheance,
+  statistiques,
+} from "./filtres";
+import { delai, formaterDate, formaterPeriode, lienSur } from "./format";
 import type { Opportunite } from "./types";
 
 const MAINTENANT = new Date("2026-12-11T12:00:00Z");
@@ -23,6 +31,7 @@ function creer(id: string, changements: Partial<Opportunite> = {}): Opportunite 
     date_debut: jours(5),
     date_fin: jours(6),
     date_limite_inscription: null,
+    dates_approximatives: false,
     recompenses: null,
     frais_participation: null,
     eligibilite: null,
@@ -112,17 +121,37 @@ describe("statistiques et agenda", () => {
     expect(statistiques(liste, MAINTENANT)).toEqual({ actives: 2, nouvelles7j: 1, enLigne: 1, echeances7j: 1 });
   });
 
-  it("regroupe par jour, garde les événements en cours, exclut les passés", () => {
+  it("regroupe par prochaine échéance : un événement en cours apparaît à sa date de fin", () => {
     const liste = [
       creer("1", { date_debut: "2026-12-15T09:00:00Z", date_fin: "2026-12-16T09:00:00Z" }),
       creer("2", { date_debut: "2026-12-15T18:00:00Z", date_fin: "2026-12-16T09:00:00Z" }),
-      creer("3", { date_debut: "2026-12-10T09:00:00Z", date_fin: "2026-12-12T09:00:00Z" }), // en cours
+      creer("3", { date_debut: "2026-02-10T09:00:00Z", date_fin: "2026-12-12T09:00:00Z" }), // en cours
       creer("4", { date_debut: "2026-12-01T09:00:00Z", date_fin: "2026-12-02T09:00:00Z" }), // passé
     ];
-    const resultat = agenda(liste, MAINTENANT, "UTC").map(([j, l]) => [j, l.map((o) => o.id_source)]);
+    const resultat = agenda(liste, MAINTENANT, "UTC").map(([j, l]) => [
+      j,
+      l.map((e) => `${e.opportunite.id_source}:${e.echeance.quoi}`),
+    ]);
     expect(resultat).toEqual([
-      ["2026-12-10", ["3"]],
-      ["2026-12-15", ["1", "2"]],
+      ["2026-12-12", ["3:fin"]],
+      ["2026-12-15", ["1:debut", "2:debut"]],
+    ]);
+  });
+
+  it("la fin des inscriptions passe avant le début", () => {
+    const o = creer("1", { date_limite_inscription: jours(2), date_debut: jours(5) });
+    expect(prochaineEcheance(o, MAINTENANT)).toEqual({ iso: jours(2), quoi: "inscription" });
+    expect(prochaineEcheance(creer("2", { date_debut: jours(-5), date_fin: jours(-1) }), MAINTENANT)).toBeNull();
+  });
+
+  it("trie par prochaine échéance", () => {
+    const l = [
+      creer("ancien-en-cours", { date_debut: jours(-200), date_fin: jours(20) }),
+      creer("bientot", { date_debut: jours(3), date_fin: jours(4) }),
+    ];
+    expect(filtrer(l, FILTRES_PAR_DEFAUT, new Set(), MAINTENANT).map((o) => o.id_source)).toEqual([
+      "bientot",
+      "ancien-en-cours",
     ]);
   });
 });
@@ -132,6 +161,18 @@ describe("mise en forme", () => {
     expect(formaterDate("2026-12-12T09:00:00Z", "Africa/Douala")).toContain("10:00");
     expect(formaterDate(null)).toBe("Date inconnue");
     expect(formaterDate("n'importe quoi")).toBe("Date invalide");
+  });
+
+  it("n'invente pas d'heure pour les dates approximatives", () => {
+    const o = creer("1", {
+      dates_approximatives: true,
+      date_debut: "2026-12-20T00:00:00Z",
+      date_fin: "2026-12-31T23:59:00Z",
+    });
+    const texte = formaterPeriode(o, "Africa/Douala");
+    expect(texte).toContain("20 déc.");
+    expect(texte).toContain("31 déc."); // pas « 1 janv. » à cause du décalage horaire
+    expect(texte).not.toMatch(/\d{2}:\d{2}/);
   });
 
   it("calcule le délai en jours du calendrier", () => {

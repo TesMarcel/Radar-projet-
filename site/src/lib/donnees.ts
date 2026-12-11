@@ -35,6 +35,7 @@ function completer(o: Opportunite): Opportunite {
     type: o.type ?? "autre",
     format: o.format ?? "inconnu",
     statut: o.statut ?? "a_verifier",
+    dates_approximatives: o.dates_approximatives === true,
     derniere_mise_a_jour: o.derniere_mise_a_jour ?? o.premiere_detection,
     lieu: { pays: o.lieu.pays ?? null, ville: o.lieu.ville ?? null, texte: o.lieu.texte ?? null },
   };

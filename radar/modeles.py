@@ -88,6 +88,9 @@ class Opportunite(_Base):
     date_debut: AwareDatetime | None = None
     date_fin: AwareDatetime | None = None
     date_limite_inscription: AwareDatetime | None = None
+    # Vrai si la source ne donne que des jours, sans heure (ex. Devpost) : on
+    # affiche alors la date seule, pour ne pas inventer une heure trompeuse.
+    dates_approximatives: bool = False
 
     # Conditions
     recompenses: str | None = Field(default=None, max_length=1000)

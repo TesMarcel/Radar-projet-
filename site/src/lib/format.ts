@@ -30,8 +30,12 @@ export const LIBELLES_STATUT: Record<Statut, string> = {
   annule: "Annulé",
 };
 
-/** Date dans le fuseau horaire de l'appareil, ex. « sam. 12 déc., 10:00 ». */
-export function formaterDate(iso: string | null, fuseau?: string): string {
+/**
+ * Date dans le fuseau de l'appareil, ex. « sam. 12 déc., 10:00 ».
+ * `sansHeure` : la source ne donne que le jour (dates approximatives) ; on
+ * l'affiche tel quel (UTC), sans inventer d'heure.
+ */
+export function formaterDate(iso: string | null, fuseau?: string, sansHeure = false): string {
   if (!iso) return "Date inconnue";
   const date = new Date(iso);
   if (Number.isNaN(date.getTime())) return "Date invalide";
@@ -39,16 +43,19 @@ export function formaterDate(iso: string | null, fuseau?: string): string {
     weekday: "short",
     day: "numeric",
     month: "short",
-    hour: "2-digit",
-    minute: "2-digit",
-    timeZone: fuseau,
+    ...(sansHeure ? {} : { hour: "2-digit", minute: "2-digit" }),
+    timeZone: sansHeure ? "UTC" : fuseau,
   }).format(date);
 }
 
+/** Date d'une opportunité, en tenant compte de ses dates approximatives. */
+export const dateDe = (o: Opportunite, iso: string | null, fuseau?: string): string =>
+  formaterDate(iso, fuseau, o.dates_approximatives);
+
 export function formaterPeriode(o: Opportunite, fuseau?: string): string {
   if (!o.date_debut) return "Dates inconnues";
-  if (!o.date_fin) return `À partir du ${formaterDate(o.date_debut, fuseau)}`;
-  return `${formaterDate(o.date_debut, fuseau)} → ${formaterDate(o.date_fin, fuseau)}`;
+  if (!o.date_fin) return `À partir du ${dateDe(o, o.date_debut, fuseau)}`;
+  return `${dateDe(o, o.date_debut, fuseau)} → ${dateDe(o, o.date_fin, fuseau)}`;
 }
 
 /** Délai en jours du calendrier : « aujourd'hui », « demain », « dans 3 jours ». Null si la date est passée. */

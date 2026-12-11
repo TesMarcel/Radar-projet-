@@ -93,8 +93,11 @@ def fuseau() -> ZoneInfo:
         return ZoneInfo("UTC")
 
 
-def _date(d: datetime | None) -> str:
-    return d.astimezone(fuseau()).strftime("%d/%m %H:%M") if d else "?"
+def _date(d: datetime | None, approximative: bool = False) -> str:
+    if d is None:
+        return "?"
+    # Date sans heure : le jour est celui de la source (UTC), sans conversion.
+    return d.strftime("%d/%m") if approximative else d.astimezone(fuseau()).strftime("%d/%m %H:%M")
 
 
 def _format(opp: Opportunite) -> str:
@@ -110,7 +113,8 @@ def _format(opp: Opportunite) -> str:
 
 
 def _ligne(opp: Opportunite) -> str:
-    morceaux = [opp.titre, _format(opp), f"{_date(opp.date_debut)} → {_date(opp.date_fin)}"]
+    approx = opp.dates_approximatives
+    morceaux = [opp.titre, _format(opp), f"{_date(opp.date_debut, approx)} → {_date(opp.date_fin, approx)}"]
     if opp.eligibilite:
         morceaux.append(opp.eligibilite)
     return "• " + " | ".join(morceaux) + f"\n  {opp.url}"
@@ -141,7 +145,7 @@ def texte_long(resume: Resume, url_tableau: str | None = None) -> str:
     lignes += _section("🆕 NOUVELLES", [_ligne(o) for o in resume.nouvelles])
     lignes += _section(
         "⏰ ÉCHÉANCES DANS 3 JOURS",
-        [f"• {lib} le {_date(q)} : {o.titre}\n  {o.url}" for o, lib, q in resume.echeances],
+        [f"• {lib} le {_date(q, o.dates_approximatives)} : {o.titre}\n  {o.url}" for o, lib, q in resume.echeances],
     )
     lignes += _section(
         "✏️ MODIFIÉES",
