@@ -96,6 +96,7 @@ class Opportunite(_Base):
 
     # Suivi par le radar
     statut: Statut = Statut.A_VERIFIER
+    doublon_de: str | None = Field(default=None, max_length=260)  # clé de la fiche principale
     premiere_detection: AwareDatetime = Field(default_factory=maintenant)
     derniere_mise_a_jour: AwareDatetime = Field(default_factory=maintenant)
 

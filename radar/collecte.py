@@ -16,19 +16,25 @@ import httpx
 
 from radar.collecteurs.base import Collecteur
 from radar.modeles import Opportunite
+from radar.nettoyage import nettoyer
 from radar.reseau import ClientWeb
 from radar.stockage import charger, sauvegarder
 
 journal = logging.getLogger(__name__)
 
 # Champs gérés par le radar lui-même, ignorés pour savoir si une annonce a changé.
-_CHAMPS_DE_SUIVI = {"premiere_detection", "derniere_mise_a_jour", "statut"}
+_CHAMPS_DE_SUIVI = {"premiere_detection", "derniere_mise_a_jour", "statut", "doublon_de"}
 
 
 @dataclass
 class Bilan:
     nouvelles: list[str] = field(default_factory=list)
     modifiees: list[str] = field(default_factory=list)
+    champs_modifies: dict[str, list[str]] = field(default_factory=dict)
+    expirees: list[str] = field(default_factory=list)
+    reactivees: list[str] = field(default_factory=list)
+    supprimees: list[str] = field(default_factory=list)
+    doublons: list[str] = field(default_factory=list)
     sources_en_erreur: list[str] = field(default_factory=list)
 
 
@@ -48,12 +54,16 @@ def fusionner(
         if ancienne is None:
             bilan.nouvelles.append(opp.cle)
             resultat[opp.cle] = opp
-        elif _contenu(ancienne) != _contenu(opp):
+        elif (avant := _contenu(ancienne)) != (apres := _contenu(opp)):
             bilan.modifiees.append(opp.cle)
+            bilan.champs_modifies[opp.cle] = sorted(
+                c for c in avant.keys() | apres.keys() if avant.get(c) != apres.get(c)
+            )
             resultat[opp.cle] = opp.model_copy(
                 update={
                     "premiere_detection": ancienne.premiere_detection,
                     "statut": ancienne.statut,
+                    "doublon_de": ancienne.doublon_de,
                     "derniere_mise_a_jour": maintenant,
                 }
             )
@@ -83,11 +93,17 @@ def lancer(
         journal.info("%s : %d opportunité(s) reçue(s)", collecteur.nom, len(collectees))
         donnees = fusionner(donnees, collectees, maintenant, bilan)
 
+    donnees = nettoyer(donnees, maintenant, bilan)
     sauvegarder(donnees.values(), chemin)
     journal.info(
-        "bilan : %d nouvelle(s), %d modifiée(s), %d au total, %d source(s) en erreur",
+        "bilan : %d nouvelle(s), %d modifiée(s), %d expirée(s), %d réactivée(s), "
+        "%d supprimée(s), %d doublon(s), %d au total, %d source(s) en erreur",
         len(bilan.nouvelles),
         len(bilan.modifiees),
+        len(bilan.expirees),
+        len(bilan.reactivees),
+        len(bilan.supprimees),
+        len(bilan.doublons),
         len(donnees),
         len(bilan.sources_en_erreur),
     )
