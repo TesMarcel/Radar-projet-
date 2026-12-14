@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nombre": 206,
+  "nombre": 213,
   "opportunites": [
     {
       "source": "ctftime",
@@ -89,7 +89,7 @@
       "date_fin": "2026-12-28T04:59:59Z",
       "date_limite_inscription": null,
       "dates_approximatives": false,
-      "recompenses": "MORE PRIZE POOL TBA\r\n\r\nCONFIRMED PRIZE POOL: 45 PRIZES AND COUNTING!\r\n\r\n1st Place\r\n• 5× .xyz domains\r\n• 2× 12-month SkillBit subscriptions\r\n• 3× 12-month Campfire Security Hacker Club licenses\r\n• 1× Knight Squad Academy kMAPTA exam voucher\r\n• 1× Knight Squad Academy kWAPTA exam voucher\r\n• 1× White Knight Labs on-demand certification course of the winner's choice, including an exam voucher\r\n\r\n2nd Place\r\n• 4× .xyz domains\r\n• 2× 9-month SkillBit subscriptions\r\n• 3× 12-month Campfire Security Hacker Club licenses\r\n• 1× Knight Squad Academy kMAPTA exam voucher\r\n• 2× 6-month White Knight Labs Academy Access Passes\r\n\r\n3rd Place\r\n• 3× .xyz domains\r\n• 2× 6-month SkillBit subscriptions\r\n• 2× 12-month Campfire Security Hacker Club licenses\r\n• 1× Knight Squad Academy kWAPTA exam voucher\r\n• 1× 6-month White Knight Labs Academy Access Pass\r\n\r\n4th Place\r\n• 2× .xyz domains\r\n• 2× 3-month SkillBit subscriptions\r\n• 1× 12-month Campfire Security Hacker Club license\r\n• 1× Knight Squad Academy kMAPTA exam…",
+      "recompenses": "MORE PRIZE POOL TBA\r\n\r\nCONFIRMED PRIZE POOL: OVER $7,400 IN ESTIMATED RETAIL VALUE!\r\n\r\n1st Place\r\n• 5× .xyz domains\r\n• 2× 12-month SkillBit subscriptions\r\n• 3× 12-month Campfire Security Hacker Club licenses\r\n• 1× Knight Squad Academy kMAPTA exam voucher\r\n• 1× Knight Squad Academy kWAPTA exam voucher\r\n• 1× White Knight Labs on-demand certification course of the winner's choice, including an exam voucher\r\n• 2× 12-month Scrimba Pro subscriptions\r\n\r\n2nd Place\r\n• 4× .xyz domains\r\n• 2× 9-month SkillBit subscriptions\r\n• 3× 12-month Campfire Security Hacker Club licenses\r\n• 1× Knight Squad Academy kMAPTA exam voucher\r\n• 2× 6-month White Knight Labs Academy Access Passes\r\n• 2× 12-month Scrimba Pro subscriptions\r\n\r\n3rd Place\r\n• 3× .xyz domains\r\n• 2× 6-month SkillBit subscriptions\r\n• 2× 12-month Campfire Security Hacker Club licenses\r\n• 1× Knight Squad Academy kWAPTA exam voucher\r\n• 1× 6-month White Knight Labs Academy Access Pass\r\n• 2× 12-month Scrimba Pro subscriptions\r\n\r\n4th Place\r\n• 2× .xyz…",
       "frais_participation": null,
       "eligibilite": "Ouvert à tous",
       "statut": "a_verifier",
@@ -136,7 +136,72 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-13T20:00:52.225992Z"
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
+    },
+    {
+      "source": "ctftime",
+      "id_source": "3458",
+      "titre": "JerseyCTF VII",
+      "url": "https://ctftime.org/event/3458/",
+      "url_officielle": "https://ctf.jerseyctf.com/",
+      "type": "ctf",
+      "organisateur": "Highlander Hackers",
+      "themes": [
+        "Jeopardy"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-03-13T17:00:00Z",
+      "date_fin": "2027-03-14T16:00:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": false,
+      "recompenses": null,
+      "frais_participation": null,
+      "eligibilite": "Ouvert à tous",
+      "statut": "verifie",
+      "doublon_de": null,
+      "verification": {
+        "score": 80,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 15,
+            "message": "Annonce publiée sur CTFtime, où les événements sont modérés par une équipe humaine"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Highlander Hackers"
+          },
+          {
+            "code": "site",
+            "type": "confirme",
+            "points": 5,
+            "message": "Site officiel indiqué : ctf.jerseyctf.com"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Source modérée ou recoupée, aucun signal de risque détecté.",
+        "sources_consultees": [
+          "https://ctftime.org/event/3458/"
+        ],
+        "date": "2026-12-14T22:52:34.224895Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-14T22:52:34.224895Z",
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
     },
     {
       "source": "ctftime",
@@ -160,7 +225,7 @@
       "date_fin": "2026-12-20T12:00:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": false,
-      "recompenses": "Open (LLM-Assisted) Division:\r\n\r\n• 1st: $625 Cash + 1× IDA Pro Expert-4 License + 1× Binary Ninja License + 1× Netlas Business Voucher (6 months) + 1× Campfire Security Unlimited Access (1 year) + 1× TryHackMe (1 year) + 1× Knight Squad Academy kWAPTA Exam Voucher.\r\n• 2nd: $375 Cash + 1× IDA Pro Expert-4 License + 1× Binary Ninja + 1× Netlas Business Voucher (6 months) + 1× Campfire Security Unlimited Access (1 year) + 1× TryHackMe (6 months) + 1× Knight Squad Academy kWAPTA Exam Voucher.\r\n• 3rd: $250 Cash + 1× Binary Ninja License + 1× Netlas Business Voucher (6 months) + 1× TryHackMe (1 year) + 1× Knight Squad Academy kMAPTA Exam Voucher + 1× Altered Security CRTP Voucher.\r\n• 4th: 1× TryHackMe (6 months) + 1× Knight Squad Academy kMAPTA Exam Voucher.\r\n• 5th: 1× TryHackMe (3 months) + 1× Knight Squad Academy kMAPTA Exam Voucher.\r\n• 6th: 1× TryHackMe (3 months) + 1× Knight Squad Academy kMAPTA Exam Voucher.\r\n\r\nHuman-Led (Low-LLM Usage) Division:\r\n\r\n• 1st: $500 Cash + 1× IDA Pro Expert…",
+      "recompenses": "Open (LLM-Assisted) Division:\r\n\r\n• 1st: $625 Cash + 1× IDA Pro Expert-4 License + 1× Binary Ninja License + 1× Netlas Business Voucher (6 months) + 1× Campfire Security Unlimited Access (1 year) + 1× TryHackMe (1 year) + 1× Knight Squad Academy kWAPTA Exam Voucher.\r\n• 2nd: $375 Cash + 1× IDA Pro Expert-4 License + 1× Binary Ninja License + 1× Netlas Business Voucher (6 months) + 1× Campfire Security Unlimited Access (1 year) + 1× TryHackMe (6 months) + 1× Knight Squad Academy kWAPTA Exam Voucher.\r\n• 3rd: $250 Cash + 1× Binary Ninja License + 1× Netlas Business Voucher (6 months) + 1× TryHackMe (1 year) + 1× Knight Squad Academy kMAPTA Exam Voucher + 1× Altered Security CRTP Voucher.\r\n• 4th: 1× TryHackMe (6 months) + 1× Knight Squad Academy kMAPTA Exam Voucher.\r\n• 5th: 1× TryHackMe (3 months) + 1× Knight Squad Academy kMAPTA Exam Voucher.\r\n• 6th: 1× TryHackMe (3 months) + 1× Knight Squad Academy kMAPTA Exam Voucher.\r\n\r\nHuman-Led (Low-LLM Usage) Division:\r\n\r\n• 1st: $500 Cash + 1× IDA Pr…",
       "frais_participation": null,
       "eligibilite": "Ouvert à tous",
       "statut": "verifie",
@@ -201,7 +266,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-13T20:00:52.225992Z"
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
     },
     {
       "source": "ctftime",
@@ -527,6 +592,71 @@
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
       "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+    },
+    {
+      "source": "ctftime",
+      "id_source": "3514",
+      "titre": "JordanSec CTF 2027",
+      "url": "https://ctftime.org/event/3514/",
+      "url_officielle": "https://ctf.jordansec.org/",
+      "type": "ctf",
+      "organisateur": "JordanSec",
+      "themes": [
+        "Jeopardy"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-01-15T12:00:00Z",
+      "date_fin": "2027-01-16T12:00:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": false,
+      "recompenses": "TBA",
+      "frais_participation": null,
+      "eligibilite": "Ouvert à tous",
+      "statut": "verifie",
+      "doublon_de": null,
+      "verification": {
+        "score": 80,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 15,
+            "message": "Annonce publiée sur CTFtime, où les événements sont modérés par une équipe humaine"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : JordanSec"
+          },
+          {
+            "code": "site",
+            "type": "confirme",
+            "points": 5,
+            "message": "Site officiel indiqué : ctf.jordansec.org"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Source modérée ou recoupée, aucun signal de risque détecté.",
+        "sources_consultees": [
+          "https://ctftime.org/event/3514/"
+        ],
+        "date": "2026-12-14T22:52:34.224895Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-14T22:52:34.224895Z",
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
     },
     {
       "source": "ctftime",
@@ -1114,6 +1244,136 @@
       "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
     },
     {
+      "source": "ctftime",
+      "id_source": "3537",
+      "titre": "Synchrony Infosec University Hackathon 2026",
+      "url": "https://ctftime.org/event/3537/",
+      "url_officielle": "https://syfinfosechackathon.org/",
+      "type": "ctf",
+      "organisateur": "Synchrony Infosec University Hackathon",
+      "themes": [
+        "Jeopardy"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "https://syfinfosechackathon.org"
+      },
+      "date_debut": "2026-12-20T00:00:00Z",
+      "date_fin": "2027-01-03T00:00:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": false,
+      "recompenses": "5+ Lakhs INR\r\nTop 3 Winner :\r\n1st - 1.5 Lakhs INR\r\n2nd - 1 Lakh INR\r\n3rd - 75000 INR\r\nSpecial Awards :\r\nWomen Excellence x2 - 50000 INR each\r\nBest Writeup x 2 - 15000 each",
+      "frais_participation": null,
+      "eligibilite": "Individuel (pas d'équipe)",
+      "statut": "verifie",
+      "doublon_de": null,
+      "verification": {
+        "score": 80,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 15,
+            "message": "Annonce publiée sur CTFtime, où les événements sont modérés par une équipe humaine"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Synchrony Infosec University Hackathon"
+          },
+          {
+            "code": "site",
+            "type": "confirme",
+            "points": 5,
+            "message": "Site officiel indiqué : syfinfosechackathon.org"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Source modérée ou recoupée, aucun signal de risque détecté.",
+        "sources_consultees": [
+          "https://ctftime.org/event/3537/"
+        ],
+        "date": "2026-12-14T22:52:34.224895Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-14T22:52:34.224895Z",
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
+    },
+    {
+      "source": "ctftime",
+      "id_source": "3542",
+      "titre": "BearcatCTF 2027",
+      "url": "https://ctftime.org/event/3542/",
+      "url_officielle": "https://bearcatctf.io/",
+      "type": "ctf",
+      "organisateur": "Cyber@UC",
+      "themes": [
+        "Jeopardy"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-01-06T17:00:00Z",
+      "date_fin": "2027-01-07T17:00:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": false,
+      "recompenses": "Prizes are only available to in person participants, see the website for more information.",
+      "frais_participation": null,
+      "eligibilite": "Ouvert à tous",
+      "statut": "verifie",
+      "doublon_de": null,
+      "verification": {
+        "score": 80,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 15,
+            "message": "Annonce publiée sur CTFtime, où les événements sont modérés par une équipe humaine"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Cyber@UC"
+          },
+          {
+            "code": "site",
+            "type": "confirme",
+            "points": 5,
+            "message": "Site officiel indiqué : bearcatctf.io"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Source modérée ou recoupée, aucun signal de risque détecté.",
+        "sources_consultees": [
+          "https://ctftime.org/event/3542/"
+        ],
+        "date": "2026-12-14T22:52:34.224895Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-14T22:52:34.224895Z",
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
+    },
+    {
       "source": "devpost",
       "id_source": "27097",
       "titre": "evensonarisnord",
@@ -1212,7 +1472,7 @@
       "recompenses": "7 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -1785,6 +2045,73 @@
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
       "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "30119",
+      "titre": "CruzHacks 2027",
+      "url": "https://cruzhacks27.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "CruzHacks",
+      "themes": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Social Good"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "UC Santa Cruz - Stevenson Event Center"
+      },
+      "date_debut": "2027-01-16T00:00:00Z",
+      "date_fin": "2027-01-17T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "$80,000 en espèces",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : CruzHacks"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://cruzhacks27.devpost.com/"
+        ],
+        "date": "2026-12-14T22:52:34.224895Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-14T22:52:34.224895Z",
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
     },
     {
       "source": "devpost",
@@ -2613,7 +2940,7 @@
       "date_fin": "2027-01-14T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "6 prix non monétaires",
+      "recompenses": null,
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -2654,7 +2981,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
     },
     {
       "source": "devpost",
@@ -2946,7 +3273,7 @@
       "date_fin": "2026-12-15T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$50,000 en espèces",
+      "recompenses": "$50,000 en espèces, 1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -2987,7 +3314,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-13T20:00:52.225992Z"
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
     },
     {
       "source": "devpost",
@@ -4149,7 +4476,7 @@
       "recompenses": "$46,000 en espèces",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -4681,7 +5008,7 @@
       "date_fin": "2026-12-31T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "4 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -4722,7 +5049,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-13T20:00:52.225992Z"
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
     },
     {
       "source": "devpost",
@@ -4882,7 +5209,7 @@
       "date_fin": "2026-12-20T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$225 en espèces, 3 prix non monétaires",
+      "recompenses": "$225 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -4923,7 +5250,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
     },
     {
       "source": "devpost",
@@ -6421,7 +6748,7 @@
       "date_fin": "2026-12-18T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$3,260 en espèces, 11 prix non monétaires",
+      "recompenses": "$3,260 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -6462,7 +6789,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
     },
     {
       "source": "devpost",
@@ -6686,7 +7013,7 @@
         "texte": null
       },
       "date_debut": "2026-12-27T00:00:00Z",
-      "date_fin": "2027-01-03T23:59:00Z",
+      "date_fin": "2027-01-02T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "1 prix non monétaire",
@@ -6730,7 +7057,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
     },
     {
       "source": "devpost",
@@ -6826,7 +7153,7 @@
       "recompenses": "5 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -7286,7 +7613,7 @@
       "date_fin": "2027-01-17T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "8 prix non monétaires",
+      "recompenses": "$9,420 en espèces, 8 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -7327,7 +7654,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
     },
     {
       "source": "devpost",
@@ -8002,6 +8329,73 @@
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
       "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32175",
+      "titre": "checkpoint 2 — build it better",
+      "url": "https://checkpoint-2.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "Checkpoint",
+      "themes": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-07-09T00:00:00Z",
+      "date_fin": "2027-07-11T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "7 prix non monétaires",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Checkpoint"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://checkpoint-2.devpost.com/"
+        ],
+        "date": "2026-12-14T22:52:34.224895Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-14T22:52:34.224895Z",
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
     },
     {
       "source": "devpost",
@@ -8766,7 +9160,7 @@
       "recompenses": "$100 en espèces",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -9034,7 +9428,7 @@
       "recompenses": "€400 en espèces",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -9702,7 +10096,7 @@
       "recompenses": "2 prix non monétaires",
       "frais_participation": null,
       "eligibilite": "Sur invitation : Confirmed Algosoup FDE Hackathon attendees",
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -9766,7 +10160,7 @@
       "date_fin": "2027-01-17T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$73,343 en espèces, 2 prix non monétaires",
+      "recompenses": "$73,343 en espèces, 3 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -9807,7 +10201,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
     },
     {
       "source": "devpost",
@@ -9967,7 +10361,7 @@
       "date_fin": "2027-01-07T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "₹ 65,000 en espèces",
+      "recompenses": "₹ 65,000 en espèces, 1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -10008,7 +10402,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-13T20:00:52.225992Z"
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
     },
     {
       "source": "devpost",
@@ -10435,7 +10829,7 @@
       "date_fin": "2027-01-10T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "₹ 100,000 en espèces, 3 prix non monétaires",
+      "recompenses": "₹ 100,000 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -10476,7 +10870,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
     },
     {
       "source": "devpost",
@@ -11239,7 +11633,7 @@
       "recompenses": "3 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -11479,6 +11873,73 @@
       },
       "premiere_detection": "2026-12-13T20:00:52.225992Z",
       "derniere_mise_a_jour": "2026-12-13T20:00:52.225992Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32395",
+      "titre": "checkpoint x lineage — unfinished business",
+      "url": "https://checkpoint-x-lineage.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "Checkpoint",
+      "themes": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2026-12-21T00:00:00Z",
+      "date_fin": "2026-12-27T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "6 prix non monétaires",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Checkpoint"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://checkpoint-x-lineage.devpost.com/"
+        ],
+        "date": "2026-12-14T22:52:34.224895Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-14T22:52:34.224895Z",
+      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
     },
     {
       "source": "mlh",
@@ -13044,7 +13505,7 @@
       "recompenses": "$40 000 USD",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "verifie",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 75,
@@ -13233,7 +13694,7 @@
       "recompenses": "$5 000 USD",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -13359,7 +13820,7 @@
       "recompenses": "$5 000 USD",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -13422,7 +13883,7 @@
       "recompenses": "$5 000 USD",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -13548,7 +14009,7 @@
       "recompenses": "$2 500 USD",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
