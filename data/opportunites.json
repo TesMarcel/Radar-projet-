@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nombre": 222,
+  "nombre": 225,
   "opportunites": [
     {
       "source": "ctftime",
@@ -273,7 +273,7 @@
       "id_source": "3475",
       "titre": "BSides Algiers 2026",
       "url": "https://ctftime.org/event/3475/",
-      "url_officielle": "https://bsides-algiers-2k26.shellmates.club/",
+      "url_officielle": "https://bsides.shellmates.club/",
       "type": "ctf",
       "organisateur": "sarrus",
       "themes": [
@@ -314,7 +314,7 @@
             "code": "site",
             "type": "confirme",
             "points": 5,
-            "message": "Site officiel indiqué : bsides-algiers-2k26.shellmates.club"
+            "message": "Site officiel indiqué : bsides.shellmates.club"
           },
           {
             "code": "dates",
@@ -327,11 +327,11 @@
         "sources_consultees": [
           "https://ctftime.org/event/3475/"
         ],
-        "date": "2026-12-16T01:20:21.633078Z",
+        "date": "2026-12-17T11:45:16.463156Z",
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-16T01:20:21.633078Z"
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "ctftime",
@@ -2395,8 +2395,8 @@
         "ville": null,
         "texte": "University of California - Jacobs Hall"
       },
-      "date_debut": "2027-01-30T00:00:00Z",
-      "date_fin": "2027-01-31T23:59:00Z",
+      "date_debut": "2027-01-23T00:00:00Z",
+      "date_fin": "2027-01-24T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "$300 en espèces",
@@ -2440,7 +2440,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "devpost",
@@ -3934,7 +3934,7 @@
       "date_fin": "2027-01-10T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$15,560 en espèces",
+      "recompenses": "$16,393 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -3975,7 +3975,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "devpost",
@@ -5805,7 +5805,7 @@
       "date_fin": "2027-02-01T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$51,000 en espèces",
+      "recompenses": "$65,000 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -5846,7 +5846,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "devpost",
@@ -6210,7 +6210,7 @@
       "recompenses": "3 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -6274,7 +6274,7 @@
       "date_fin": "2026-12-25T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$4,500 en espèces, 3 prix non monétaires",
+      "recompenses": "$4,500 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -6315,7 +6315,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "devpost",
@@ -6341,7 +6341,7 @@
       "date_fin": "2027-06-26T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "12 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -6382,7 +6382,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-16T16:04:37.236039Z"
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "devpost",
@@ -6408,7 +6408,7 @@
       "date_fin": "2027-03-20T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$9,112 en espèces",
+      "recompenses": "$9,934 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -6449,7 +6449,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "devpost",
@@ -6609,7 +6609,7 @@
       "date_fin": "2027-01-11T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$10,000 en espèces",
+      "recompenses": "$10,000 en espèces, 1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -6650,7 +6650,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-16T16:04:37.236039Z"
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "devpost",
@@ -6943,7 +6943,7 @@
       "date_fin": "2026-12-18T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$3,260 en espèces, 11 prix non monétaires",
+      "recompenses": null,
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -6984,7 +6984,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-16T16:04:37.236039Z"
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "devpost",
@@ -8209,7 +8209,7 @@
       "date_fin": "2027-01-25T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "4 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -8256,7 +8256,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-16T16:04:37.236039Z"
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "devpost",
@@ -9151,7 +9151,7 @@
       "date_fin": "2027-02-12T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$4,590 en espèces, 5 prix non monétaires",
+      "recompenses": "$4,590 en espèces, 6 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -9192,7 +9192,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-16T01:20:21.633078Z"
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "devpost",
@@ -9821,7 +9821,7 @@
       "date_fin": "2026-12-27T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "5 prix non monétaires",
+      "recompenses": null,
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -9862,7 +9862,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "devpost",
@@ -10218,8 +10218,8 @@
         "ville": null,
         "texte": null
       },
-      "date_debut": "2026-12-18T00:00:00Z",
-      "date_fin": "2026-12-21T23:59:00Z",
+      "date_debut": "2027-01-29T00:00:00Z",
+      "date_fin": "2027-02-01T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "4 prix non monétaires",
@@ -10263,7 +10263,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "devpost",
@@ -10422,7 +10422,7 @@
       "date_fin": "2027-01-17T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$73,343 en espèces, 3 prix non monétaires",
+      "recompenses": "$73,343 en espèces, 4 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -10463,7 +10463,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "devpost",
@@ -10960,7 +10960,7 @@
       "recompenses": "3 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -11024,7 +11024,7 @@
       "date_fin": "2027-01-10T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "6 prix non monétaires",
+      "recompenses": null,
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11065,7 +11065,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "devpost",
@@ -11091,7 +11091,7 @@
       "date_fin": "2027-01-10T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "₹ 100,000 en espèces",
+      "recompenses": "₹ 100,000 en espèces, 3 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11132,7 +11132,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-16T16:04:37.236039Z"
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "devpost",
@@ -12227,7 +12227,7 @@
       "date_fin": "2026-12-27T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$19,600 en espèces",
+      "recompenses": "$20,540 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -12268,7 +12268,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-14T22:52:34.224895Z",
-      "derniere_mise_a_jour": "2026-12-16T16:04:37.236039Z"
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "devpost",
@@ -12470,6 +12470,73 @@
       "derniere_mise_a_jour": "2026-12-16T16:04:37.236039Z"
     },
     {
+      "source": "devpost",
+      "id_source": "32411",
+      "titre": "QTigerTraceX",
+      "url": "https://qtigertracex.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "School of Information Sciences",
+      "themes": [
+        "Low/No Code",
+        "Machine Learning/AI",
+        "Serverless"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "Chennai- tamilnadu"
+      },
+      "date_debut": "2027-01-02T00:00:00Z",
+      "date_fin": "2027-01-04T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "₹ 30,000 en espèces",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : School of Information Sciences"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://qtigertracex.devpost.com/"
+        ],
+        "date": "2026-12-17T11:45:16.463156Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-17T11:45:16.463156Z",
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
+    },
+    {
       "source": "mlh",
       "id_source": "beachhack-season-8",
       "titre": "BeachHack Season 8",
@@ -12661,6 +12728,72 @@
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
       "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+    },
+    {
+      "source": "mlh",
+      "id_source": "cruzhacks-ea",
+      "titre": "Cruzhacks",
+      "url": "https://www.mlh.com/events/cruzhacks-ea",
+      "url_officielle": "https://cruzhacks.com/",
+      "type": "hackathon",
+      "organisateur": null,
+      "themes": [
+        "AI",
+        "Beginner"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": "US",
+        "ville": "Santa Cruz",
+        "texte": "Santa Cruz, California"
+      },
+      "date_debut": "2027-01-15T22:00:00Z",
+      "date_fin": "2027-01-17T20:00:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": false,
+      "recompenses": null,
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "verifie",
+      "doublon_de": null,
+      "verification": {
+        "score": 75,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 20,
+            "message": "Événement membre officiel de la ligue MLH (Major League Hacking)"
+          },
+          {
+            "code": "organisateur_absent",
+            "type": "manque",
+            "points": -5,
+            "message": "Organisateur non indiqué par la source"
+          },
+          {
+            "code": "site",
+            "type": "confirme",
+            "points": 5,
+            "message": "Site officiel indiqué : cruzhacks.com"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Source modérée ou recoupée, aucun signal de risque détecté.",
+        "sources_consultees": [
+          "https://www.mlh.com/events/cruzhacks-ea"
+        ],
+        "date": "2026-12-17T11:45:16.463156Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-17T11:45:16.463156Z",
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "mlh",
@@ -13619,6 +13752,72 @@
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
       "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+    },
+    {
+      "source": "mlh",
+      "id_source": "rosehack-22",
+      "titre": "RoseHack",
+      "url": "https://www.mlh.com/events/rosehack-22",
+      "url_officielle": "https://rosehackucr.com/",
+      "type": "hackathon",
+      "organisateur": null,
+      "themes": [
+        "Diversity",
+        "Beginner"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": "US",
+        "ville": "Riverside",
+        "texte": "Riverside, California"
+      },
+      "date_debut": "2027-01-30T13:00:00Z",
+      "date_fin": "2027-01-31T23:59:59Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": false,
+      "recompenses": null,
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "verifie",
+      "doublon_de": null,
+      "verification": {
+        "score": 75,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 20,
+            "message": "Événement membre officiel de la ligue MLH (Major League Hacking)"
+          },
+          {
+            "code": "organisateur_absent",
+            "type": "manque",
+            "points": -5,
+            "message": "Organisateur non indiqué par la source"
+          },
+          {
+            "code": "site",
+            "type": "confirme",
+            "points": 5,
+            "message": "Site officiel indiqué : rosehackucr.com"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Source modérée ou recoupée, aucun signal de risque détecté.",
+        "sources_consultees": [
+          "https://www.mlh.com/events/rosehack-22"
+        ],
+        "date": "2026-12-17T11:45:16.463156Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-17T11:45:16.463156Z",
+      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
     },
     {
       "source": "mlh",
