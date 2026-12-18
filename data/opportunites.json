@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nombre": 225,
+  "nombre": 228,
   "opportunites": [
     {
       "source": "ctftime",
@@ -89,7 +89,7 @@
       "date_fin": "2026-12-28T04:59:59Z",
       "date_limite_inscription": null,
       "dates_approximatives": false,
-      "recompenses": "# MORE PRIZES TBA\r\n\r\n## CONFIRMED PRIZE POOL: OVER $12,200 IN ESTIMATED RETAIL VALUE!\r\n\r\n**1st Place**\r\n\r\n- 5× .xyz domains\r\n- 2× 12-month SkillBit subscriptions\r\n- 3× 12-month Campfire Security Hacker Club licenses\r\n- 1× Knight Squad Academy kMAPTA exam voucher\r\n- 1× Knight Squad Academy kWAPTA exam voucher\r\n- 5× No Starch Press cybersecurity ebook bundles\r\n- 2× 12-month Scrimba Pro subscriptions\r\n- 1× 010 Editor Home/Academic license with 3 years of updates\r\n- 1× White Knight Labs on-demand course + exam voucher (18+)\r\n\r\n**2nd Place**\r\n\r\n- 4× .xyz domains\r\n- 2× 9-month SkillBit subscriptions\r\n- 3× 12-month Campfire Security Hacker Club licenses\r\n- 1× Knight Squad Academy kMAPTA exam voucher\r\n- 3× No Starch Press cybersecurity ebook bundles\r\n- 2× 12-month Scrimba Pro subscriptions\r\n- 1× 010 Editor Home/Academic license with 3 years of updates\r\n- 2× 6-month White Knight Labs Academy Access Passes (18+)\r\n\r\n**3rd Place**\r\n\r\n- 3× .xyz domains\r\n- 2× 6-month SkillBit subscriptions\r\n- 2× 12…",
+      "recompenses": "OVER $39,800 IN ESTIMATED EQUIVALENT PRIZE VALUE!\r\n\r\n1st Place:\r\n\r\n* 5× .xyz domains\r\n* 2× 12-month SkillBit subscriptions\r\n* 3× 12-month Campfire Security Hacker Club licenses\r\n* 1× kMAPTA exam voucher\r\n* 1× kWAPTA exam voucher\r\n* 5× No Starch Press ebook bundles\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 1× 010 Editor Home/Academic license (3 years of updates)\r\n* 1× White Knight Labs on-demand course + exam voucher (18+)\r\n* 2× 12-month Vulners Research Licenses\r\n\r\n2nd Place:\r\n\r\n* 4× .xyz domains\r\n* 2× 9-month SkillBit subscriptions\r\n* 3× 12-month Campfire Security Hacker Club licenses\r\n* 1× kMAPTA exam voucher\r\n* 3× No Starch Press ebook bundles\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 1× 010 Editor Home/Academic license (3 years of updates)\r\n* 2× 6-month White Knight Labs Academy Access Passes (18+)\r\n* 2× 6-month Vulners Research Licenses\r\n\r\n3rd Place:\r\n\r\n* 3× .xyz domains\r\n* 2× 6-month SkillBit subscriptions\r\n* 2× 12-month Campfire Security Hacker Club licenses\r\n* 1× kWAPTA ex…",
       "frais_participation": null,
       "eligibilite": "Ouvert à tous",
       "statut": "a_verifier",
@@ -136,7 +136,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-16T01:20:21.633078Z"
+      "derniere_mise_a_jour": "2026-12-18T11:26:08.309374Z"
     },
     {
       "source": "ctftime",
@@ -1395,7 +1395,7 @@
       "date_fin": "2026-12-20T16:30:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": false,
-      "recompenses": "Will be announced soon™",
+      "recompenses": "₹15,000 prize pool, with more rewards up for grabs!",
       "frais_participation": null,
       "eligibilite": "Ouvert à tous",
       "statut": "verifie",
@@ -1436,7 +1436,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-16T16:04:37.236039Z",
-      "derniere_mise_a_jour": "2026-12-16T16:04:37.236039Z"
+      "derniere_mise_a_jour": "2026-12-18T11:26:08.309374Z"
     },
     {
       "source": "ctftime",
@@ -4802,7 +4802,7 @@
       "date_fin": "2026-12-22T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$120,000 en espèces",
+      "recompenses": "$120,000 en espèces, 1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -4843,7 +4843,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-16T16:04:37.236039Z"
+      "derniere_mise_a_jour": "2026-12-18T11:26:08.309374Z"
     },
     {
       "source": "devpost",
@@ -6274,7 +6274,7 @@
       "date_fin": "2026-12-25T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$4,500 en espèces",
+      "recompenses": "$4,500 en espèces, 3 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -6315,7 +6315,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
+      "derniere_mise_a_jour": "2026-12-18T11:26:08.309374Z"
     },
     {
       "source": "devpost",
@@ -6940,10 +6940,10 @@
         "texte": null
       },
       "date_debut": "2026-12-10T00:00:00Z",
-      "date_fin": "2026-12-18T23:59:00Z",
+      "date_fin": "2026-12-19T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "14 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -6984,7 +6984,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
+      "derniere_mise_a_jour": "2026-12-18T11:26:08.309374Z"
     },
     {
       "source": "devpost",
@@ -7147,7 +7147,7 @@
       "recompenses": null,
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -8006,7 +8006,7 @@
         "texte": null
       },
       "date_debut": "2026-11-19T00:00:00Z",
-      "date_fin": "2026-12-17T23:59:00Z",
+      "date_fin": "2026-12-18T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "7 prix non monétaires",
@@ -8050,7 +8050,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-16T16:04:37.236039Z"
+      "derniere_mise_a_jour": "2026-12-18T11:26:08.309374Z"
     },
     {
       "source": "devpost",
@@ -8073,7 +8073,7 @@
         "texte": null
       },
       "date_debut": "2026-12-02T00:00:00Z",
-      "date_fin": "2026-12-17T23:59:00Z",
+      "date_fin": "2026-12-18T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "7 prix non monétaires",
@@ -8117,7 +8117,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-16T16:04:37.236039Z"
+      "derniere_mise_a_jour": "2026-12-18T11:26:08.309374Z"
     },
     {
       "source": "devpost",
@@ -8261,7 +8261,7 @@
     {
       "source": "devpost",
       "id_source": "32142",
-      "titre": "Hack the Galaxy",
+      "titre": "Hack the Galaxy 2027",
       "url": "https://hack-the-galaxy-2027.devpost.com/",
       "url_officielle": null,
       "type": "hackathon",
@@ -8323,7 +8323,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-18T11:26:08.309374Z"
     },
     {
       "source": "devpost",
@@ -9821,7 +9821,7 @@
       "date_fin": "2026-12-27T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "5 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -9862,7 +9862,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
+      "derniere_mise_a_jour": "2026-12-18T11:26:08.309374Z"
     },
     {
       "source": "devpost",
@@ -11024,7 +11024,7 @@
       "date_fin": "2027-01-10T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "6 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11065,7 +11065,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
+      "derniere_mise_a_jour": "2026-12-18T11:26:08.309374Z"
     },
     {
       "source": "devpost",
@@ -11558,7 +11558,7 @@
       "date_fin": "2027-01-10T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "8 prix non monétaires",
+      "recompenses": "9 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11599,7 +11599,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-16T01:20:21.633078Z"
+      "derniere_mise_a_jour": "2026-12-18T11:26:08.309374Z"
     },
     {
       "source": "devpost",
@@ -12227,7 +12227,7 @@
       "date_fin": "2026-12-27T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$20,540 en espèces",
+      "recompenses": "$25,563 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -12268,7 +12268,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-14T22:52:34.224895Z",
-      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
+      "derniere_mise_a_jour": "2026-12-18T11:26:08.309374Z"
     },
     {
       "source": "devpost",
@@ -12535,6 +12535,204 @@
       },
       "premiere_detection": "2026-12-17T11:45:16.463156Z",
       "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32417",
+      "titre": "UF in Brazil AI Hackathon",
+      "url": "https://uf-in-brazil-ai-hackathon.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "University of Florida",
+      "themes": [
+        "Machine Learning/AI",
+        "Mobile"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2026-12-17T00:00:00Z",
+      "date_fin": "2026-12-21T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "1 prix non monétaire",
+      "frais_participation": null,
+      "eligibilite": "Sur invitation : UF in Brazil Study Abroad participants",
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : University of Florida"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://uf-in-brazil-ai-hackathon.devpost.com/"
+        ],
+        "date": "2026-12-18T11:26:08.309374Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-18T11:26:08.309374Z",
+      "derniere_mise_a_jour": "2026-12-18T11:26:08.309374Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32418",
+      "titre": "Interlake Programming Club 2026 Winter Hackathon",
+      "url": "https://ipc-26-winter-hackathon.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "Interlake Programming Club",
+      "themes": [
+        "Beginner Friendly",
+        "Cybersecurity",
+        "Social Good"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "Interlake High School"
+      },
+      "date_debut": "2027-01-02T00:00:00Z",
+      "date_fin": "2027-01-04T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "1 prix non monétaire",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Interlake Programming Club"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://ipc-26-winter-hackathon.devpost.com/"
+        ],
+        "date": "2026-12-18T11:26:08.309374Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-18T11:26:08.309374Z",
+      "derniere_mise_a_jour": "2026-12-18T11:26:08.309374Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32419",
+      "titre": "HackPHHS 2026 Winter",
+      "url": "https://hackphhs-2026-winter.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "None",
+      "themes": [
+        "Beginner Friendly"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "Morris Plains, NJ, USA"
+      },
+      "date_debut": "2026-12-18T00:00:00Z",
+      "date_fin": "2026-12-18T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "1 prix non monétaire",
+      "frais_participation": null,
+      "eligibilite": "Sur invitation : Parsippany Hills High School Students",
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : None"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://hackphhs-2026-winter.devpost.com/"
+        ],
+        "date": "2026-12-18T11:26:08.309374Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-18T11:26:08.309374Z",
+      "derniere_mise_a_jour": "2026-12-18T11:26:08.309374Z"
     },
     {
       "source": "mlh",
