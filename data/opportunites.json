@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nombre": 244,
+  "nombre": 251,
   "opportunites": [
     {
       "source": "ctftime",
@@ -228,7 +228,7 @@
       "recompenses": "Open (LLM-Assisted) Division:\r\n\r\n• 1st: $750 Cash + 1× IDA Pro Expert-4 License + 1× Binary Ninja License + 1× Netlas Business Voucher (6 months) + 1× Campfire Security Unlimited Access (1 year) + 1× TryHackMe (1 year) + 1× Knight Squad Academy kWAPTA Exam Voucher.\r\n• 2nd: $450 Cash + 1× IDA Pro Expert-4 License + 1× Binary Ninja License + 1× Netlas Business Voucher (6 months) + 1× Campfire Security Unlimited Access (1 year) + 1× TryHackMe (6 months) + 1× Knight Squad Academy kWAPTA Exam Voucher.\r\n• 3rd: $300 Cash + 1× Binary Ninja License + 1× Netlas Business Voucher (6 months) + 1× TryHackMe (1 year) + 1× Knight Squad Academy kMAPTA Exam Voucher + 1× Altered Security CRTP Voucher.\r\n• 4th: 1× TryHackMe (6 months) + 1× Knight Squad Academy kMAPTA Exam Voucher.\r\n• 5th: 1× TryHackMe (3 months) + 1× Knight Squad Academy kMAPTA Exam Voucher.\r\n• 6th: 1× TryHackMe (3 months) + 1× Knight Squad Academy kMAPTA Exam Voucher.\r\n\r\nHuman-Led (Low-LLM Usage) Division:\r\n\r\n• 1st: $625 Cash + 1× IDA Pr…",
       "frais_participation": null,
       "eligibilite": "Ouvert à tous",
-      "statut": "verifie",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 80,
@@ -332,6 +332,71 @@
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
       "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
+    },
+    {
+      "source": "ctftime",
+      "id_source": "3481",
+      "titre": "Undutmaning 2027",
+      "url": "https://ctftime.org/event/3481/",
+      "url_officielle": "https://undutmaning.se/",
+      "type": "ctf",
+      "organisateur": "Undutmaning",
+      "themes": [
+        "Jeopardy"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-03-20T11:00:00Z",
+      "date_fin": "2027-03-20T19:00:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": false,
+      "recompenses": "The top teams will be invited to a workshop/seminar,\r\nwhere there will be food, beverages and demos. The #1 team will also receive a special symbolic prize.\r\n\r\nThere will also be seminar invites sent out to other teams based on how many slots end up being available.\r\n\r\n(You will need to register interest for the seminar on the website to be eligible for an invite, regardless of how well your team did).",
+      "frais_participation": null,
+      "eligibilite": "Ouvert à tous",
+      "statut": "verifie",
+      "doublon_de": null,
+      "verification": {
+        "score": 80,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 15,
+            "message": "Annonce publiée sur CTFtime, où les événements sont modérés par une équipe humaine"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Undutmaning"
+          },
+          {
+            "code": "site",
+            "type": "confirme",
+            "points": 5,
+            "message": "Site officiel indiqué : undutmaning.se"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Source modérée ou recoupée, aucun signal de risque détecté.",
+        "sources_consultees": [
+          "https://ctftime.org/event/3481/"
+        ],
+        "date": "2026-12-21T13:09:42.417709Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-21T13:09:42.417709Z",
+      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
     },
     {
       "source": "ctftime",
@@ -813,7 +878,7 @@
       "recompenses": "To be announced",
       "frais_participation": null,
       "eligibilite": "Sur qualification préalable",
-      "statut": "verifie",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 80,
@@ -1593,7 +1658,7 @@
       "recompenses": "₹15,000 prize pool, with more rewards up for grabs!",
       "frais_participation": null,
       "eligibilite": "Ouvert à tous",
-      "statut": "verifie",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 80,
@@ -1904,7 +1969,7 @@
       "id_source": "3548",
       "titre": "BYPASS CTF 2026–27 Qualifiers",
       "url": "https://ctftime.org/event/3548/",
-      "url_officielle": "https://bypassctf.isdf.tech/",
+      "url_officielle": "https://unstop.com/o/Yj1aRyi",
       "type": "ctf",
       "organisateur": "ISDF AIT",
       "themes": [
@@ -1945,7 +2010,7 @@
             "code": "site",
             "type": "confirme",
             "points": 5,
-            "message": "Site officiel indiqué : bypassctf.isdf.tech"
+            "message": "Site officiel indiqué : unstop.com"
           },
           {
             "code": "dates",
@@ -1958,11 +2023,11 @@
         "sources_consultees": [
           "https://ctftime.org/event/3548/"
         ],
-        "date": "2026-12-20T10:54:38.875564Z",
+        "date": "2026-12-21T13:09:42.417709Z",
         "version_regles": 1
       },
       "premiere_detection": "2026-12-20T10:54:38.875564Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
     },
     {
       "source": "ctftime",
@@ -5334,7 +5399,7 @@
       "date_fin": "2026-12-22T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$120,000 en espèces, 1 prix non monétaire",
+      "recompenses": "$120,000 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -5375,7 +5440,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-18T11:26:08.309374Z"
+      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
     },
     {
       "source": "devpost",
@@ -5939,7 +6004,7 @@
       "recompenses": "$225 en espèces, 3 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -8544,7 +8609,7 @@
       "recompenses": "6 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -8605,7 +8670,7 @@
         "texte": null
       },
       "date_debut": "2026-11-19T00:00:00Z",
-      "date_fin": "2026-12-20T23:59:00Z",
+      "date_fin": "2026-12-21T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "7 prix non monétaires",
@@ -8649,7 +8714,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-19T10:51:09.314546Z"
+      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
     },
     {
       "source": "devpost",
@@ -8672,7 +8737,7 @@
         "texte": null
       },
       "date_debut": "2026-12-02T00:00:00Z",
-      "date_fin": "2026-12-20T23:59:00Z",
+      "date_fin": "2026-12-21T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "7 prix non monétaires",
@@ -8716,7 +8781,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-19T10:51:09.314546Z"
+      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
     },
     {
       "source": "devpost",
@@ -8808,7 +8873,7 @@
       "date_fin": "2027-01-25T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "4 prix non monétaires",
+      "recompenses": null,
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -8855,7 +8920,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
+      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
     },
     {
       "source": "devpost",
@@ -9017,7 +9082,7 @@
       "recompenses": "$2,930 en espèces, 2 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -9887,7 +9952,7 @@
       "recompenses": "$100 en espèces, 1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -10018,7 +10083,7 @@
       "date_fin": "2026-12-31T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "3 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -10059,7 +10124,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
     },
     {
       "source": "devpost",
@@ -11088,7 +11153,7 @@
       "date_fin": "2027-01-17T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$73,343 en espèces, 6 prix non monétaires",
+      "recompenses": "$97,922 en espèces, 6 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11129,7 +11194,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-19T10:51:09.314546Z"
+      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
     },
     {
       "source": "devpost",
@@ -11289,7 +11354,7 @@
       "date_fin": "2027-01-07T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "₹ 65,000 en espèces",
+      "recompenses": "₹ 65,000 en espèces, 1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11330,7 +11395,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
     },
     {
       "source": "devpost",
@@ -11668,6 +11733,71 @@
     },
     {
       "source": "devpost",
+      "id_source": "32340",
+      "titre": "NUS FinTech Summit 2027",
+      "url": "https://nus-fintech-summit-2027.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "NUS Fintech Society",
+      "themes": [
+        "Fintech"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-01-08T00:00:00Z",
+      "date_fin": "2027-01-12T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "1 prix non monétaire",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : NUS Fintech Society"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://nus-fintech-summit-2027.devpost.com/"
+        ],
+        "date": "2026-12-21T13:09:42.417709Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-21T13:09:42.417709Z",
+      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
+    },
+    {
+      "source": "devpost",
       "id_source": "32343",
       "titre": "AI in Finance: Investing & Financial Decisions",
       "url": "https://ai-in-finance-investing.devpost.com/",
@@ -11894,7 +12024,7 @@
       "recompenses": "₹ 350,000 en espèces",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -13536,6 +13666,73 @@
     },
     {
       "source": "devpost",
+      "id_source": "32425",
+      "titre": "Health Hacks",
+      "url": "https://medx-hacks.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "Independent Student Organizer",
+      "themes": [
+        "Health",
+        "Machine Learning/AI",
+        "Web"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-06-02T00:00:00Z",
+      "date_fin": "2027-06-17T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "5 prix non monétaires",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Independent Student Organizer"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://medx-hacks.devpost.com/"
+        ],
+        "date": "2026-12-21T13:09:42.417709Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-21T13:09:42.417709Z",
+      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
+    },
+    {
+      "source": "devpost",
       "id_source": "32428",
       "titre": "Christmas Build Cafe – Kiro Build Challenge",
       "url": "https://christmas-build-cafe-kiro.devpost.com/",
@@ -13555,7 +13752,7 @@
         "texte": "COCIS Block A Level 4 Conference Room"
       },
       "date_debut": "2026-12-19T00:00:00Z",
-      "date_fin": "2026-12-20T23:59:00Z",
+      "date_fin": "2026-12-25T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "2 prix non monétaires",
@@ -13599,7 +13796,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-19T10:51:09.314546Z",
-      "derniere_mise_a_jour": "2026-12-19T10:51:09.314546Z"
+      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
     },
     {
       "source": "devpost",
@@ -13679,7 +13876,7 @@
       "themes": [
         "Beginner Friendly",
         "Design",
-        "Gaming"
+        "Open Ended"
       ],
       "description": null,
       "format": "en_ligne",
@@ -13733,7 +13930,208 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-20T10:54:38.875564Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32435",
+      "titre": "CiV Advent Mini-CTF Week",
+      "url": "https://civ-advent-mini-ctf-week.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "CiV",
+      "themes": [
+        "Beginner Friendly",
+        "Cybersecurity",
+        "Low/No Code"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2026-12-20T00:00:00Z",
+      "date_fin": "2026-12-26T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "$10 en espèces, 1 prix non monétaire",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : CiV"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://civ-advent-mini-ctf-week.devpost.com/"
+        ],
+        "date": "2026-12-21T13:09:42.417709Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-21T13:09:42.417709Z",
+      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32436",
+      "titre": "Against the Clock",
+      "url": "https://againsttheclock.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "Ctrl+C",
+      "themes": [
+        "Beginner Friendly",
+        "Education",
+        "Machine Learning/AI"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "Nokia Office"
+      },
+      "date_debut": "2027-03-15T00:00:00Z",
+      "date_fin": "2027-03-16T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "4 prix non monétaires",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Ctrl+C"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://againsttheclock.devpost.com/"
+        ],
+        "date": "2026-12-21T13:09:42.417709Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-21T13:09:42.417709Z",
+      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32438",
+      "titre": "United Hacks V10",
+      "url": "https://unitedhacksv10.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "Hack United",
+      "themes": [
+        "Beginner Friendly",
+        "Education",
+        "Open Ended"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2028-01-07T00:00:00Z",
+      "date_fin": "2028-01-09T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "$1 en espèces",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Hack United"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://unitedhacksv10.devpost.com/"
+        ],
+        "date": "2026-12-21T13:09:42.417709Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-21T13:09:42.417709Z",
+      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
     },
     {
       "source": "mlh",
@@ -14628,6 +15026,69 @@
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
       "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+    },
+    {
+      "source": "mlh",
+      "id_source": "lnmhacks-9-0",
+      "titre": "LNMHacks 9.0",
+      "url": "https://www.mlh.com/events/lnmhacks-9-0",
+      "url_officielle": "https://lnmhacks.live/",
+      "type": "hackathon",
+      "organisateur": null,
+      "themes": [],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": "IN",
+        "ville": "Jaipur",
+        "texte": "Jaipur, Rajasthan"
+      },
+      "date_debut": "2027-01-22T16:30:00Z",
+      "date_fin": "2027-01-24T23:59:59Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": false,
+      "recompenses": null,
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "verifie",
+      "doublon_de": null,
+      "verification": {
+        "score": 75,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 20,
+            "message": "Événement membre officiel de la ligue MLH (Major League Hacking)"
+          },
+          {
+            "code": "organisateur_absent",
+            "type": "manque",
+            "points": -5,
+            "message": "Organisateur non indiqué par la source"
+          },
+          {
+            "code": "site",
+            "type": "confirme",
+            "points": 5,
+            "message": "Site officiel indiqué : lnmhacks.live"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Source modérée ou recoupée, aucun signal de risque détecté.",
+        "sources_consultees": [
+          "https://www.mlh.com/events/lnmhacks-9-0"
+        ],
+        "date": "2026-12-21T13:09:42.417709Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-21T13:09:42.417709Z",
+      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
     },
     {
       "source": "mlh",
