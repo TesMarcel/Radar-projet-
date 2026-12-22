@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nombre": 251,
+  "nombre": 258,
   "opportunites": [
     {
       "source": "ctftime",
@@ -1915,7 +1915,7 @@
       "date_fin": "2026-12-29T09:00:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": false,
-      "recompenses": "TBA",
+      "recompenses": "**? 1st Place**\r\n- Vulners Professional License — 12 Months\r\n- HackerDNA.com Pro Subscription — 4 Months\r\n- CyberDefenders Pro Subscription — 3 Months\r\n\r\n**? 2nd Place**\r\n- Vulners Professional License — 6 Months\r\n- HackerDNA.com Pro Subscription — 4 Months\r\n- CyberDefenders Pro Subscription — 2 Months\r\n\r\n**? 3rd Place**\r\n- Vulners Professional License — 3 Months\r\n- HackerDNA.com Pro Subscription — 4 Months\r\n- CyberDefenders Pro Subscription — 1 Month\r\n\r\nPrizes are awarded to the top three individual players, subject to the respective sponsors' redemption requirements.\r\n\r\n**Infrastructure Sponsor:** Google Cloud\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
       "frais_participation": null,
       "eligibilite": "Individuel (pas d'équipe)",
       "statut": "a_verifier",
@@ -1962,7 +1962,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-20T10:54:38.875564Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "ctftime",
@@ -3397,7 +3397,7 @@
       "date_fin": "2027-01-18T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$700 en espèces, 28 prix non monétaires",
+      "recompenses": "$1,700 en espèces, 29 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -3438,7 +3438,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -3464,7 +3464,7 @@
       "date_fin": "2027-02-11T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$11,000 en espèces, 1 prix non monétaire",
+      "recompenses": "$13,000 en espèces, 1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -3505,7 +3505,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -3802,7 +3802,7 @@
       "recompenses": "$7,800 en espèces",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -5399,7 +5399,7 @@
       "date_fin": "2026-12-22T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$120,000 en espèces",
+      "recompenses": "$120,000 en espèces, 1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -5440,7 +5440,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -7875,9 +7875,9 @@
       "date_fin": "2027-01-02T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "1 prix non monétaire",
+      "recompenses": "$CAD 1,540 en espèces, 1 prix non monétaire",
       "frais_participation": null,
-      "eligibilite": "Sur invitation : Ages 13-18. Sign up at www.hackthecure.world",
+      "eligibilite": null,
       "statut": "a_verifier",
       "doublon_de": null,
       "verification": {
@@ -7916,7 +7916,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -8208,7 +8208,7 @@
       "date_fin": "2027-01-17T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "7 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -8249,7 +8249,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -8472,7 +8472,7 @@
       "date_fin": "2027-01-17T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$9,420 en espèces, 8 prix non monétaires",
+      "recompenses": "11 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -8513,7 +8513,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -8670,7 +8670,7 @@
         "texte": null
       },
       "date_debut": "2026-11-19T00:00:00Z",
-      "date_fin": "2026-12-21T23:59:00Z",
+      "date_fin": "2026-12-22T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "7 prix non monétaires",
@@ -8714,7 +8714,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -8737,7 +8737,7 @@
         "texte": null
       },
       "date_debut": "2026-12-02T00:00:00Z",
-      "date_fin": "2026-12-21T23:59:00Z",
+      "date_fin": "2026-12-22T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "7 prix non monétaires",
@@ -8781,7 +8781,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -8873,7 +8873,7 @@
       "date_fin": "2027-01-25T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "4 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -8920,7 +8920,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -9414,7 +9414,7 @@
       "date_fin": "2027-03-01T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "11 prix non monétaires",
+      "recompenses": "13 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -9455,7 +9455,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -10470,9 +10470,9 @@
       "type": "hackathon",
       "organisateur": "GlobalInnovationLeague",
       "themes": [
-        "AR/VR",
-        "Design",
-        "Education"
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Social Good"
       ],
       "description": null,
       "format": "en_ligne",
@@ -10526,7 +10526,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -10604,9 +10604,9 @@
       "type": "hackathon",
       "organisateur": "GlobalInnovationLeague",
       "themes": [
-        "AR/VR",
         "Beginner Friendly",
-        "Design"
+        "Machine Learning/AI",
+        "Social Good"
       ],
       "description": null,
       "format": "en_ligne",
@@ -10619,7 +10619,7 @@
       "date_fin": "2026-12-27T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "3 prix non monétaires",
+      "recompenses": "8 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -10660,7 +10660,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -11287,7 +11287,7 @@
       "date_fin": "2026-12-27T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$30,901 en espèces, 5 prix non monétaires",
+      "recompenses": "$33,001 en espèces, 5 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11328,7 +11328,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -11474,8 +11474,8 @@
       "organisateur": "GlobalInnovationLeague",
       "themes": [
         "Beginner Friendly",
-        "COVID-19",
-        "Education"
+        "Education",
+        "Health"
       ],
       "description": null,
       "format": "en_ligne",
@@ -11488,7 +11488,7 @@
       "date_fin": "2026-12-26T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "7 prix non monétaires",
+      "recompenses": "8 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11529,7 +11529,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -11540,8 +11540,9 @@
       "type": "hackathon",
       "organisateur": "GlobalInnovationLeague",
       "themes": [
-        "Databases",
-        "Design"
+        "Beginner Friendly",
+        "Health",
+        "Machine Learning/AI"
       ],
       "description": null,
       "format": "en_ligne",
@@ -11554,7 +11555,7 @@
       "date_fin": "2026-12-26T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "5 prix non monétaires",
+      "recompenses": "6 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11595,7 +11596,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -11606,9 +11607,9 @@
       "type": "hackathon",
       "organisateur": "GlobalInnovationLeague",
       "themes": [
-        "AR/VR",
         "Beginner Friendly",
-        "Education"
+        "Education",
+        "Health"
       ],
       "description": null,
       "format": "en_ligne",
@@ -11621,7 +11622,7 @@
       "date_fin": "2026-12-26T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "5 prix non monétaires",
+      "recompenses": "6 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11662,7 +11663,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -12475,7 +12476,7 @@
       "themes": [
         "Beginner Friendly",
         "Education",
-        "Low/No Code"
+        "Machine Learning/AI"
       ],
       "description": null,
       "format": "en_ligne",
@@ -12529,7 +12530,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -12542,7 +12543,7 @@
       "themes": [
         "Beginner Friendly",
         "Design",
-        "DevOps"
+        "Education"
       ],
       "description": null,
       "format": "en_ligne",
@@ -12596,7 +12597,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -12608,8 +12609,8 @@
       "organisateur": "GlobalInnovationLeague",
       "themes": [
         "Beginner Friendly",
-        "Education",
-        "Low/No Code"
+        "IoT",
+        "Social Good"
       ],
       "description": null,
       "format": "en_ligne",
@@ -12663,7 +12664,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -13401,6 +13402,73 @@
     },
     {
       "source": "devpost",
+      "id_source": "32414",
+      "titre": "Africa Digital ID Hackathon 2027",
+      "url": "https://africadigitalidhackathon2027.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "Carnegie Mellon University Africa",
+      "themes": [
+        "Beginner Friendly",
+        "Social Good",
+        "DevOps"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "Kigali Rwanda"
+      },
+      "date_debut": "2027-01-31T00:00:00Z",
+      "date_fin": "2027-02-01T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "1 prix non monétaire",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Carnegie Mellon University Africa"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://africadigitalidhackathon2027.devpost.com/"
+        ],
+        "date": "2026-12-22T12:47:28.937549Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-22T12:47:28.937549Z",
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
+    },
+    {
+      "source": "devpost",
       "id_source": "32417",
       "titre": "UF in Brazil AI Hackathon",
       "url": "https://uf-in-brazil-ai-hackathon.devpost.com/",
@@ -13425,7 +13493,7 @@
       "recompenses": "1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": "Sur invitation : UF in Brazil Study Abroad participants",
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -13489,7 +13557,7 @@
       "date_fin": "2027-01-04T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "1 prix non monétaire",
+      "recompenses": null,
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -13530,7 +13598,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-18T11:26:08.309374Z",
-      "derniere_mise_a_jour": "2026-12-18T11:26:08.309374Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -13621,7 +13689,7 @@
       "date_fin": "2026-12-24T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -13662,7 +13730,74 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-19T10:51:09.314546Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32423",
+      "titre": "Learn AR with SPECS",
+      "url": "https://learn-specs.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "Devpost",
+      "themes": [
+        "AR/VR",
+        "Machine Learning/AI",
+        "Design"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2026-12-22T00:00:00Z",
+      "date_fin": "2027-01-25T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "$2,500 en espèces",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Devpost"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://learn-specs.devpost.com/"
+        ],
+        "date": "2026-12-22T12:47:28.937549Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-22T12:47:28.937549Z",
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -14010,7 +14145,7 @@
       "themes": [
         "Beginner Friendly",
         "Education",
-        "Machine Learning/AI"
+        "Gaming"
       ],
       "description": null,
       "format": "presentiel",
@@ -14064,7 +14199,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-21T13:09:42.417709Z",
-      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "devpost",
@@ -14132,6 +14267,140 @@
       },
       "premiere_detection": "2026-12-21T13:09:42.417709Z",
       "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32444",
+      "titre": "Larpable Pitch Competition",
+      "url": "https://larpable-pitch-competition.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "Larpable",
+      "themes": [
+        "Beginner Friendly",
+        "Low/No Code",
+        "Open Ended"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-01-25T00:00:00Z",
+      "date_fin": "2027-02-01T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "$150 en espèces",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Larpable"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://larpable-pitch-competition.devpost.com/"
+        ],
+        "date": "2026-12-22T12:47:28.937549Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-22T12:47:28.937549Z",
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32447",
+      "titre": "SourceHacks V2",
+      "url": "https://sourcehacksv2.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "SourceHacks",
+      "themes": [
+        "Beginner Friendly",
+        "Education",
+        "Social Good"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-04-09T00:00:00Z",
+      "date_fin": "2027-04-10T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "$100 en espèces, 2 prix non monétaires",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : SourceHacks"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://sourcehacksv2.devpost.com/"
+        ],
+        "date": "2026-12-22T12:47:28.937549Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-22T12:47:28.937549Z",
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "mlh",
@@ -14260,6 +14529,71 @@
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
       "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+    },
+    {
+      "source": "mlh",
+      "id_source": "brebeufhx-10-0",
+      "titre": "BrébeufHx 10.0",
+      "url": "https://www.mlh.com/events/brebeufhx-10-0",
+      "url_officielle": "https://brebeufhackathon.com/",
+      "type": "hackathon",
+      "organisateur": null,
+      "themes": [
+        "Beginner"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": "CA",
+        "ville": "Montreal",
+        "texte": "Montreal, Quebec"
+      },
+      "date_debut": "2027-01-08T21:30:00Z",
+      "date_fin": "2027-01-09T23:30:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": false,
+      "recompenses": null,
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "verifie",
+      "doublon_de": null,
+      "verification": {
+        "score": 75,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 20,
+            "message": "Événement membre officiel de la ligue MLH (Major League Hacking)"
+          },
+          {
+            "code": "organisateur_absent",
+            "type": "manque",
+            "points": -5,
+            "message": "Organisateur non indiqué par la source"
+          },
+          {
+            "code": "site",
+            "type": "confirme",
+            "points": 5,
+            "message": "Site officiel indiqué : brebeufhackathon.com"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Source modérée ou recoupée, aucun signal de risque détecté.",
+        "sources_consultees": [
+          "https://www.mlh.com/events/brebeufhx-10-0"
+        ],
+        "date": "2026-12-22T12:47:28.937549Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-22T12:47:28.937549Z",
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "mlh",
@@ -14580,6 +14914,81 @@
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
       "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+    },
+    {
+      "source": "mlh",
+      "id_source": "dragonhacks-91",
+      "titre": "DragonHacks",
+      "url": "https://www.mlh.com/events/dragonhacks-91",
+      "url_officielle": "https://dragonhacks.xyz/",
+      "type": "hackathon",
+      "organisateur": null,
+      "themes": [
+        "Hardware",
+        "AI",
+        "Healthcare",
+        "Beginner",
+        "Cybersecurity"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": "US",
+        "ville": "Philadelphia",
+        "texte": "Philadelphia, Pennsylvania"
+      },
+      "date_debut": "2027-01-16T01:11:11Z",
+      "date_fin": "2027-01-17T20:00:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": false,
+      "recompenses": null,
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 70,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 20,
+            "message": "Événement membre officiel de la ligue MLH (Major League Hacking)"
+          },
+          {
+            "code": "organisateur_absent",
+            "type": "manque",
+            "points": -5,
+            "message": "Organisateur non indiqué par la source"
+          },
+          {
+            "code": "site",
+            "type": "confirme",
+            "points": 5,
+            "message": "Site officiel indiqué : dragonhacks.xyz"
+          },
+          {
+            "code": "extension",
+            "type": "risque",
+            "points": -5,
+            "message": "Extension « .xyz » souvent utilisée par des sites jetables (indice faible)"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Des points demandent une vérification manuelle.",
+        "sources_consultees": [
+          "https://www.mlh.com/events/dragonhacks-91"
+        ],
+        "date": "2026-12-22T12:47:28.937549Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-22T12:47:28.937549Z",
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "mlh",
@@ -14963,6 +15372,73 @@
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
       "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+    },
+    {
+      "source": "mlh",
+      "id_source": "innerve-11-0-73",
+      "titre": "Innerve 11.0",
+      "url": "https://www.mlh.com/events/innerve-11-0-73",
+      "url_officielle": "https://www.innerve.tech/",
+      "type": "hackathon",
+      "organisateur": null,
+      "themes": [
+        "Hardware",
+        "AI",
+        "Healthcare"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": "IN",
+        "ville": "Pune",
+        "texte": "Pune, maharashtra"
+      },
+      "date_debut": "2027-01-29T14:00:00Z",
+      "date_fin": "2027-01-30T23:59:59Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": false,
+      "recompenses": null,
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "verifie",
+      "doublon_de": null,
+      "verification": {
+        "score": 75,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 20,
+            "message": "Événement membre officiel de la ligue MLH (Major League Hacking)"
+          },
+          {
+            "code": "organisateur_absent",
+            "type": "manque",
+            "points": -5,
+            "message": "Organisateur non indiqué par la source"
+          },
+          {
+            "code": "site",
+            "type": "confirme",
+            "points": 5,
+            "message": "Site officiel indiqué : www.innerve.tech"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Source modérée ou recoupée, aucun signal de risque détecté.",
+        "sources_consultees": [
+          "https://www.mlh.com/events/innerve-11-0-73"
+        ],
+        "date": "2026-12-22T12:47:28.937549Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-22T12:47:28.937549Z",
+      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
     },
     {
       "source": "mlh",
