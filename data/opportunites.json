@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nombre": 263,
+  "nombre": 265,
   "opportunites": [
     {
       "source": "ctftime",
@@ -3533,7 +3533,7 @@
       "date_fin": "2027-01-18T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$1,700 en espèces",
+      "recompenses": "$1,700 en espèces, 28 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -3574,7 +3574,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-23T12:26:36.171647Z"
+      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
     },
     {
       "source": "devpost",
@@ -5802,7 +5802,7 @@
       "date_fin": "2027-02-06T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$100 en espèces",
+      "recompenses": "$2,500 en espèces, 1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -5843,7 +5843,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
     },
     {
       "source": "devpost",
@@ -8478,7 +8478,7 @@
       "date_fin": "2026-12-24T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "7 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -8519,7 +8519,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-23T12:26:36.171647Z"
+      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
     },
     {
       "source": "devpost",
@@ -8806,7 +8806,7 @@
         "texte": null
       },
       "date_debut": "2026-11-19T00:00:00Z",
-      "date_fin": "2026-12-23T23:59:00Z",
+      "date_fin": "2026-12-24T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "7 prix non monétaires",
@@ -8850,7 +8850,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-23T12:26:36.171647Z"
+      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
     },
     {
       "source": "devpost",
@@ -8873,7 +8873,7 @@
         "texte": null
       },
       "date_debut": "2026-12-02T00:00:00Z",
-      "date_fin": "2026-12-23T23:59:00Z",
+      "date_fin": "2026-12-24T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "7 prix non monétaires",
@@ -8917,7 +8917,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-23T12:26:36.171647Z"
+      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
     },
     {
       "source": "devpost",
@@ -10688,7 +10688,7 @@
       "date_fin": "2026-12-27T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "6 prix non monétaires",
+      "recompenses": null,
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -10729,7 +10729,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-23T12:26:36.171647Z"
+      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
     },
     {
       "source": "devpost",
@@ -10755,7 +10755,7 @@
       "date_fin": "2026-12-27T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "10 prix non monétaires",
+      "recompenses": "11 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -10796,7 +10796,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-23T12:26:36.171647Z"
+      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
     },
     {
       "source": "devpost",
@@ -11289,7 +11289,7 @@
       "date_fin": "2027-01-17T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$97,922 en espèces, 6 prix non monétaires",
+      "recompenses": "$98,082 en espèces, 6 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11330,7 +11330,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
+      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
     },
     {
       "source": "devpost",
@@ -11423,7 +11423,7 @@
       "date_fin": "2026-12-27T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$33,001 en espèces, 5 prix non monétaires",
+      "recompenses": "$33,001 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11464,7 +11464,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
+      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
     },
     {
       "source": "devpost",
@@ -11490,7 +11490,7 @@
       "date_fin": "2027-01-07T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "₹ 65,000 en espèces",
+      "recompenses": "₹ 65,000 en espèces, 1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11531,7 +11531,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-23T12:26:36.171647Z"
+      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
     },
     {
       "source": "devpost",
@@ -11624,7 +11624,7 @@
       "date_fin": "2026-12-26T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "8 prix non monétaires",
+      "recompenses": "9 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11665,7 +11665,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
+      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
     },
     {
       "source": "devpost",
@@ -11691,7 +11691,7 @@
       "date_fin": "2026-12-26T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "6 prix non monétaires",
+      "recompenses": "7 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11732,7 +11732,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
+      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
     },
     {
       "source": "devpost",
@@ -11758,7 +11758,7 @@
       "date_fin": "2026-12-26T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "6 prix non monétaires",
+      "recompenses": "7 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11799,7 +11799,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
+      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
     },
     {
       "source": "devpost",
@@ -12692,7 +12692,7 @@
       "date_fin": "2026-12-26T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "5 prix non monétaires",
+      "recompenses": "6 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -12733,7 +12733,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
+      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
     },
     {
       "source": "devpost",
@@ -14160,7 +14160,7 @@
       "date_fin": "2027-01-05T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "4 prix non monétaires",
+      "recompenses": null,
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -14201,7 +14201,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-20T10:54:38.875564Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
     },
     {
       "source": "devpost",
@@ -14696,7 +14696,7 @@
       "date_fin": "2027-01-19T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "$5,660 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -14737,7 +14737,141 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-23T12:26:36.171647Z",
-      "derniere_mise_a_jour": "2026-12-23T12:26:36.171647Z"
+      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32464",
+      "titre": "CODE RED 5.0",
+      "url": "https://code-red-5-0-32464.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "ACIC-VGU Foundation",
+      "themes": [
+        "IoT",
+        "Machine Learning/AI",
+        "Web"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "Jaipur, India"
+      },
+      "date_debut": "2027-01-13T00:00:00Z",
+      "date_fin": "2027-01-17T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "₹ 1,800,000 en espèces",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : ACIC-VGU Foundation"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://code-red-5-0-32464.devpost.com/"
+        ],
+        "date": "2026-12-24T12:35:20.479307Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-24T12:35:20.479307Z",
+      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32467",
+      "titre": "CODE RED 5.0 Designathon",
+      "url": "https://code-red-5-0-designathon-32467.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "Encode",
+      "themes": [
+        "Beginner Friendly",
+        "Design",
+        "Music/Art"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "Jaipur"
+      },
+      "date_debut": "2027-01-23T00:00:00Z",
+      "date_fin": "2027-01-24T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "₹ 19,200,000 en espèces",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Encode"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://code-red-5-0-designathon-32467.devpost.com/"
+        ],
+        "date": "2026-12-24T12:35:20.479307Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-24T12:35:20.479307Z",
+      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
     },
     {
       "source": "mlh",
