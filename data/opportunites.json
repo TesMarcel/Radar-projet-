@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nombre": 265,
+  "nombre": 270,
   "opportunites": [
     {
       "source": "ctftime",
@@ -70,7 +70,7 @@
     {
       "source": "ctftime",
       "id_source": "3429",
-      "titre": "idktheCTF 2026",
+      "titre": "idktheCTF 2026 [$40,000 in prizes!]",
       "url": "https://ctftime.org/event/3429/",
       "url_officielle": "http://ctf.idktheflag.sh/",
       "type": "ctf",
@@ -136,7 +136,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-18T11:26:08.309374Z"
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
     },
     {
       "source": "ctftime",
@@ -596,7 +596,7 @@
     {
       "source": "ctftime",
       "id_source": "3511",
-      "titre": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS",
+      "titre": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes",
       "url": "https://ctftime.org/event/3511/",
       "url_officielle": "https://voidteamjo.com/",
       "type": "ctf",
@@ -656,7 +656,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-16T16:04:37.236039Z"
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
     },
     {
       "source": "ctftime",
@@ -2167,6 +2167,71 @@
     },
     {
       "source": "ctftime",
+      "id_source": "3554",
+      "titre": "RE:UN10N CTF - Expedition Version",
+      "url": "https://ctftime.org/event/3554/",
+      "url_officielle": "https://reun10n.2026.ctf.onl/",
+      "type": "ctf",
+      "organisateur": "RE:UN10N",
+      "themes": [
+        "Hack quest"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2026-12-25T13:00:00Z",
+      "date_fin": "2026-12-26T13:00:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": false,
+      "recompenses": "Local only (Malaysia) \r\n- Top 3 teams - HTB Vouchers by HTB KL\r\n- 10 Villages Only tickets to RE:BOOT 2027\r\n\r\nAll\r\n- Top 3 teams - 1 month Boxcompute.ai Starter access\r\n- Top 3 teams - HTB Vouchers by HTB KL\r\n\r\n(Prizes only for Human and Humanoid categories. Please play fairly)",
+      "frais_participation": null,
+      "eligibilite": "Casual",
+      "statut": "verifie",
+      "doublon_de": null,
+      "verification": {
+        "score": 80,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 15,
+            "message": "Annonce publiée sur CTFtime, où les événements sont modérés par une équipe humaine"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : RE:UN10N"
+          },
+          {
+            "code": "site",
+            "type": "confirme",
+            "points": 5,
+            "message": "Site officiel indiqué : reun10n.2026.ctf.onl"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Source modérée ou recoupée, aucun signal de risque détecté.",
+        "sources_consultees": [
+          "https://ctftime.org/event/3554/"
+        ],
+        "date": "2026-12-25T12:21:18.212309Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-25T12:21:18.212309Z",
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
+    },
+    {
+      "source": "ctftime",
       "id_source": "3560",
       "titre": "B3alth Cyber Warfare 2027",
       "url": "https://ctftime.org/event/3560/",
@@ -2300,6 +2365,136 @@
       },
       "premiere_detection": "2026-12-23T12:26:36.171647Z",
       "derniere_mise_a_jour": "2026-12-23T12:26:36.171647Z"
+    },
+    {
+      "source": "ctftime",
+      "id_source": "3562",
+      "titre": "KnightCTF 2027",
+      "url": "https://ctftime.org/event/3562/",
+      "url_officielle": "https://2027.knightctf.com/",
+      "type": "ctf",
+      "organisateur": "Knight Squad",
+      "themes": [
+        "Jeopardy"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-01-20T15:00:00Z",
+      "date_fin": "2027-01-21T15:00:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": false,
+      "recompenses": "TBA",
+      "frais_participation": null,
+      "eligibilite": "Ouvert à tous",
+      "statut": "verifie",
+      "doublon_de": null,
+      "verification": {
+        "score": 80,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 15,
+            "message": "Annonce publiée sur CTFtime, où les événements sont modérés par une équipe humaine"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Knight Squad"
+          },
+          {
+            "code": "site",
+            "type": "confirme",
+            "points": 5,
+            "message": "Site officiel indiqué : 2027.knightctf.com"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Source modérée ou recoupée, aucun signal de risque détecté.",
+        "sources_consultees": [
+          "https://ctftime.org/event/3562/"
+        ],
+        "date": "2026-12-25T12:21:18.212309Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-25T12:21:18.212309Z",
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
+    },
+    {
+      "source": "ctftime",
+      "id_source": "3564",
+      "titre": "RedRoom",
+      "url": "https://ctftime.org/event/3564/",
+      "url_officielle": "https://red-room-website.vercel.app/",
+      "type": "ctf",
+      "organisateur": "Securinets_ISITCom",
+      "themes": [
+        "Attack-Defense"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "Tunisia, Sousse"
+      },
+      "date_debut": "2026-12-30T13:00:00Z",
+      "date_fin": "2026-12-31T13:00:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": false,
+      "recompenses": "Cash prizes, cybersecurity certifications, and sponsor-provided rewards. Details to be announced.",
+      "frais_participation": null,
+      "eligibilite": "Casual",
+      "statut": "verifie",
+      "doublon_de": null,
+      "verification": {
+        "score": 80,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 15,
+            "message": "Annonce publiée sur CTFtime, où les événements sont modérés par une équipe humaine"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Securinets_ISITCom"
+          },
+          {
+            "code": "site",
+            "type": "confirme",
+            "points": 5,
+            "message": "Site officiel indiqué : red-room-website.vercel.app"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Source modérée ou recoupée, aucun signal de risque détecté.",
+        "sources_consultees": [
+          "https://ctftime.org/event/3564/"
+        ],
+        "date": "2026-12-25T12:21:18.212309Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-25T12:21:18.212309Z",
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
     },
     {
       "source": "devpost",
@@ -3533,7 +3728,7 @@
       "date_fin": "2027-01-18T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$1,700 en espèces, 28 prix non monétaires",
+      "recompenses": "$1,700 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -3574,7 +3769,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
     },
     {
       "source": "devpost",
@@ -7345,7 +7540,7 @@
       "recompenses": "1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -8481,7 +8676,7 @@
       "recompenses": "7 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -8608,7 +8803,7 @@
       "date_fin": "2027-01-17T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "15 prix non monétaires",
+      "recompenses": "19 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -8649,7 +8844,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-23T12:26:36.171647Z"
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
     },
     {
       "source": "devpost",
@@ -8806,7 +9001,7 @@
         "texte": null
       },
       "date_debut": "2026-11-19T00:00:00Z",
-      "date_fin": "2026-12-24T23:59:00Z",
+      "date_fin": "2026-12-25T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "7 prix non monétaires",
@@ -8850,7 +9045,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
     },
     {
       "source": "devpost",
@@ -8873,7 +9068,7 @@
         "texte": null
       },
       "date_debut": "2026-12-02T00:00:00Z",
-      "date_fin": "2026-12-24T23:59:00Z",
+      "date_fin": "2026-12-25T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "7 prix non monétaires",
@@ -8917,7 +9112,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
     },
     {
       "source": "devpost",
@@ -9881,7 +10076,7 @@
         "texte": null
       },
       "date_debut": "2026-12-08T00:00:00Z",
-      "date_fin": "2026-12-31T23:59:00Z",
+      "date_fin": "2027-01-21T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "$5,000 en espèces",
@@ -9925,7 +10120,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
     },
     {
       "source": "devpost",
@@ -10688,7 +10883,7 @@
       "date_fin": "2026-12-27T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "6 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -10729,7 +10924,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
     },
     {
       "source": "devpost",
@@ -11023,7 +11218,7 @@
       "date_fin": "2027-01-14T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$86,680 en espèces, 1 prix non monétaire",
+      "recompenses": "12 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11064,7 +11259,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-13T20:00:52.225992Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
     },
     {
       "source": "devpost",
@@ -11289,7 +11484,7 @@
       "date_fin": "2027-01-17T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$98,082 en espèces, 6 prix non monétaires",
+      "recompenses": "$98,382 en espèces, 6 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11330,7 +11525,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
     },
     {
       "source": "devpost",
@@ -11423,7 +11618,7 @@
       "date_fin": "2026-12-27T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$33,001 en espèces",
+      "recompenses": "$33,001 en espèces, 5 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11464,7 +11659,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
     },
     {
       "source": "devpost",
@@ -11490,7 +11685,7 @@
       "date_fin": "2027-01-07T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "₹ 65,000 en espèces, 1 prix non monétaire",
+      "recompenses": "₹ 65,000 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11531,7 +11726,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
     },
     {
       "source": "devpost",
@@ -13496,7 +13691,7 @@
       "recompenses": "$100 en espèces, 3 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -13895,7 +14090,7 @@
       "recompenses": "1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -14012,8 +14207,8 @@
       "organisateur": "Independent Student Organizer",
       "themes": [
         "Health",
-        "Machine Learning/AI",
-        "Web"
+        "Beginner Friendly",
+        "Low/No Code"
       ],
       "description": null,
       "format": "en_ligne",
@@ -14067,7 +14262,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-21T13:09:42.417709Z",
-      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
     },
     {
       "source": "devpost",
@@ -14160,7 +14355,7 @@
       "date_fin": "2027-01-05T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "4 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -14201,7 +14396,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-20T10:54:38.875564Z",
-      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
     },
     {
       "source": "devpost",
@@ -14696,7 +14891,7 @@
       "date_fin": "2027-01-19T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$5,660 en espèces",
+      "recompenses": "$10,940 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -14737,7 +14932,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-23T12:26:36.171647Z",
-      "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
     },
     {
       "source": "devpost",
@@ -14872,6 +15067,140 @@
       },
       "premiere_detection": "2026-12-24T12:35:20.479307Z",
       "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32468",
+      "titre": "Playzy Games Hackathon",
+      "url": "https://playzy-games-hackathon.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "Playzy",
+      "themes": [
+        "Beginner Friendly",
+        "Gaming",
+        "Web"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-01-29T00:00:00Z",
+      "date_fin": "2027-02-04T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "6 prix non monétaires",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Playzy"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://playzy-games-hackathon.devpost.com/"
+        ],
+        "date": "2026-12-25T12:21:18.212309Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-25T12:21:18.212309Z",
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32470",
+      "titre": "VentureForge: Winter Break Startup Challenge",
+      "url": "https://ventureforge.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "GlobalInnovationLeague",
+      "themes": [
+        "Beginner Friendly",
+        "Low/No Code",
+        "Social Good"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2026-12-27T00:00:00Z",
+      "date_fin": "2027-01-03T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "5 prix non monétaires",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : GlobalInnovationLeague"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://ventureforge.devpost.com/"
+        ],
+        "date": "2026-12-25T12:21:18.212309Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-25T12:21:18.212309Z",
+      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
     },
     {
       "source": "mlh",
