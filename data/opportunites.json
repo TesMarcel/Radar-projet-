@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nombre": 275,
+  "nombre": 276,
   "opportunites": [
     {
       "source": "ctftime",
@@ -1791,7 +1791,7 @@
       "date_fin": "2027-01-17T12:00:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": false,
-      "recompenses": null,
+      "recompenses": "1st Place\r\n- 1x $250 TrainSec course voucher\r\n- 1x CyberDefenders Pro subscription (3 months)\r\n- 2x kWAPTA + 2x kMAPTA exam vouchers (Knight Squad Academy)\r\n- Caido license (3 months) for every team member\r\n\r\n2nd Place\r\n- 1x $150 TrainSec course voucher\r\n- 1x CyberDefenders Pro subscription (2 months)\r\n- 1x kWAPTA + 2x kMAPTA exam vouchers (Knight Squad Academy)\r\n- Caido license (2 months) for every team member\r\n\r\n3rd Place\r\n- 1x $100 TrainSec course voucher\r\n- 1x CyberDefenders Pro subscription (1 month)\r\n- 1x kMAPTA exam voucher (Knight Squad Academy)\r\n- Caido license (1 month) for every team member\r\n\r\nTrainSec course catalog: https://trainsec.net/all-courses/",
       "frais_participation": null,
       "eligibilite": "Ouvert à tous",
       "statut": "verifie",
@@ -1832,7 +1832,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-16T16:04:37.236039Z",
-      "derniere_mise_a_jour": "2026-12-16T16:04:37.236039Z"
+      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
     },
     {
       "source": "ctftime",
@@ -2261,7 +2261,7 @@
       "recompenses": "Local only (Malaysia) \r\n- Top 3 teams - HTB Vouchers by HTB KL\r\n- 10 Villages Only tickets to RE:BOOT 2027\r\n\r\nAll\r\n- Top 3 teams - 1 month Boxcompute.ai Starter access\r\n- Top 3 teams - HTB Vouchers by HTB KL\r\n\r\n(Prizes only for Human and Humanoid categories. Please play fairly)",
       "frais_participation": null,
       "eligibilite": "Casual",
-      "statut": "verifie",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 80,
@@ -3864,7 +3864,7 @@
       "date_fin": "2027-01-18T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$1,700 en espèces",
+      "recompenses": "$1,700 en espèces, 28 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -3905,7 +3905,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
+      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
     },
     {
       "source": "devpost",
@@ -5999,7 +5999,7 @@
       "date_fin": "2027-02-12T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "3 prix non monétaires",
+      "recompenses": null,
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -6040,7 +6040,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
     },
     {
       "source": "devpost",
@@ -6404,7 +6404,7 @@
       "recompenses": "$CAD 1,050 en espèces, 3 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -7740,7 +7740,7 @@
       "date_fin": "2027-01-11T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$10,000 en espèces",
+      "recompenses": "$10,000 en espèces, 1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -7781,7 +7781,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-26T11:45:51.779583Z"
+      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
     },
     {
       "source": "devpost",
@@ -8339,7 +8339,7 @@
         "texte": null
       },
       "date_debut": "2026-12-27T00:00:00Z",
-      "date_fin": "2027-01-02T23:59:00Z",
+      "date_fin": "2027-01-03T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "$CAD 1,540 en espèces, 1 prix non monétaire",
@@ -8383,7 +8383,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
+      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
     },
     {
       "source": "devpost",
@@ -8675,7 +8675,7 @@
       "date_fin": "2027-01-17T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "7 prix non monétaires",
+      "recompenses": null,
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -8716,7 +8716,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
+      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
     },
     {
       "source": "devpost",
@@ -9204,7 +9204,7 @@
         "texte": null
       },
       "date_debut": "2026-12-02T00:00:00Z",
-      "date_fin": "2026-12-26T23:59:00Z",
+      "date_fin": "2026-12-27T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "7 prix non monétaires",
@@ -9248,7 +9248,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-26T11:45:51.779583Z"
+      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
     },
     {
       "source": "devpost",
@@ -9948,7 +9948,7 @@
       "date_fin": "2027-02-01T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "9 prix non monétaires",
+      "recompenses": "11 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -9989,7 +9989,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
     },
     {
       "source": "devpost",
@@ -10018,7 +10018,7 @@
       "recompenses": "$50 en espèces",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -11958,7 +11958,7 @@
       "recompenses": "9 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -12022,7 +12022,7 @@
       "date_fin": "2026-12-30T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "7 prix non monétaires",
+      "recompenses": null,
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -12063,7 +12063,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-26T11:45:51.779583Z"
+      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
     },
     {
       "source": "devpost",
@@ -12092,7 +12092,7 @@
       "recompenses": "7 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -12959,7 +12959,7 @@
       "recompenses": "6 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -13026,7 +13026,7 @@
       "recompenses": "6 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -13093,7 +13093,7 @@
       "recompenses": "6 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -13821,7 +13821,7 @@
         "texte": "Saylani IT Training"
       },
       "date_debut": "2026-12-22T00:00:00Z",
-      "date_fin": "2026-12-26T23:59:00Z",
+      "date_fin": "2026-12-28T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "$100 en espèces, 3 prix non monétaires",
@@ -13865,7 +13865,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-23T12:26:36.171647Z",
-      "derniere_mise_a_jour": "2026-12-26T11:45:51.779583Z"
+      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
     },
     {
       "source": "devpost",
@@ -14693,7 +14693,7 @@
       "recompenses": "$10 en espèces, 1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -15536,6 +15536,73 @@
       },
       "premiere_detection": "2026-12-26T11:45:51.779583Z",
       "derniere_mise_a_jour": "2026-12-26T11:45:51.779583Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32483",
+      "titre": "UEC BuildFest",
+      "url": "https://uec-buildfest.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "not yet",
+      "themes": [
+        "Blockchain",
+        "Cybersecurity",
+        "Machine Learning/AI"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2026-12-27T00:00:00Z",
+      "date_fin": "2027-01-03T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "1 prix non monétaire",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : not yet"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://uec-buildfest.devpost.com/"
+        ],
+        "date": "2026-12-27T11:53:00.585943Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-27T11:53:00.585943Z",
+      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
     },
     {
       "source": "mlh",
