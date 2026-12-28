@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nombre": 276,
+  "nombre": 282,
   "opportunites": [
     {
       "source": "ctftime",
@@ -27,7 +27,7 @@
       "recompenses": ".:: TBA ::.",
       "frais_participation": null,
       "eligibilite": "Ouvert à tous",
-      "statut": "verifie",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 80,
@@ -92,7 +92,7 @@
       "recompenses": "OVER $39,800 IN ESTIMATED EQUIVALENT PRIZE VALUE!\r\n\r\n1st Place:\r\n\r\n* 5× .xyz domains\r\n* 2× 12-month SkillBit subscriptions\r\n* 3× 12-month Campfire Security Hacker Club licenses\r\n* 1× kMAPTA exam voucher\r\n* 1× kWAPTA exam voucher\r\n* 5× No Starch Press ebook bundles\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 1× 010 Editor Home/Academic license (3 years of updates)\r\n* 1× White Knight Labs on-demand course + exam voucher (18+)\r\n* 2× 12-month Vulners Research Licenses\r\n\r\n2nd Place:\r\n\r\n* 4× .xyz domains\r\n* 2× 9-month SkillBit subscriptions\r\n* 3× 12-month Campfire Security Hacker Club licenses\r\n* 1× kMAPTA exam voucher\r\n* 3× No Starch Press ebook bundles\r\n* 2× 12-month Scrimba Pro subscriptions\r\n* 1× 010 Editor Home/Academic license (3 years of updates)\r\n* 2× 6-month White Knight Labs Academy Access Passes (18+)\r\n* 2× 6-month Vulners Research Licenses\r\n\r\n3rd Place:\r\n\r\n* 3× .xyz domains\r\n* 2× 6-month SkillBit subscriptions\r\n* 2× 12-month Campfire Security Hacker Club licenses\r\n* 1× kWAPTA ex…",
       "frais_participation": null,
       "eligibilite": "Ouvert à tous",
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 75,
@@ -1599,7 +1599,7 @@
       "recompenses": "1st AI LABS PRO 12 meses + libro de 0Xword\r\n\r\n2nd AI LABS PRO 6 meses + libro de 0xword\r\n\r\n3rd AI LABS PRO 3 meses + libro de 0xword",
       "frais_participation": null,
       "eligibilite": "Individuel (pas d'équipe)",
-      "statut": "verifie",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 80,
@@ -2060,7 +2060,7 @@
       "recompenses": "Total prizes worth INR 250,000 (event-wide). Grand finale: 1st INR 40,000; 2nd INR 30,000; 3rd INR 20,000. Finalist perks and merit certificates worth INR 160,000; participation certificates.",
       "frais_participation": null,
       "eligibilite": "Ouvert à tous",
-      "statut": "verifie",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 80,
@@ -2631,6 +2631,71 @@
       },
       "premiere_detection": "2026-12-25T12:21:18.212309Z",
       "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
+    },
+    {
+      "source": "ctftime",
+      "id_source": "3565",
+      "titre": "VolgaCTF 2027 Qualifier",
+      "url": "https://ctftime.org/event/3565/",
+      "url_officielle": "https://volgactf.ru/en/volgactf-2027/qualifier/",
+      "type": "ctf",
+      "organisateur": "VolgaCTF.org",
+      "themes": [
+        "Jeopardy"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-03-27T13:00:00Z",
+      "date_fin": "2027-03-28T13:00:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": false,
+      "recompenses": null,
+      "frais_participation": null,
+      "eligibilite": "Ouvert à tous",
+      "statut": "verifie",
+      "doublon_de": null,
+      "verification": {
+        "score": 80,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 15,
+            "message": "Annonce publiée sur CTFtime, où les événements sont modérés par une équipe humaine"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : VolgaCTF.org"
+          },
+          {
+            "code": "site",
+            "type": "confirme",
+            "points": 5,
+            "message": "Site officiel indiqué : volgactf.ru"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Source modérée ou recoupée, aucun signal de risque détecté.",
+        "sources_consultees": [
+          "https://ctftime.org/event/3565/"
+        ],
+        "date": "2026-12-28T14:29:54.766875Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-28T14:29:54.766875Z",
+      "derniere_mise_a_jour": "2026-12-28T14:29:54.766875Z"
     },
     {
       "source": "devpost",
@@ -3864,7 +3929,7 @@
       "date_fin": "2027-01-18T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$1,700 en espèces, 28 prix non monétaires",
+      "recompenses": "$1,700 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -3905,7 +3970,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
+      "derniere_mise_a_jour": "2026-12-28T14:29:54.766875Z"
     },
     {
       "source": "devpost",
@@ -6865,8 +6930,8 @@
         "ville": null,
         "texte": null
       },
-      "date_debut": "2027-01-08T00:00:00Z",
-      "date_fin": "2027-01-11T23:59:00Z",
+      "date_debut": "2027-01-20T00:00:00Z",
+      "date_fin": "2027-01-24T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "6 prix non monétaires",
@@ -6910,7 +6975,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-28T14:29:54.766875Z"
     },
     {
       "source": "devpost",
@@ -7740,7 +7805,7 @@
       "date_fin": "2027-01-11T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$10,000 en espèces, 1 prix non monétaire",
+      "recompenses": "$10,000 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -7781,7 +7846,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
+      "derniere_mise_a_jour": "2026-12-28T14:29:54.766875Z"
     },
     {
       "source": "devpost",
@@ -8342,7 +8407,7 @@
       "date_fin": "2027-01-03T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$CAD 1,540 en espèces, 1 prix non monétaire",
+      "recompenses": "$CAD 1,900 en espèces, 1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -8383,7 +8448,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
+      "derniere_mise_a_jour": "2026-12-28T14:29:54.766875Z"
     },
     {
       "source": "devpost",
@@ -8675,7 +8740,7 @@
       "date_fin": "2027-01-17T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "7 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -8716,7 +8781,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
+      "derniere_mise_a_jour": "2026-12-28T14:29:54.766875Z"
     },
     {
       "source": "devpost",
@@ -9204,7 +9269,7 @@
         "texte": null
       },
       "date_debut": "2026-12-02T00:00:00Z",
-      "date_fin": "2026-12-27T23:59:00Z",
+      "date_fin": "2026-12-28T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "7 prix non monétaires",
@@ -9248,7 +9313,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
+      "derniere_mise_a_jour": "2026-12-28T14:29:54.766875Z"
     },
     {
       "source": "devpost",
@@ -10060,6 +10125,73 @@
     },
     {
       "source": "devpost",
+      "id_source": "32219",
+      "titre": "Hack McWiCS 2027",
+      "url": "https://hack-mcwics-2027.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "McWiCS",
+      "themes": [
+        "Beginner Friendly",
+        "Design",
+        "Open Ended"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "L.M. Trottier Building"
+      },
+      "date_debut": "2027-02-06T00:00:00Z",
+      "date_fin": "2027-02-07T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "$CAD 800 en espèces",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : McWiCS"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://hack-mcwics-2027.devpost.com/"
+        ],
+        "date": "2026-12-28T14:29:54.766875Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-28T14:29:54.766875Z",
+      "derniere_mise_a_jour": "2026-12-28T14:29:54.766875Z"
+    },
+    {
+      "source": "devpost",
       "id_source": "32228",
       "titre": "ConstructEd 2026",
       "url": "https://constructed-2026.devpost.com/",
@@ -10754,7 +10886,7 @@
       "recompenses": "$50 en espèces, 2 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -10814,8 +10946,8 @@
         "ville": null,
         "texte": null
       },
-      "date_debut": "2027-01-01T00:00:00Z",
-      "date_fin": "2027-01-08T23:59:00Z",
+      "date_debut": "2027-01-24T00:00:00Z",
+      "date_fin": "2027-01-30T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "1 prix non monétaire",
@@ -10859,7 +10991,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-28T14:29:54.766875Z"
     },
     {
       "source": "devpost",
@@ -11022,7 +11154,7 @@
       "recompenses": "6 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -11089,7 +11221,7 @@
       "recompenses": "11 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -11757,7 +11889,7 @@
       "recompenses": "$33,001 en espèces, 5 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -12022,7 +12154,7 @@
       "date_fin": "2026-12-30T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "7 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -12063,7 +12195,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
+      "derniere_mise_a_jour": "2026-12-28T14:29:54.766875Z"
     },
     {
       "source": "devpost",
@@ -12131,6 +12263,73 @@
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
       "derniere_mise_a_jour": "2026-12-24T12:35:20.479307Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32338",
+      "titre": "BrewHacks 2027",
+      "url": "https://brewhacks-2027.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "COFFEE at UC Davis",
+      "themes": [
+        "Beginner Friendly",
+        "Low/No Code",
+        "IoT"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-01-23T00:00:00Z",
+      "date_fin": "2027-01-23T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "3 prix non monétaires",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : COFFEE at UC Davis"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://brewhacks-2027.devpost.com/"
+        ],
+        "date": "2026-12-28T14:29:54.766875Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-28T14:29:54.766875Z",
+      "derniere_mise_a_jour": "2026-12-28T14:29:54.766875Z"
     },
     {
       "source": "devpost",
@@ -12355,7 +12554,7 @@
       "date_fin": "2027-01-10T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "₹ 100,000 en espèces, 3 prix non monétaires",
+      "recompenses": "₹ 100,000 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -12396,7 +12595,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
+      "derniere_mise_a_jour": "2026-12-28T14:29:54.766875Z"
     },
     {
       "source": "devpost",
@@ -12624,7 +12823,7 @@
       "recompenses": "3 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -13561,7 +13760,7 @@
       "recompenses": "$25,563 en espèces",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -13821,7 +14020,7 @@
         "texte": "Saylani IT Training"
       },
       "date_debut": "2026-12-22T00:00:00Z",
-      "date_fin": "2026-12-28T23:59:00Z",
+      "date_fin": "2026-12-29T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "$100 en espèces, 3 prix non monétaires",
@@ -13865,7 +14064,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-23T12:26:36.171647Z",
-      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
+      "derniere_mise_a_jour": "2026-12-28T14:29:54.766875Z"
     },
     {
       "source": "devpost",
@@ -15338,6 +15537,79 @@
     },
     {
       "source": "devpost",
+      "id_source": "32469",
+      "titre": "SheHacks+ 11",
+      "url": "https://shehacks11.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "MLH",
+      "themes": [
+        "Beginner Friendly",
+        "Open Ended",
+        "Education"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "Physics and Astronomy Building (PAB)"
+      },
+      "date_debut": "2027-01-08T00:00:00Z",
+      "date_fin": "2027-01-10T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "11 prix non monétaires",
+      "frais_participation": null,
+      "eligibilite": "Sur invitation : SheHacks+ 11 RSVP's",
+      "statut": "verifie",
+      "doublon_de": "mlh:shehacks-11",
+      "verification": {
+        "score": 75,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : MLH"
+          },
+          {
+            "code": "multi_sources",
+            "type": "confirme",
+            "points": 10,
+            "message": "Également annoncée sur : mlh"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Source modérée ou recoupée, aucun signal de risque détecté.",
+        "sources_consultees": [
+          "https://shehacks11.devpost.com/"
+        ],
+        "date": "2026-12-28T14:29:54.766875Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-28T14:29:54.766875Z",
+      "derniere_mise_a_jour": "2026-12-28T14:29:54.766875Z"
+    },
+    {
+      "source": "devpost",
       "id_source": "32470",
       "titre": "VentureForge: Winter Break Startup Challenge",
       "url": "https://ventureforge.devpost.com/",
@@ -15603,6 +15875,140 @@
       },
       "premiere_detection": "2026-12-27T11:53:00.585943Z",
       "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32484",
+      "titre": "CODE-A-THON 2.0",
+      "url": "https://code-a-thon-2-0.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "Knowledge Institute of Technology",
+      "themes": [
+        "Beginner Friendly",
+        "Open Ended",
+        "Web"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "Knowledge Institute of Technology (KIOT)"
+      },
+      "date_debut": "2027-01-06T00:00:00Z",
+      "date_fin": "2027-01-07T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "5 prix non monétaires",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Knowledge Institute of Technology"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://code-a-thon-2-0.devpost.com/"
+        ],
+        "date": "2026-12-28T14:29:54.766875Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-28T14:29:54.766875Z",
+      "derniere_mise_a_jour": "2026-12-28T14:29:54.766875Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32486",
+      "titre": "Devsprint",
+      "url": "https://devsprint.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "devharbour",
+      "themes": [
+        "Beginner Friendly",
+        "Open Ended",
+        "Web"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-02-07T00:00:00Z",
+      "date_fin": "2027-02-27T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "3 prix non monétaires",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : devharbour"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://devsprint.devpost.com/"
+        ],
+        "date": "2026-12-28T14:29:54.766875Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-28T14:29:54.766875Z",
+      "derniere_mise_a_jour": "2026-12-28T14:29:54.766875Z"
     },
     {
       "source": "mlh",
@@ -17324,7 +17730,7 @@
       "statut": "verifie",
       "doublon_de": null,
       "verification": {
-        "score": 75,
+        "score": 85,
         "signaux": [
           {
             "code": "source",
@@ -17337,6 +17743,12 @@
             "type": "manque",
             "points": -5,
             "message": "Organisateur non indiqué par la source"
+          },
+          {
+            "code": "multi_sources",
+            "type": "confirme",
+            "points": 10,
+            "message": "Également annoncée sur : devpost"
           },
           {
             "code": "site",
@@ -17353,9 +17765,10 @@
         ],
         "conclusion": "Source modérée ou recoupée, aucun signal de risque détecté.",
         "sources_consultees": [
-          "https://www.mlh.com/events/shehacks-11"
+          "https://www.mlh.com/events/shehacks-11",
+          "https://shehacks11.devpost.com/"
         ],
-        "date": "2026-12-12T20:52:12.537742Z",
+        "date": "2026-12-28T14:29:54.766875Z",
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
