@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nombre": 285,
+  "nombre": 287,
   "opportunites": [
     {
       "source": "ctftime",
@@ -751,7 +751,7 @@
       "date_fin": "2027-01-16T12:00:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": false,
-      "recompenses": "TBA",
+      "recompenses": "TBA\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
       "frais_participation": null,
       "eligibilite": "Ouvert à tous",
       "statut": "verifie",
@@ -792,7 +792,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-14T22:52:34.224895Z",
-      "derniere_mise_a_jour": "2026-12-14T22:52:34.224895Z"
+      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
     },
     {
       "source": "ctftime",
@@ -884,7 +884,7 @@
       "recompenses": "TBD",
       "frais_participation": null,
       "eligibilite": "Ouvert à tous",
-      "statut": "verifie",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 80,
@@ -2524,7 +2524,7 @@
       "date_fin": "2027-02-21T01:00:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": false,
-      "recompenses": "Due to this is our first year running the event, there will be no prizes. Certificates are available and participants will be able to validate their certificates on our website.",
+      "recompenses": "As this is our first year running the event, there will be no prizes. Certificates are available and participants will be able to validate their certificates on our website.",
       "frais_participation": null,
       "eligibilite": "Individuel (pas d'équipe)",
       "statut": "verifie",
@@ -2565,7 +2565,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-26T11:45:51.779583Z",
-      "derniere_mise_a_jour": "2026-12-26T11:45:51.779583Z"
+      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
     },
     {
       "source": "ctftime",
@@ -5459,11 +5459,11 @@
         "ville": null,
         "texte": "Hybrid: Detroit + Online (pending)"
       },
-      "date_debut": "2027-01-18T00:00:00Z",
-      "date_fin": "2027-01-24T23:59:00Z",
+      "date_debut": "2027-02-19T00:00:00Z",
+      "date_fin": "2027-02-21T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "5 prix non monétaires",
+      "recompenses": "6 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -5504,7 +5504,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-29T13:39:51.777328Z",
-      "derniere_mise_a_jour": "2026-12-29T13:39:51.777328Z"
+      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
     },
     {
       "source": "devpost",
@@ -8340,7 +8340,7 @@
       "date_fin": "2027-01-06T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "11 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -8381,7 +8381,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-29T13:39:51.777328Z"
+      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
     },
     {
       "source": "devpost",
@@ -9071,7 +9071,7 @@
       "date_fin": "2027-01-17T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "23 prix non monétaires",
+      "recompenses": "24 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -9112,7 +9112,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-29T13:39:51.777328Z"
+      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
     },
     {
       "source": "devpost",
@@ -9336,7 +9336,7 @@
         "texte": null
       },
       "date_debut": "2026-12-02T00:00:00Z",
-      "date_fin": "2026-12-29T23:59:00Z",
+      "date_fin": "2026-12-30T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "7 prix non monétaires",
@@ -9380,7 +9380,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-29T13:39:51.777328Z"
+      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
     },
     {
       "source": "devpost",
@@ -10284,7 +10284,7 @@
       "recompenses": "$500 en espèces",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -10481,7 +10481,7 @@
       "date_fin": "2026-12-31T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$15,000 en espèces",
+      "recompenses": "$14,375 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -10522,7 +10522,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
     },
     {
       "source": "devpost",
@@ -10749,7 +10749,7 @@
       "date_fin": "2026-12-31T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "3 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -10790,7 +10790,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-29T13:39:51.777328Z"
+      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
     },
     {
       "source": "devpost",
@@ -12621,7 +12621,7 @@
       "date_fin": "2027-01-10T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "₹ 100,000 en espèces",
+      "recompenses": "₹ 100,000 en espèces, 3 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -12662,7 +12662,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-28T14:29:54.766875Z"
+      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
     },
     {
       "source": "devpost",
@@ -13021,7 +13021,7 @@
       "date_fin": "2027-02-01T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "6 prix non monétaires",
+      "recompenses": "$73,026 en espèces, 1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -13062,7 +13062,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-16T16:04:37.236039Z"
+      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
     },
     {
       "source": "devpost",
@@ -14093,7 +14093,7 @@
       "recompenses": "$100 en espèces, 3 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -15358,7 +15358,7 @@
       "date_fin": "2027-01-19T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$67,391 en espèces",
+      "recompenses": "$68,651 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -15399,7 +15399,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-23T12:26:36.171647Z",
-      "derniere_mise_a_jour": "2026-12-26T11:45:51.779583Z"
+      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
     },
     {
       "source": "devpost",
@@ -16174,7 +16174,7 @@
       "date_fin": "2027-01-10T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "6 prix non monétaires",
+      "recompenses": "7 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -16215,7 +16215,141 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-29T13:39:51.777328Z",
-      "derniere_mise_a_jour": "2026-12-29T13:39:51.777328Z"
+      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32495",
+      "titre": "BeyondTomorrow Summit",
+      "url": "https://beyondtomorrow-summit.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "beyond Tomorrow Summit",
+      "themes": [
+        "Enterprise",
+        "Fintech",
+        "Health"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2026-12-29T00:00:00Z",
+      "date_fin": "2027-01-03T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "$1,750 en espèces",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : beyond Tomorrow Summit"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://beyondtomorrow-summit.devpost.com/"
+        ],
+        "date": "2026-12-30T12:55:53.698611Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-30T12:55:53.698611Z",
+      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32499",
+      "titre": "QuantHacks",
+      "url": "https://quanthacks.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "QuantHacks",
+      "themes": [
+        "Beginner Friendly",
+        "Fintech",
+        "Machine Learning/AI"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-01-10T00:00:00Z",
+      "date_fin": "2027-02-10T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "$5,040 en espèces",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : QuantHacks"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://quanthacks.devpost.com/"
+        ],
+        "date": "2026-12-30T12:55:53.698611Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-30T12:55:53.698611Z",
+      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
     },
     {
       "source": "mlh",
