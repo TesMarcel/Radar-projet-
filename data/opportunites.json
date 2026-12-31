@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nombre": 287,
+  "nombre": 296,
   "opportunites": [
     {
       "source": "ctftime",
@@ -689,7 +689,7 @@
       "recompenses": "# THE FINAL EXPLOIT 2026 — ONLINE PRIZES\r\n\r\n**TOP 100 TEAMS • 103 PROFESSIONAL CERTIFICATION VOUCHERS • UP TO 253.1 BILLION AI TOKENS • UP TO 145 BILLION API REQUESTS • THOUSANDS OF REWARDS**\r\n\r\n# 1st Place — GLOBAL CHAMPION\r\n\r\n- 4× INE Certification Exam + 3-Month Premium\r\n- 4× Mile2 Ultimate Certification Exam & Training\r\n- 4× CertiProf CSFPC Certification Exam\r\n- 4× CertiGRC Professional Certification Program\r\n- 4× CertiGRC EHPC Certification Exam\r\n- 4× Ping Identity Professional Certification Exam\r\n- 4× BlackPerl DFIR BCSA Certification & Training\r\n- 1× CyberHX CAPT Certification Exam\r\n- 1× CyberHELP Asia CPTE Certification Exam\r\n- 1× CertLabz Professional Certification Exam\r\n- 1× GASQ A4Q Security Essentials Certification Exam\r\n- 1× Akrela / Sturtle Security Certification Exam\r\n- The XSS Rat Endless Updates Bundle for every team member — All Current & Future Courses and Certifications\r\n- 4× CTI Academy Premium — 3 Months\r\n- 2× ThinkCyber Cyberium Training\r\n- 2× Xploit Academy XFS…",
       "frais_participation": null,
       "eligibilite": "Ouvert à tous",
-      "statut": "verifie",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 80,
@@ -2592,7 +2592,7 @@
       "recompenses": "Cash prizes, cybersecurity certifications, and sponsor-provided rewards. Details to be announced.",
       "frais_participation": null,
       "eligibilite": "Casual",
-      "statut": "verifie",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 80,
@@ -3725,7 +3725,7 @@
         "texte": null
       },
       "date_debut": "2026-12-20T00:00:00Z",
-      "date_fin": "2026-12-30T23:59:00Z",
+      "date_fin": "2027-01-03T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "$335 en espèces",
@@ -3769,7 +3769,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
     },
     {
       "source": "devpost",
@@ -6867,7 +6867,7 @@
       "date_fin": "2027-01-24T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$10,000 en espèces",
+      "recompenses": "$10,000 en espèces, 2 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -6908,7 +6908,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-20T10:54:38.875564Z",
-      "derniere_mise_a_jour": "2026-12-20T10:54:38.875564Z"
+      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
     },
     {
       "source": "devpost",
@@ -8006,7 +8006,7 @@
       "date_fin": "2027-01-15T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "1 prix non monétaire",
+      "recompenses": "$680 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -8047,7 +8047,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
     },
     {
       "source": "devpost",
@@ -9071,7 +9071,7 @@
       "date_fin": "2027-01-17T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "24 prix non monétaires",
+      "recompenses": "26 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -9112,7 +9112,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
+      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
     },
     {
       "source": "devpost",
@@ -9336,7 +9336,7 @@
         "texte": null
       },
       "date_debut": "2026-12-02T00:00:00Z",
-      "date_fin": "2026-12-30T23:59:00Z",
+      "date_fin": "2026-12-31T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "7 prix non monétaires",
@@ -9380,7 +9380,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
+      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
     },
     {
       "source": "devpost",
@@ -10526,6 +10526,73 @@
     },
     {
       "source": "devpost",
+      "id_source": "32237",
+      "titre": "New years goal hackothon",
+      "url": "https://thanksgiving-code.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "shrimat koti",
+      "themes": [
+        "Education",
+        "Productivity",
+        "Social Good"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-01-01T00:00:00Z",
+      "date_fin": "2027-01-07T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "3 prix non monétaires",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : shrimat koti"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://thanksgiving-code.devpost.com/"
+        ],
+        "date": "2026-12-31T13:14:34.845227Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-31T13:14:34.845227Z",
+      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
+    },
+    {
+      "source": "devpost",
       "id_source": "32255",
       "titre": "BurHacks - AI For The Little Things",
       "url": "https://burhacks.devpost.com/",
@@ -11619,7 +11686,7 @@
       "date_fin": "2027-02-01T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "4 prix non monétaires",
+      "recompenses": "6 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11660,7 +11727,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-17T11:45:16.463156Z"
+      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
     },
     {
       "source": "devpost",
@@ -11819,7 +11886,7 @@
       "date_fin": "2027-01-17T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$98,382 en espèces, 6 prix non monétaires",
+      "recompenses": "$98,382 en espèces, 7 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -11860,7 +11927,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-25T12:21:18.212309Z"
+      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
     },
     {
       "source": "devpost",
@@ -12224,7 +12291,7 @@
       "recompenses": "7 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -15090,7 +15157,7 @@
       "date_fin": "2028-01-09T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$1 en espèces",
+      "recompenses": "$18,950 en espèces, 1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -15131,7 +15198,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-21T13:09:42.417709Z",
-      "derniere_mise_a_jour": "2026-12-21T13:09:42.417709Z"
+      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
     },
     {
       "source": "devpost",
@@ -15400,6 +15467,72 @@
       },
       "premiere_detection": "2026-12-23T12:26:36.171647Z",
       "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32460",
+      "titre": "UBC UX Hub: UXathon 2027",
+      "url": "https://uxathon-2027.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "UBC UX Hub",
+      "themes": [
+        "Beginner Friendly",
+        "Low/No Code"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "Irving K. Barber Library"
+      },
+      "date_debut": "2027-01-09T00:00:00Z",
+      "date_fin": "2027-01-10T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "$CAD 844 en espèces",
+      "frais_participation": null,
+      "eligibilite": "Sur invitation : UXathon Participants",
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : UBC UX Hub"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://uxathon-2027.devpost.com/"
+        ],
+        "date": "2026-12-31T13:14:34.845227Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-31T13:14:34.845227Z",
+      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
     },
     {
       "source": "devpost",
@@ -15817,6 +15950,73 @@
     },
     {
       "source": "devpost",
+      "id_source": "32471",
+      "titre": "Ryze Hacks 2027",
+      "url": "https://ryzehacks-27.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "ryze",
+      "themes": [
+        "Beginner Friendly",
+        "Education",
+        "Productivity"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-06-30T00:00:00Z",
+      "date_fin": "2027-07-21T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "1 prix non monétaire",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : ryze"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://ryzehacks-27.devpost.com/"
+        ],
+        "date": "2026-12-31T13:14:34.845227Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-31T13:14:34.845227Z",
+      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
+    },
+    {
+      "source": "devpost",
       "id_source": "32475",
       "titre": "RUMAD Appathon - SideQuest 2027",
       "url": "https://rumad-appathon-sidequest-2027.devpost.com/",
@@ -16170,7 +16370,7 @@
         "ville": null,
         "texte": "Hybrid: Las Vegas + Online (TBC)"
       },
-      "date_debut": "2027-01-03T00:00:00Z",
+      "date_debut": "2027-01-06T00:00:00Z",
       "date_fin": "2027-01-10T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
@@ -16215,7 +16415,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-29T13:39:51.777328Z",
-      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
+      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
     },
     {
       "source": "devpost",
@@ -16350,6 +16550,406 @@
       },
       "premiere_detection": "2026-12-30T12:55:53.698611Z",
       "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32506",
+      "titre": "Marina Winter STEM Challenge 2027",
+      "url": "https://marina-stem-winter-2027.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "Hack Club Marina Chapter",
+      "themes": [
+        "Beginner Friendly",
+        "Design",
+        "Open Ended"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-01-01T00:00:00Z",
+      "date_fin": "2027-03-20T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "$25 en espèces, 2 prix non monétaires",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Hack Club Marina Chapter"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://marina-stem-winter-2027.devpost.com/"
+        ],
+        "date": "2026-12-31T13:14:34.845227Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-31T13:14:34.845227Z",
+      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32507",
+      "titre": "TreeHacks 2027",
+      "url": "https://treehacks-2027.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "TreeHacks",
+      "themes": [
+        "Databases",
+        "Design"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "duvhc"
+      },
+      "date_debut": "2027-02-12T00:00:00Z",
+      "date_fin": "2027-02-13T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": null,
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : TreeHacks"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://treehacks-2027.devpost.com/"
+        ],
+        "date": "2026-12-31T13:14:34.845227Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-31T13:14:34.845227Z",
+      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32509",
+      "titre": "HTCJ Fashion Tech Hackathon",
+      "url": "https://htcj-fashion-tech-hackathon.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "hack the concrete jungle",
+      "themes": [
+        "Design",
+        "E-commerce/Retail",
+        "Open Ended"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "Los Angeles — venue TBA"
+      },
+      "date_debut": "2027-03-20T00:00:00Z",
+      "date_fin": "2027-03-20T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "1 prix non monétaire",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : hack the concrete jungle"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://htcj-fashion-tech-hackathon.devpost.com/"
+        ],
+        "date": "2026-12-31T13:14:34.845227Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-31T13:14:34.845227Z",
+      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32512",
+      "titre": "Devil-Hacks",
+      "url": "https://devil-hacks.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "Devil-Hacks",
+      "themes": [
+        "Education",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "Sir Wilfrid Laurier Collegiate Institute"
+      },
+      "date_debut": "2027-03-08T00:00:00Z",
+      "date_fin": "2027-03-12T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "1 prix non monétaire",
+      "frais_participation": null,
+      "eligibilite": "Sur invitation : Sir Wilfrid Laurier C.I Students Only",
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Devil-Hacks"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://devil-hacks.devpost.com/"
+        ],
+        "date": "2026-12-31T13:14:34.845227Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-31T13:14:34.845227Z",
+      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32513",
+      "titre": "QDSHacks 2027",
+      "url": "https://qdshacks-2027.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "BCITSA Chair SoCAS",
+      "themes": [
+        "Beginner Friendly",
+        "DevOps"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "BCIT SE2"
+      },
+      "date_debut": "2027-03-13T00:00:00Z",
+      "date_fin": "2027-03-14T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "1 prix non monétaire",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : BCITSA Chair SoCAS"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://qdshacks-2027.devpost.com/"
+        ],
+        "date": "2026-12-31T13:14:34.845227Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-31T13:14:34.845227Z",
+      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32514",
+      "titre": "Mission AIRA A27",
+      "url": "https://mission-aira-a27.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "Aditya University",
+      "themes": [
+        "IoT",
+        "Gaming",
+        "Machine Learning/AI"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "ADITYA DEGREE COLLEGE KAKINADA"
+      },
+      "date_debut": "2027-02-25T00:00:00Z",
+      "date_fin": "2027-02-27T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "₹ 1,200,000 en espèces",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Aditya University"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://mission-aira-a27.devpost.com/"
+        ],
+        "date": "2026-12-31T13:14:34.845227Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2026-12-31T13:14:34.845227Z",
+      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
     },
     {
       "source": "mlh",
