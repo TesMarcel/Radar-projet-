@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nombre": 296,
+  "nombre": 297,
   "opportunites": [
     {
       "source": "ctftime",
@@ -2388,7 +2388,7 @@
       "date_fin": "2027-02-28T16:00:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": false,
-      "recompenses": null,
+      "recompenses": "1st Place: CyberHx Pentest Lab voucher $100, 1x kWAPTA Exam Vouchers (Worth $75)\r\n2nd Place: CyberHx Pentest Lab voucher $80, 1x kWAPTA Exam Vouchers (Worth $75)\r\n3rd Place: CyberHx Pentest Lab voucher $50, 1x kWAPTA Exam Vouchers (Worth $75)\r\n\r\n*CyberHx Pentest Lab vouchers requires completion of a minimum of 75% of Web Exploitation challenges to claim.",
       "frais_participation": null,
       "eligibilite": "Ouvert à tous",
       "statut": "a_verifier",
@@ -2435,7 +2435,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-23T12:26:36.171647Z",
-      "derniere_mise_a_jour": "2026-12-23T12:26:36.171647Z"
+      "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
     },
     {
       "source": "ctftime",
@@ -2723,7 +2723,7 @@
       "recompenses": "$150 en espèces",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 55,
@@ -6402,7 +6402,7 @@
       "recompenses": "4 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -6934,7 +6934,7 @@
       "date_fin": "2027-02-01T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$3,000 en espèces",
+      "recompenses": "$3,000 en espèces, 2 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -6975,7 +6975,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
     },
     {
       "source": "devpost",
@@ -7202,7 +7202,7 @@
       "date_fin": "2027-02-15T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "10 prix non monétaires",
+      "recompenses": null,
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -7243,7 +7243,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+      "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
     },
     {
       "source": "devpost",
@@ -7872,7 +7872,7 @@
       "date_fin": "2027-01-11T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$10,000 en espèces, 1 prix non monétaire",
+      "recompenses": "$10,000 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -7913,7 +7913,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-29T13:39:51.777328Z"
+      "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
     },
     {
       "source": "devpost",
@@ -8340,7 +8340,7 @@
       "date_fin": "2027-01-06T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "11 prix non monétaires",
+      "recompenses": null,
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -8381,7 +8381,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
+      "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
     },
     {
       "source": "devpost",
@@ -9071,7 +9071,7 @@
       "date_fin": "2027-01-17T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "26 prix non monétaires",
+      "recompenses": "27 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -9112,7 +9112,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
+      "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
     },
     {
       "source": "devpost",
@@ -9336,7 +9336,7 @@
         "texte": null
       },
       "date_debut": "2026-12-02T00:00:00Z",
-      "date_fin": "2026-12-31T23:59:00Z",
+      "date_fin": "2027-01-02T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "7 prix non monétaires",
@@ -9380,7 +9380,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
+      "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
     },
     {
       "source": "devpost",
@@ -9472,7 +9472,7 @@
       "date_fin": "2027-01-25T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "4 prix non monétaires",
+      "recompenses": null,
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -9519,7 +9519,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-22T12:47:28.937549Z"
+      "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
     },
     {
       "source": "devpost",
@@ -10484,7 +10484,7 @@
       "recompenses": "$14,375 en espèces",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -10819,7 +10819,7 @@
       "recompenses": "3 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -12890,7 +12890,7 @@
       "recompenses": "$1,000 en espèces, 1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
-      "statut": "a_verifier",
+      "statut": "expire",
       "doublon_de": null,
       "verification": {
         "score": 65,
@@ -16170,7 +16170,7 @@
         "texte": null
       },
       "date_debut": "2026-12-27T00:00:00Z",
-      "date_fin": "2027-01-03T23:59:00Z",
+      "date_fin": "2027-01-20T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
       "recompenses": "1 prix non monétaire",
@@ -16214,7 +16214,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-27T11:53:00.585943Z",
-      "derniere_mise_a_jour": "2026-12-27T11:53:00.585943Z"
+      "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
     },
     {
       "source": "devpost",
@@ -16419,6 +16419,73 @@
     },
     {
       "source": "devpost",
+      "id_source": "32493",
+      "titre": "Swift Hacks",
+      "url": "https://swifthacks.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "Swift Hacks",
+      "themes": [
+        "Beginner Friendly",
+        "Web",
+        "Machine Learning/AI"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-01-15T00:00:00Z",
+      "date_fin": "2027-02-07T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "11 prix non monétaires",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : Swift Hacks"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://swifthacks.devpost.com/"
+        ],
+        "date": "2027-01-01T13:46:18.445365Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2027-01-01T13:46:18.445365Z",
+      "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
+    },
+    {
+      "source": "devpost",
       "id_source": "32495",
       "titre": "BeyondTomorrow Summit",
       "url": "https://beyondtomorrow-summit.devpost.com/",
@@ -16508,7 +16575,7 @@
       "date_fin": "2027-02-10T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$5,040 en espèces",
+      "recompenses": "$23,000 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -16549,7 +16616,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-30T12:55:53.698611Z",
-      "derniere_mise_a_jour": "2026-12-30T12:55:53.698611Z"
+      "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
     },
     {
       "source": "devpost",
@@ -16908,7 +16975,7 @@
       "date_fin": "2027-02-27T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "₹ 1,200,000 en espèces",
+      "recompenses": "₹ 300,000 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -16949,7 +17016,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-31T13:14:34.845227Z",
-      "derniere_mise_a_jour": "2026-12-31T13:14:34.845227Z"
+      "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
     },
     {
       "source": "mlh",
