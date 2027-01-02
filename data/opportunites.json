@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nombre": 302,
+  "nombre": 303,
   "opportunites": [
     {
       "source": "ctftime",
@@ -2388,7 +2388,7 @@
       "date_fin": "2027-02-28T16:00:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": false,
-      "recompenses": "1st Place: CyberHx Pentest Lab voucher $100, 1x kWAPTA Exam Vouchers (Worth $75)\r\n2nd Place: CyberHx Pentest Lab voucher $80, 1x kWAPTA Exam Vouchers (Worth $75)\r\n3rd Place: CyberHx Pentest Lab voucher $50, 1x kWAPTA Exam Vouchers (Worth $75)\r\n\r\n*CyberHx Pentest Lab vouchers requires completion of a minimum of 75% of Web Exploitation challenges to claim.",
+      "recompenses": "1st Place: CyberHx Pentest Lab voucher $100, 1x kWAPTA Exam Voucher (Worth $75), 1x TC-VAPT Certification Voucher (Worth aprox. $55)\r\n2nd Place: CyberHx Pentest Lab voucher $80, 1x kWAPTA Exam Voucher (Worth $75), 1x TC-VAPT Certification Voucher (Worth aprox. $55)\r\n3rd Place: CyberHx Pentest Lab voucher $50, 1x kWAPTA Exam Voucher (Worth $75), 1x TC-VAPT Certification Voucher (Worth aprox. $55)\r\n\r\n*CyberHx Pentest Lab vouchers requires completion of a minimum of 75% of Web Exploitation challenges to claim.",
       "frais_participation": null,
       "eligibilite": "Ouvert à tous",
       "statut": "a_verifier",
@@ -2435,7 +2435,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-23T12:26:36.171647Z",
-      "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
+      "derniere_mise_a_jour": "2027-01-02T14:53:16.957676Z"
     },
     {
       "source": "ctftime",
@@ -7269,7 +7269,7 @@
       "date_fin": "2027-02-15T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "10 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -7310,7 +7310,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
+      "derniere_mise_a_jour": "2027-01-02T14:53:16.957676Z"
     },
     {
       "source": "devpost",
@@ -8407,7 +8407,7 @@
       "date_fin": "2027-01-06T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "11 prix non monétaires",
+      "recompenses": null,
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -8448,7 +8448,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2027-01-02T12:22:32.686236Z"
+      "derniere_mise_a_jour": "2027-01-02T14:53:16.957676Z"
     },
     {
       "source": "devpost",
@@ -9247,6 +9247,73 @@
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
       "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32118",
+      "titre": "Kestra Flow State",
+      "url": "https://kestraflowstate.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "kestra",
+      "themes": [
+        "Databases",
+        "DevOps",
+        "Machine Learning/AI"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-01-02T00:00:00Z",
+      "date_fin": "2027-02-15T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "$10,000 en espèces",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : kestra"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://kestraflowstate.devpost.com/"
+        ],
+        "date": "2027-01-02T14:53:16.957676Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2027-01-02T14:53:16.957676Z",
+      "derniere_mise_a_jour": "2027-01-02T14:53:16.957676Z"
     },
     {
       "source": "devpost",
