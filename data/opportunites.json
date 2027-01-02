@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nombre": 297,
+  "nombre": 302,
   "opportunites": [
     {
       "source": "ctftime",
@@ -2835,6 +2835,73 @@
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
       "derniere_mise_a_jour": "2026-12-12T20:52:12.537742Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "27882",
+      "titre": "HackEMinds 2027",
+      "url": "https://hackeminds2027.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "MakEMinds",
+      "themes": [
+        "Beginner Friendly",
+        "DevOps",
+        "Machine Learning/AI"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-01-23T00:00:00Z",
+      "date_fin": "2027-01-24T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "1 prix non monétaire",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : MakEMinds"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://hackeminds2027.devpost.com/"
+        ],
+        "date": "2027-01-02T12:22:32.686236Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2027-01-02T12:22:32.686236Z",
+      "derniere_mise_a_jour": "2027-01-02T12:22:32.686236Z"
     },
     {
       "source": "devpost",
@@ -7872,7 +7939,7 @@
       "date_fin": "2027-01-11T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "$10,000 en espèces",
+      "recompenses": "$10,000 en espèces, 1 prix non monétaire",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -7913,7 +7980,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
+      "derniere_mise_a_jour": "2027-01-02T12:22:32.686236Z"
     },
     {
       "source": "devpost",
@@ -8340,7 +8407,7 @@
       "date_fin": "2027-01-06T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "11 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -8381,7 +8448,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
+      "derniere_mise_a_jour": "2027-01-02T12:22:32.686236Z"
     },
     {
       "source": "devpost",
@@ -9472,7 +9539,7 @@
       "date_fin": "2027-01-25T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": null,
+      "recompenses": "4 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -9519,7 +9586,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
+      "derniere_mise_a_jour": "2027-01-02T12:22:32.686236Z"
     },
     {
       "source": "devpost",
@@ -12087,7 +12154,7 @@
       "date_fin": "2027-01-07T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "₹ 65,000 en espèces, 1 prix non monétaire",
+      "recompenses": "₹ 65,000 en espèces",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -12128,7 +12195,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2026-12-12T20:52:12.537742Z",
-      "derniere_mise_a_jour": "2026-12-26T11:45:51.779583Z"
+      "derniere_mise_a_jour": "2027-01-02T12:22:32.686236Z"
     },
     {
       "source": "devpost",
@@ -15202,6 +15269,73 @@
     },
     {
       "source": "devpost",
+      "id_source": "32440",
+      "titre": "NERALVORA Global Innovation Challenge 2027",
+      "url": "https://neralvora-hacks-2027.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "NERALVORA",
+      "themes": [
+        "Beginner Friendly",
+        "Open Ended",
+        "Social Good"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-03-06T00:00:00Z",
+      "date_fin": "2027-03-12T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "6 prix non monétaires",
+      "frais_participation": null,
+      "eligibilite": "Sur invitation : Registration paused · prior approval required",
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : NERALVORA"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://neralvora-hacks-2027.devpost.com/"
+        ],
+        "date": "2027-01-02T12:22:32.686236Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2027-01-02T12:22:32.686236Z",
+      "derniere_mise_a_jour": "2027-01-02T12:22:32.686236Z"
+    },
+    {
+      "source": "devpost",
       "id_source": "32444",
       "titre": "Larpable Pitch Competition",
       "url": "https://larpable-pitch-competition.devpost.com/",
@@ -16441,7 +16575,7 @@
       "date_fin": "2027-02-07T23:59:00Z",
       "date_limite_inscription": null,
       "dates_approximatives": true,
-      "recompenses": "11 prix non monétaires",
+      "recompenses": "7 prix non monétaires",
       "frais_participation": null,
       "eligibilite": null,
       "statut": "a_verifier",
@@ -16482,7 +16616,7 @@
         "version_regles": 1
       },
       "premiere_detection": "2027-01-01T13:46:18.445365Z",
-      "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
+      "derniere_mise_a_jour": "2027-01-02T12:22:32.686236Z"
     },
     {
       "source": "devpost",
@@ -17017,6 +17151,207 @@
       },
       "premiere_detection": "2026-12-31T13:14:34.845227Z",
       "derniere_mise_a_jour": "2027-01-01T13:46:18.445365Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32517",
+      "titre": "CSC Kickstartathon",
+      "url": "https://csc-kickstartathon.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "The Webb Schools CSC",
+      "themes": [
+        "Beginner Friendly",
+        "Social Good",
+        "Low/No Code"
+      ],
+      "description": null,
+      "format": "en_ligne",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": null
+      },
+      "date_debut": "2027-01-02T00:00:00Z",
+      "date_fin": "2027-02-01T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "$350 en espèces, 1 prix non monétaire",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : The Webb Schools CSC"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://csc-kickstartathon.devpost.com/"
+        ],
+        "date": "2027-01-02T12:22:32.686236Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2027-01-02T12:22:32.686236Z",
+      "derniere_mise_a_jour": "2027-01-02T12:22:32.686236Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32520",
+      "titre": "CureHacks 2027",
+      "url": "https://curehacks-2027.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "CureOn",
+      "themes": [
+        "Beginner Friendly",
+        "Health",
+        "Social Good"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "The Fallser Club"
+      },
+      "date_debut": "2027-01-09T00:00:00Z",
+      "date_fin": "2027-01-10T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "$1,750 en espèces, 10 prix non monétaires",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : CureOn"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://curehacks-2027.devpost.com/"
+        ],
+        "date": "2027-01-02T12:22:32.686236Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2027-01-02T12:22:32.686236Z",
+      "derniere_mise_a_jour": "2027-01-02T12:22:32.686236Z"
+    },
+    {
+      "source": "devpost",
+      "id_source": "32529",
+      "titre": "TGH Innovation Sprint",
+      "url": "https://tgh-innovation-sprint.devpost.com/",
+      "url_officielle": null,
+      "type": "hackathon",
+      "organisateur": "BŪP INNO",
+      "themes": [
+        "Beginner Friendly",
+        "Health",
+        "Machine Learning/AI"
+      ],
+      "description": null,
+      "format": "presentiel",
+      "lieu": {
+        "pays": null,
+        "ville": null,
+        "texte": "TGH Innovation Center"
+      },
+      "date_debut": "2027-02-23T00:00:00Z",
+      "date_fin": "2027-02-23T23:59:00Z",
+      "date_limite_inscription": null,
+      "dates_approximatives": true,
+      "recompenses": "1 prix non monétaire",
+      "frais_participation": null,
+      "eligibilite": null,
+      "statut": "a_verifier",
+      "doublon_de": null,
+      "verification": {
+        "score": 65,
+        "signaux": [
+          {
+            "code": "source",
+            "type": "confirme",
+            "points": 5,
+            "message": "Hébergé sur Devpost (plateforme connue, mais où chacun peut créer un hackathon)"
+          },
+          {
+            "code": "organisateur",
+            "type": "confirme",
+            "points": 5,
+            "message": "Organisateur indiqué : BŪP INNO"
+          },
+          {
+            "code": "page_hebergee",
+            "type": "confirme",
+            "points": 0,
+            "message": "Compétition hébergée directement sur devpost : sa page fait office de site officiel"
+          },
+          {
+            "code": "dates",
+            "type": "confirme",
+            "points": 5,
+            "message": "Dates de début et de fin indiquées"
+          }
+        ],
+        "conclusion": "Aucun signal de risque, mais la source ne garantit pas l'organisateur.",
+        "sources_consultees": [
+          "https://tgh-innovation-sprint.devpost.com/"
+        ],
+        "date": "2027-01-02T12:22:32.686236Z",
+        "version_regles": 1
+      },
+      "premiere_detection": "2027-01-02T12:22:32.686236Z",
+      "derniere_mise_a_jour": "2027-01-02T12:22:32.686236Z"
     },
     {
       "source": "mlh",
